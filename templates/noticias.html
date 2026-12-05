@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block conteudo %}
+<header class="cab-pagina"><div class="secao-in"><h1>{{ t.nav_noticias }}</h1><p class="lead">{{ t.noticias_lead }}</p></div></header>
+<section class="secao"><div class="secao-in"><div class="grade grade--3">
+{% for n in noticias %}{{ m.cartao_noticia(n, root, lroot, t, loc, fdata) }}{% endfor %}
+</div></div></section>
+{% endblock %}

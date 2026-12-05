@@ -1,0 +1,46 @@
+# Toda segunda-feira (e quando você mandar), busca as publicações no ORCID e abre um
+# Pull Request se houver novidade. Ao aceitar o PR, o site é publicado sozinho.
+# Para importar Lattes/Scholar: coloque curriculo.zip (XML do Lattes) e/ou citations.bib
+# (BibTeX do Scholar) na pasta importar/ e rode este workflow manualmente.
+name: Atualizar publicações
+on:
+  schedule:
+    - cron: "17 10 * * 1"     # segundas, 07:17 em Brasília
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Buscar ORCID (+ Lattes/Scholar se houver arquivos em importar/)
+        run: |
+          ARGS=""
+          L=$(ls importar/*.zip importar/*.xml 2>/dev/null | head -1 || true)
+          B=$(ls importar/*.bib 2>/dev/null | head -1 || true)
+          [ -n "$L" ] && ARGS="$ARGS --lattes $L"
+          [ -n "$B" ] && ARGS="$ARGS --bibtex $B"
+          python scripts/atualizar_publicacoes.py $ARGS
+          python build.py --check
+          {
+            echo "Publicações novas encontradas:"
+            echo
+            cat .novas_publicacoes.md 2>/dev/null || true
+            echo
+            echo "Revise os itens antes de aceitar. Para corrigir algum, copie-o para _data/publicacoes.yml;"
+            echo "para esconder, adicione o DOI em 'ocultar:'."
+          } > pr_body.md
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: atualizar-publicacoes
+          commit-message: "Atualiza publicações (ORCID/Lattes/Scholar)"
+          title: "Novas publicações para revisar"
+          body-path: pr_body.md
+          add-paths: _data/publicacoes_importadas.yml
+          delete-branch: true

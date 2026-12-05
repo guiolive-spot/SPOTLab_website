@@ -1,0 +1,247 @@
+# Publicações CURADAS À MÃO. A lista também é completada automaticamente pelo ORCID (e, quando importados,
+# pelo Lattes e pelo Google Scholar) em _data/publicacoes_importadas.yml — veja scripts/atualizar_publicacoes.py.
+# Um item aqui com o mesmo DOI/título de um importado tem prioridade (use para corrigir ou destacar).
+#
+# Fonte desta lista inicial: Europe PMC (registros ligados ao ORCID 0000-0002-5881-0896), PubMed e Currículo Lattes, dez/2026.
+# tipo: artigo | revisao | protocolo | software | capitulo | preprint | patente
+# destaque: true  -> aparece na página inicial (manter 3–4)
+destacar: ["Barbosa GO", "Oliveira Barbosa G", "Barbosa, G.O."]
+
+lista:
+  # ---------------------------------------------------------------- 2026
+  - ano: 2026
+    tipo: artigo
+    autores: "Barbosa GO, Solis-Calero C, Kornberg TB"
+    titulo: "Heparan sulfate is essential for *Drosophila* FGF export"
+    revista: "Development"
+    volume: "153(20), dev205698"
+    doi: 10.1242/dev.205698
+    destaque: true
+  - ano: 2026
+    tipo: artigo
+    autores: "do Amaral-Prado HM, Moreira GA, Santos C, Bosso FH, Ciamponi FE, Barbosa GO, Bengtson MH, Massirer KB"
+    titulo: "Exploring the BICC1 interactome in HEK293T cells: insights into RNA-mediated protein networks and biomolecular condensates"
+    revista: "FASEB BioAdvances"
+    volume: "8(8), e70135"
+    doi: 10.1096/fba.2026-00035
+  # ---------------------------------------------------------------- 2025
+  - ano: 2025
+    tipo: artigo
+    autores: "Santos NJ, Mosele FC, Barquilha CN, Barbosa IC, Lima FO, Barbosa GO, Carvalho HF, Delella FK, Felisbino SL"
+    titulo: "SLIT/ROBO pathway and prostate cancer: gene and protein expression and their prognostic values"
+    revista: "International Journal of Molecular Sciences"
+    volume: "26(11), 5265"
+    doi: 10.3390/ijms26115265
+  # ---------------------------------------------------------------- 2022
+  - ano: 2022
+    tipo: protocolo
+    autores: "Barbosa GO, Kornberg TB"
+    titulo: "Protocol for ex vivo time lapse imaging of *Drosophila melanogaster* cytonemes"
+    revista: "STAR Protocols"
+    volume: "3(1), 101138"
+    doi: 10.1016/j.xpro.2022.101138
+    codigo: https://github.com/guiolive-spot/Cytoneme_dynamics
+    destaque: true
+  - ano: 2022
+    tipo: protocolo
+    autores: "Ulian-Benitez S, Hjelmstad AS, Barbosa GO, Haghighi P"
+    titulo: "Eosin whole-brain mount staining to analyze neurodegeneration in a fly model of Alzheimer's disease"
+    revista: "STAR Protocols"
+    volume: "3(2), 101377"
+    doi: 10.1016/j.xpro.2022.101377
+  # ---------------------------------------------------------------- 2021
+  - ano: 2021
+    tipo: artigo
+    autores: "Hatori R, Wood BM, Oliveira Barbosa G, Kornberg TB"
+    titulo: "Regulated delivery controls *Drosophila* Hedgehog, Wingless, and Decapentaplegic signaling"
+    revista: "eLife"
+    volume: "10, e71744"
+    doi: 10.7554/eLife.71744
+    destaque: true
+  - ano: 2021
+    tipo: revisao
+    autores: "Barbosa GO, Biancardi MF, Carvalho HF"
+    titulo: "Heparan sulfate fine-tunes stromal-epithelial communication in the prostate gland"
+    revista: "Developmental Dynamics"
+    volume: "250(5), 618-628"
+    doi: 10.1002/dvdy.281
+  - ano: 2021
+    tipo: artigo
+    autores: "Zhang Z, Luo S, Barbosa GO, Bai M, Kornberg TB, Ma DK"
+    titulo: "The conserved transmembrane protein TMEM-39 coordinates with COPII to promote collagen secretion and regulate ER stress response"
+    revista: "PLoS Genetics"
+    volume: "17(2), e1009317"
+    doi: 10.1371/journal.pgen.1009317
+  - ano: 2021
+    tipo: artigo
+    autores: "Santos NJ, Barquilha CN, Barbosa IC, Macedo RT, Lima FO, Justulin LA, Barbosa GO, Carvalho HF, Felisbino SL"
+    titulo: "Syndecan family gene and protein expression and their prognostic values for prostate cancer"
+    revista: "International Journal of Molecular Sciences"
+    volume: "22(16), 8669"
+    doi: 10.3390/ijms22168669
+  - ano: 2021
+    tipo: preprint
+    autores: "Maktura GC, Dias TL, Zambalde ÉP, Brenha B, Amorim MR, Santos LN, Buscaratti L, de Angeli Elston JG, Mara C, Mancini MCS, Pavan ICB, Toledo-Teixeira DA, Bispo-dos-Santos K, Parise PL, Muraro SP, de Souza GF, Morelli AP, da Silva LGS, de Castro ÍMS, Barbosa GO, Ludwig RG, Knittel TL, Saccon TD, Mori MA, Granja F, Carvalho HF, da Silva LLP, Nakaya HI, Proenca-Modena JL, Simabuco FM, Marques-Souza H"
+    titulo: "Increased mTOR signaling, impaired autophagic flux and cell-to-cell viral transmission are hallmarks of SARS-CoV-2 infection"
+    revista: "bioRxiv"
+    doi: 10.1101/2021.10.13.464225
+  # ---------------------------------------------------------------- 2020
+  - ano: 2020
+    tipo: artigo
+    autores: "Zhang Z, Bai M, Barbosa GO, Chen A, Wei Y, Luo S, Wang X, Wang B, Tsukui T, Li H, Sheppard D, Kornberg TB, Ma DK"
+    titulo: "Broadly conserved roles of TMEM131 family proteins in intracellular collagen assembly and secretory cargo trafficking"
+    revista: "Science Advances"
+    volume: "6(7), eaay7667"
+    doi: 10.1126/sciadv.aay7667
+  - ano: 2020
+    tipo: artigo
+    autores: "Nishan U, da Rosa-Ribeiro R, Damas-Souza DM, Barbosa GO, Carvalho HF"
+    titulo: "Transcriptional regulators and regulatory pathways involved in prostate gland adaptation to a hypoandrogen environment"
+    revista: "Genetics and Molecular Biology"
+    volume: "42(4), e20180362"
+    doi: 10.1590/1678-4685-GMB-2018-0362
+  # ---------------------------------------------------------------- 2019
+  - ano: 2019
+    tipo: artigo
+    autores: "Barbosa GO, Silva JAF, Siqueira-Berti A, Nishan U, Rosa-Ribeiro R, Oliveira SBP, Baratti MO, Ferrucci D, Santana JCO, Damas-Souza DM, Bruni-Cardoso A, Augusto TM, Corrêa-da-Silva F, Moraes-Vieira PM, Stach-Machado DR, Felisbino SL, Menezes GB, Cesar CL, Carvalho HF"
+    titulo: "Castration-induced prostate epithelial cell apoptosis results from targeted oxidative stress attack of M1<sub>42</sub>-macrophages"
+    revista: "Journal of Cellular Physiology"
+    volume: "234(10), 19048-19058"
+    doi: 10.1002/jcp.28544
+  - ano: 2019
+    tipo: artigo
+    autores: "Barbosa GO, Augusto TM, Bruni-Cardoso A, Carvalho HF"
+    titulo: "The role of SDF1 in prostate epithelial morphogenesis"
+    revista: "Journal of Cellular Physiology"
+    volume: "234(5), 6886-6897"
+    doi: 10.1002/jcp.27447
+  - ano: 2019
+    tipo: artigo
+    autores: "Barbosa GO, Bruni-Cardoso A, da Silva Pinhal MA, Augusto TM, Carvalho HF"
+    titulo: "Heparanase-1 activity and the early postnatal prostate development"
+    revista: "Developmental Dynamics"
+    volume: "248(3), 211-220"
+    doi: 10.1002/dvdy.12
+  # ---------------------------------------------------------------- 2018
+  - ano: 2018
+    tipo: artigo
+    autores: "Natal RA, Vassallo J, Paiva GR, Pelegati VB, Barbosa GO, Mendonça GR, Bondarik C, Derchain SF, Carvalho HF, Lima CS, Cesar CL, Sarian LO"
+    titulo: "Collagen analysis by second-harmonic generation microscopy predicts outcome of luminal breast cancer"
+    revista: "Tumour Biology"
+    volume: "40(4), 1010428318770953"
+    doi: 10.1177/1010428318770953
+  - ano: 2018
+    tipo: artigo
+    autores: "Silva JAF, Bruni-Cardoso A, Augusto TM, Damas-Souza DM, Barbosa GO, Felisbino SL, Stach-Machado DR, Carvalho HF"
+    titulo: "Macrophage roles in the clearance of apoptotic cells and control of inflammation in the prostate gland after castration"
+    revista: "The Prostate"
+    volume: "78(2), 95-103"
+    doi: 10.1002/pros.23449
+  # ---------------------------------------------------------------- 2017
+  - ano: 2017
+    tipo: revisao
+    autores: "Barbosa GO, Cervigne NK, Carvalho HF, Augusto TM"
+    titulo: "Heparanase 1 involvement in prostate physiopathology"
+    revista: "Cell Biology International"
+    volume: "41(11), 1194-1202"
+    doi: 10.1002/cbin.10748
+  # ---------------------------------------------------------------- 2016
+  - ano: 2016
+    tipo: artigo
+    autores: "Nascimento LF, Souza GF, Morari J, Barbosa GO, Solon C, Moura RF, Victório SC, Ignácio-Souza LM, Razolli DS, Carvalho HF, Velloso LA"
+    titulo: "n-3 fatty acids induce neurogenesis of predominantly POMC-expressing cells in the hypothalamus"
+    revista: "Diabetes"
+    volume: "65(3), 673-686"
+    doi: 10.2337/db15-0008
+  - ano: 2016
+    tipo: revisao
+    autores: "Adur J, Barbosa GO, Pelegati VB, Baratti MO, Cesar CL, Casco VH, Carvalho HF"
+    titulo: "Multimodal and non-linear optical microscopy applications in reproductive biology"
+    revista: "Microscopy Research and Technique"
+    volume: "79(7), 567-582"
+    doi: 10.1002/jemt.22684
+  - ano: 2016
+    tipo: artigo
+    autores: "Freria CM, Bernardes D, Almeida GL, Simões GF, Barbosa GO, Oliveira AL"
+    titulo: "Impairment of toll-like receptors 2 and 4 leads to compensatory mechanisms after sciatic nerve axotomy"
+    revista: "Journal of Neuroinflammation"
+    volume: "13(1), 118"
+    doi: 10.1186/s12974-016-0579-6
+  - ano: 2016
+    tipo: artigo
+    autores: "Camargo RA, Barbosa GO, Possignolo IP, Peres LE, Lam E, Lima JE, Figueira A, Marques-Souza H"
+    titulo: "RNA interference as a gene silencing tool to control *Tuta absoluta* in tomato (*Solanum lycopersicum*)"
+    revista: "PeerJ"
+    volume: "4, e2673"
+    doi: 10.7717/peerj.2673
+  - ano: 2016
+    tipo: artigo
+    autores: "Gonçalves CCS, da Costa BZ, Lima MLSO, Fiorito GF, Ruiz ALTG, de Oliveira SBP, Barbosa GO, de Carvalho HF, Marsaioli AJ"
+    titulo: "Enzymatic profiling in prostate and breast cancer cells: phosphate hydrolysis and alcohol oxidation"
+    revista: "Tetrahedron"
+    volume: "72, 7235-7240"
+  # ---------------------------------------------------------------- 2015
+  - ano: 2015
+    tipo: artigo
+    autores: "Nishan U, Damas-Souza DM, Barbosa GO, Muhammad N, Rahim A, Carvalho HF"
+    titulo: "New transcription factors involved with postnatal ventral prostate gland development in male Wistar rats during the first week"
+    revista: "Life Sciences"
+    volume: "143, 168-173"
+    doi: 10.1016/j.lfs.2015.10.036
+  - ano: 2015
+    tipo: artigo
+    autores: "Godoy JA, Carneiro GD, Sielski MS, Barbosa GO, Werneck CC, Vicente CP"
+    titulo: "Combined dermatan sulfate and endothelial progenitor cell treatment: action on the initial inflammatory response after arterial injury in C57BL/6 mice"
+    revista: "Cytotherapy"
+    volume: "17(10), 1447-1464"
+    doi: 10.1016/j.jcyt.2015.07.002
+  # ---------------------------------------------------------------- 2014
+  - ano: 2014
+    tipo: artigo
+    autores: "Rosa-Ribeiro R, Nishan U, Vidal RO, Barbosa GO, Reis LO, Cesar CL, Carvalho HF"
+    titulo: "Transcription factors involved in prostate gland adaptation to androgen deprivation"
+    revista: "PLoS One"
+    volume: "9(6), e97080"
+    doi: 10.1371/journal.pone.0097080
+  - ano: 2014
+    tipo: artigo
+    autores: "Ramos-Filho AC, Shah A, Augusto TM, Barbosa GO, Leiria LO, de Carvalho HF, Antunes E, Grant AD"
+    titulo: "Menthol inhibits detrusor contractility independently of TRPM8 activation"
+    revista: "PLoS One"
+    volume: "9(11), e111616"
+    doi: 10.1371/journal.pone.0111616
+  - ano: 2014
+    tipo: artigo
+    autores: "Rosa-Ribeiro R, Barbosa GO, Kühne F, Carvalho HF"
+    titulo: "Desquamation is a novel phenomenon for collective prostate epithelial cell deletion after castration"
+    revista: "Histochemistry and Cell Biology"
+    volume: "141(2), 213-220"
+    doi: 10.1007/s00418-013-1152-3
+
+  # ---------------------------------------------------------------- patente
+  - ano: 2021
+    tipo: patente
+    autores: "Marsaioli AJ, de Oliveira SBP, Oliveira Barbosa G, Gonçalves CCS, de Carvalho HF"
+    titulo: "Sondas fluorogênicas, processo de obtenção de sondas fluorogênicas, compostos orgânicos e usos"
+    revista: "INPI"
+    volume: "BR1020140159630 (depósito 2014, concessão 2021)"
+  # ---------------------------------------------------------------- software
+  - ano: ""
+    tipo: software
+    autores: "Barbosa GO"
+    titulo: "FlyStock: a free web app for managing *Drosophila* stock collections"
+    revista: "Zenodo"
+    doi: 10.5281/zenodo.24605635
+    codigo: https://github.com/guiolive-spot/flystock-app
+  - ano: ""
+    tipo: software
+    autores: "Barbosa GO"
+    titulo: "LIC construct & primer design tool (v2)"
+    revista: "Zenodo"
+    doi: 10.5281/zenodo.24837903
+    codigo: https://github.com/guiolive-spot/lic-construct-primer-design-tool
+
+# DOIs ou títulos de itens importados que NÃO devem aparecer no site
+# (o preprint do artigo de FGF foi publicado na Development em 2026):
+ocultar:
+  - 10.64898/2026.03.24.714045

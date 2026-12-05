@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<header class="cab-pagina"><div class="secao-in"><h1>{{ t.nav_pesquisa }}</h1><div class="lead">{{ loc(lab, 'apresentacao') | md | safe }}</div></div></header>
+<section class="secao"><div class="secao-in">
+  {% for l in pesquisa.linhas %}
+  <article class="linha linha--longa">
+    <span class="linha-num">{{ "%02d" % loop.index }}</span>
+    <div>
+      <h2>{{ loc(l, 'titulo') }}</h2>
+      {{ loc(l, 'resumo') | md | safe }}
+      {% set pal = loc(l, 'palavras') %}
+      {% if pal %}<p class="tags">{% for tg in pal %}<span class="etiqueta etiqueta--leve">{{ tg }}</span>{% endfor %}</p>{% endif %}
+    </div>
+    {% if l.imagem %}<img src="{{ root }}{{ l.imagem }}" alt="" loading="lazy">{% endif %}
+  </article>
+  {% endfor %}
+  {% set tec = loc(pesquisa, 'tecnicas') %}
+  {% if tec %}
+  <h2 class="tit-secao">{{ t.pesquisa_abordagens }}</h2>
+  <p class="tags">{% for tg in tec %}<span class="etiqueta">{{ tg }}</span>{% endfor %}</p>
+  {% endif %}
+  {% if pesquisa.financiamento %}
+  <h2 class="tit-secao">{{ t.pesquisa_financiamento }}</h2>
+  <ul class="lista-simples">{% for f in pesquisa.financiamento %}<li><strong>{{ f.agencia }}</strong>{% if f.processo %} – {{ f.processo }}{% endif %}{% if f.titulo %}: {{ loc(f, 'titulo') }}{% endif %}</li>{% endfor %}</ul>
+  {% endif %}
+</div></section>
+{% endblock %}

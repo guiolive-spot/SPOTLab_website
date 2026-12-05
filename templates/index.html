@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block conteudo %}
+<section class="hero">
+  <div class="hero-in">
+    <div class="hero-txt">
+      <p class="sobretitulo">{{ loc(lab, 'departamento') }} · IB · UNICAMP</p>
+      <h1 class="hero-tit">{{ loc(lab, 'nome') | iniciais_spot | safe }}</h1>
+      <div class="hero-lead">{{ loc(lab, 'apresentacao') | md | safe }}</div>
+      <p class="botoes"><a class="bt" href="pesquisa.html">{{ t.inicio_bt_pesquisa }}</a><a class="bt bt--contorno" href="junte-se.html">{{ t.inicio_bt_junte }}</a></p>
+    </div>
+    <img class="hero-mosca" src="{{ root }}assets/img/spot-fly.png" alt="">
+  </div>
+</section>
+
+<section class="secao">
+  <div class="secao-in">
+    <h2 class="tit-secao">{{ t.nav_pesquisa }}</h2>
+    <div class="grade grade--3">
+      {% for l in pesquisa.linhas %}
+      <article class="linha">
+        <span class="linha-num">{{ "%02d" % loop.index }}</span>
+        <h3>{{ loc(l, 'titulo') }}</h3>
+        {{ loc(l, 'resumo') | md | safe }}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% if noticias %}
+<section class="secao secao--cinza">
+  <div class="secao-in">
+    <div class="tit-linha"><h2 class="tit-secao">{{ t.nav_noticias }}</h2><a href="noticias.html" class="ver-tudo">{{ t.todas_noticias }}</a></div>
+    <div class="grade grade--3">
+      {% for n in noticias[:3] %}{{ m.cartao_noticia(n, root, lroot, t, loc, fdata) }}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="secao">
+  <div class="secao-in">
+    <div class="tit-linha"><h2 class="tit-secao">{{ t.pubs_destaque }}</h2><a href="publicacoes.html" class="ver-tudo">{{ t.todas }}</a></div>
+    <ul class="pubs">
+      {% for p in pubs_lista if p.destaque %}{{ m.pub(p, t) }}{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="secao secao--escura">
+  <div class="secao-in">
+    <div class="tit-linha"><h2 class="tit-secao">{{ t.ferramentas_abertas }}</h2><a href="ferramentas.html" class="ver-tudo">{{ t.ver_todas }}</a></div>
+    <div class="grade grade--3">
+      {% for f in ferramentas.lista[:3] %}{{ m.ferramenta(f, t, loc) }}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="secao chamada">
+  <div class="secao-in chamada-in">
+    <h2>{{ t.acompanhe }}</h2>
+    <p>{{ t.acompanhe_txt }}</p>
+    <p class="botoes">
+      <a class="bt" href="{{ lab.redes.instagram }}">Instagram</a>
+      <a class="bt bt--contorno" href="{{ lab.redes.linkedin }}">LinkedIn</a>
+    </p>
+  </div>
+</section>
+{% endblock %}

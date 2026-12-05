@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<header class="cab-pagina"><div class="secao-in"><h1>{{ t.nav_divulgacao }}</h1><p class="lead">{{ t.div_lead }}</p></div></header>
+<section class="secao"><div class="secao-in"><div class="grade grade--2">
+{% for o in outreach.lista %}
+<article class="card">
+  {% if o.imagem %}<img class="card-img" src="{{ root }}{{ o.imagem }}" alt="" loading="lazy">{% endif %}
+  <div class="card-corpo">
+    <p class="meta"><span class="etiqueta">{{ t.tipos_out[o.tipo] }}</span>{% if o.data %}{{ fdata(o.data) }}{% endif %}</p>
+    <h3>{{ loc(o, 'titulo') }}</h3>
+    <p>{{ loc(o, 'resumo') }}</p>
+    {% if o.link %}<p><a class="ver-tudo" href="{{ o.link }}">{{ t.saiba_mais }}</a></p>{% endif %}
+  </div>
+</article>
+{% endfor %}
+</div></div></section>
+{% endblock %}

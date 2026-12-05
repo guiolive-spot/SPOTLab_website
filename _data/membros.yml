@@ -1,0 +1,178 @@
+# Equipe. Grupos aparecem nesta ordem no site. Traduções em campos _en / _es.
+# Campos por pessoa:
+#   slug (único, sem acento), nome, cargo, foto (assets/media/equipe/<slug>.jpg), desde (ano),
+#   projeto, bolsa, bio, interesses [lista], formacao [lista de {ano, titulo, local}],
+#   links {email, lattes, orcid, scholar, github, linkedin}, ate (ano de saída — vai para ex-membros)
+# Fonte inicial: Currículo Lattes do coordenador (nov/2026).
+grupos:
+  - {id: coordenacao, titulo: Coordenação, titulo_en: Principal investigator, titulo_es: Coordinación}
+  - {id: posdoc, titulo: Pós-doutorado, titulo_en: Postdocs, titulo_es: Posdoctorado}
+  - {id: doutorado, titulo: Doutorado, titulo_en: PhD students, titulo_es: Doctorado}
+  - {id: mestrado, titulo: Mestrado, titulo_en: MSc students, titulo_es: Maestría}
+  - {id: ic, titulo: Iniciação científica, titulo_en: Undergraduate researchers, titulo_es: Iniciación científica}
+  - {id: tecnico, titulo: Técnicos e colaboradores, titulo_en: Staff and collaborators, titulo_es: Técnicos y colaboradores}
+  - {id: ex, titulo: Ex-membros, titulo_en: Alumni, titulo_es: Exmiembros}
+
+pessoas:
+  # ------------------------------------------------------------------ coordenação
+  - slug: guilherme-barbosa
+    grupo: coordenacao
+    nome: Guilherme Oliveira Barbosa
+    cargo: Professor Doutor e coordenador do laboratório
+    cargo_en: Assistant Professor and lab head
+    cargo_es: Profesor Doctor y coordinador del laboratorio
+    desde: 2023
+    foto: assets/media/equipe/guilherme-barbosa.jpg
+    bio: >
+      Professor do Departamento de Biologia Estrutural e Funcional do Instituto de Biologia da UNICAMP
+      desde 2023, onde criou o SPOT. Estuda o papel dos proteoglicanos de heparan sulfato na sinalização
+      parácrina. No doutorado (UNICAMP, bolsa FAPESP) investigou a heparanase e a sinalização extracelular
+      no desenvolvimento da próstata, com estágio na University of California, San Diego (BEPE/FAPESP).
+      No pós-doutorado na University of California, San Francisco (UCSF), no laboratório de Thomas Kornberg,
+      estudou heparan sulfato, citonemas e a exportação de morfógenos em *Drosophila*. Também ensina
+      análise quantitativa de imagens, coordena o setor educativo do Museu Exploratório de Ciências da
+      UNICAMP e organiza os encontros da rede FlyPower.
+    bio_en: >
+      Assistant Professor in the Department of Structural and Functional Biology at the UNICAMP Institute of
+      Biology since 2023, where he founded SPOT. He studies the role of heparan sulfate proteoglycans in
+      paracrine signaling. His PhD (UNICAMP, FAPESP fellowship) addressed heparanase and extracellular
+      signaling in prostate development, including a research stay at the University of California, San Diego
+      (BEPE/FAPESP). As a postdoc at the University of California, San Francisco (UCSF), in Thomas Kornberg's
+      lab, he studied heparan sulfate, cytonemes and morphogen export in *Drosophila*. He also teaches
+      quantitative image analysis, coordinates the education team of the UNICAMP Exploratory Science Museum
+      and organizes the FlyPower network meetings.
+    bio_es: >
+      Profesor del Departamento de Biología Estructural y Funcional del Instituto de Biología de la UNICAMP
+      desde 2023, donde creó SPOT. Estudia el papel de los proteoglicanos de heparán sulfato en la
+      señalización paracrina. En el doctorado (UNICAMP, beca FAPESP) investigó la heparanasa y la señalización
+      extracelular en el desarrollo de la próstata, con una estancia en la University of California, San Diego
+      (BEPE/FAPESP). En el posdoctorado en la University of California, San Francisco (UCSF), en el laboratorio
+      de Thomas Kornberg, estudió el heparán sulfato, los citonemas y la exportación de morfógenos en
+      *Drosophila*. También enseña análisis cuantitativo de imágenes, coordina el área educativa del Museo
+      Exploratorio de Ciencias de la UNICAMP y organiza los encuentros de la red FlyPower.
+    interesses: [sinalização parácrina, heparan sulfato, morfógenos, citonemas, Drosophila, análise de imagens]
+    interesses_en: [paracrine signaling, heparan sulfate, morphogens, cytonemes, Drosophila, image analysis]
+    interesses_es: [señalización paracrina, heparán sulfato, morfógenos, citonemas, Drosophila, análisis de imágenes]
+    formacao:
+      - {ano: "2023 –", titulo: "Professor Doutor, Instituto de Biologia", titulo_en: "Assistant Professor, Institute of Biology", titulo_es: "Profesor Doctor, Instituto de Biología", local: "UNICAMP"}
+      - {ano: "2017 – 2022", titulo: "Pós-doutorado (laboratório de Thomas Kornberg)", titulo_en: "Postdoctoral fellow (Thomas Kornberg lab)", titulo_es: "Posdoctorado (laboratorio de Thomas Kornberg)", local: "University of California, San Francisco (UCSF)"}
+      - {ano: "2014 – 2015", titulo: "Pesquisador visitante (BEPE/FAPESP)", titulo_en: "Visiting scholar (BEPE/FAPESP)", titulo_es: "Investigador visitante (BEPE/FAPESP)", local: "University of California, San Diego (UCSD)"}
+      - {ano: "2011 – 2015", titulo: "Doutorado em Biologia Celular e Estrutural – “Atividade da heparanase e seu papel na modulação da sinalização extracelular no desenvolvimento prostático” (orientador: Hernandes F. Carvalho; bolsa FAPESP)", titulo_en: "PhD in Cellular and Structural Biology – heparanase activity and its role in modulating extracellular signaling in prostate development (advisor: Hernandes F. Carvalho; FAPESP fellowship)", titulo_es: "Doctorado en Biología Celular y Estructural – actividad de la heparanasa y su papel en la modulación de la señalización extracelular en el desarrollo prostático (director: Hernandes F. Carvalho; beca FAPESP)", local: "UNICAMP"}
+      - {ano: "2007 – 2010", titulo: "Graduação em Ciências Biológicas", titulo_en: "BSc in Biological Sciences", titulo_es: "Licenciatura en Ciencias Biológicas", local: "UNICAMP"}
+    links:
+      email: guiolive@unicamp.br
+      orcid: https://orcid.org/0000-0002-5881-0896
+      lattes: http://lattes.cnpq.br/6498113203302307
+      scholar: https://scholar.google.com/citations?user=Y5gDcMEAAAAJ&hl=pt-BR
+      github: https://github.com/guiolive-spot
+      linkedin: https://www.linkedin.com/in/guilherme-oliveira-barbosa-951730146/
+    cv: ""   # PDF opcional em assets/media/cv/
+
+  # ------------------------------------------------------------------ mestrado
+  - slug: geovana-carneiro
+    grupo: mestrado
+    nome: Geovana Almeida Carneiro
+    cargo: Mestranda – PPG Biologia Molecular e Morfofuncional (UNICAMP)
+    cargo_en: MSc student – Molecular and Morphofunctional Biology Graduate Program (UNICAMP)
+    cargo_es: Estudiante de maestría – Posgrado en Biología Molecular y Morfofuncional (UNICAMP)
+    desde: 2024
+    bolsa: FAPESP
+    projeto: Determinação e caracterização bioquímica dos resíduos de interação com heparan sulfato nos morfógenos Hedgehog, Decapentaplegic e Wingless
+    projeto_en: Identification and biochemical characterization of heparan sulfate–interacting residues in the morphogens Hedgehog, Decapentaplegic and Wingless
+    projeto_es: Determinación y caracterización bioquímica de los residuos de interacción con heparán sulfato en los morfógenos Hedgehog, Decapentaplegic y Wingless
+    bio: >
+      Purifica os morfógenos Hedgehog, Decapentaplegic e Wingless de *Drosophila* e caracteriza sua afinidade
+      por heparina para mapear os resíduos que interagem com o heparan sulfato. Recebeu Menção Honrosa na
+      Reunião da Sociedade Brasileira de Biofísica (2025).
+    bio_en: >
+      Purifies the *Drosophila* morphogens Hedgehog, Decapentaplegic and Wingless and characterizes their heparin
+      affinity to map the residues that interact with heparan sulfate. Received an Honorable Mention at the
+      Brazilian Biophysical Society Meeting (2025).
+    bio_es: >
+      Purifica los morfógenos Hedgehog, Decapentaplegic y Wingless de *Drosophila* y caracteriza su afinidad por
+      la heparina para mapear los residuos que interactúan con el heparán sulfato. Recibió una Mención Honorífica
+      en la Reunión de la Sociedad Brasileña de Biofísica (2025).
+    links: {}
+
+  # ------------------------------------------------------------------ iniciação científica
+  - slug: flavia-marcone
+    grupo: ic
+    nome: Flávia Paniza Marcone
+    cargo: Iniciação científica – Ciências Biológicas
+    cargo_en: Undergraduate researcher – Biological Sciences
+    cargo_es: Iniciación científica – Ciencias Biológicas
+    desde: 2026
+    projeto: Investigando o papel do heparan sulfato na tumorigênese em Drosophila
+    projeto_en: Investigating the role of heparan sulfate in tumorigenesis in Drosophila
+    projeto_es: Investigando el papel del heparán sulfato en la tumorigénesis en Drosophila
+    links: {}
+  - slug: otavio-campolina
+    grupo: ic
+    nome: Otávio França Campolina
+    cargo: Iniciação científica – Ciências Biológicas
+    cargo_en: Undergraduate researcher – Biological Sciences
+    cargo_es: Iniciación científica – Ciencias Biológicas
+    desde: 2025
+    bolsa: CNPq
+    projeto: Heparan sulfato na sinalização parácrina de Decapentaplegic/BMP em Drosophila melanogaster
+    projeto_en: Heparan sulfate in Decapentaplegic/BMP paracrine signaling in Drosophila melanogaster
+    projeto_es: Heparán sulfato en la señalización paracrina de Decapentaplegic/BMP en Drosophila melanogaster
+    links: {}
+  - slug: joao-carrasco
+    grupo: ic
+    nome: João Rocha Puntel Carrasco
+    cargo: Iniciação científica – Ciências Biológicas
+    cargo_en: Undergraduate researcher – Biological Sciences
+    cargo_es: Iniciación científica – Ciencias Biológicas
+    desde: 2025
+    bolsa: CNPq
+    projeto: Heparan sulfato na sinalização parácrina de Hedgehog/SHH em Drosophila melanogaster
+    projeto_en: Heparan sulfate in Hedgehog/SHH paracrine signaling in Drosophila melanogaster
+    projeto_es: Heparán sulfato en la señalización paracrina de Hedgehog/SHH en Drosophila melanogaster
+    links: {}
+  - slug: rafael-reis
+    grupo: ic
+    nome: Rafael Agostini dos Reis
+    cargo: Iniciação científica – Ciências Biológicas
+    cargo_en: Undergraduate researcher – Biological Sciences
+    cargo_es: Iniciación científica – Ciencias Biológicas
+    desde: 2025
+    projeto: Heparan sulfato na sinalização parácrina de Wingless/WNT em Drosophila melanogaster
+    projeto_en: Heparan sulfate in Wingless/WNT paracrine signaling in Drosophila melanogaster
+    projeto_es: Heparán sulfato en la señalización paracrina de Wingless/WNT en Drosophila melanogaster
+    links: {}
+
+  # ------------------------------------------------------------------ ex-membros
+  - slug: eduardo-figueira
+    grupo: ic
+    nome: Eduardo Melchior e Figueira
+    cargo: Iniciação científica – Medicina
+    cargo_en: Undergraduate researcher – Medicine
+    cargo_es: Iniciación científica – Medicina
+    ate: 2024
+    projeto: Localização subcelular in vitro da via biossintética de Hedgehog/Hh
+    projeto_en: In vitro subcellular localization of the Hedgehog/Hh biosynthetic pathway
+    projeto_es: Localización subcelular in vitro de la vía biosintética de Hedgehog/Hh
+    links: {}
+  - slug: julia-rocha
+    grupo: ic
+    nome: Júlia Cury Mattoso Rocha
+    cargo: Iniciação científica – Medicina
+    cargo_en: Undergraduate researcher – Medicine
+    cargo_es: Iniciación científica – Medicina
+    ate: 2024
+    projeto: Localização subcelular in vitro da via biossintética de Wingless/WNT
+    projeto_en: In vitro subcellular localization of the Wingless/WNT biosynthetic pathway
+    projeto_es: Localización subcelular in vitro de la vía biosintética de Wingless/WNT
+    links: {}
+  - slug: pedro-figueiredo
+    grupo: ic
+    nome: Pedro Neves Figueiredo
+    cargo: Iniciação científica – Medicina
+    cargo_en: Undergraduate researcher – Medicine
+    cargo_es: Iniciación científica – Medicina
+    ate: 2024
+    projeto: Localização subcelular in vitro da via biossintética de Decapentaplegic/BMP
+    projeto_en: In vitro subcellular localization of the Decapentaplegic/BMP biosynthetic pathway
+    projeto_es: Localización subcelular in vitro de la vía biosintética de Decapentaplegic/BMP
+    links: {}

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block descricao %}{{ p.nome }} – {{ loc(p, 'cargo') }}, SPOT (UNICAMP).{% endblock %}
+{% block conteudo %}
+<section class="secao"><div class="secao-in perfil">
+  <div class="perfil-foto">
+    {% if p.foto %}<img src="{{ root }}{{ p.foto }}" alt="{{ t.foto_de }} {{ p.nome }}">{% else %}<span class="avatar avatar--g" aria-hidden="true">{{ m.iniciais(p.nome) }}</span>{% endif %}
+    <ul class="perfil-links">
+      {% set L = p.links or {} %}
+      {% if L.email %}<li><a href="mailto:{{ L.email }}">{{ t.email }}</a></li>{% endif %}
+      {% if L.orcid %}<li><a href="{{ L.orcid }}">ORCID</a></li>{% endif %}
+      {% if L.scholar %}<li><a href="{{ L.scholar }}">Google Scholar</a></li>{% endif %}
+      {% if L.lattes %}<li><a href="{{ L.lattes }}">{{ loc(lab.perfis[2], 'nome') if lab.perfis and lab.perfis|length > 2 else 'Lattes' }}</a></li>{% endif %}
+      {% if L.github %}<li><a href="{{ L.github }}">GitHub</a></li>{% endif %}
+      {% if L.linkedin %}<li><a href="{{ L.linkedin }}">LinkedIn</a></li>{% endif %}
+      {% if p.cv %}<li><a href="{{ root }}{{ p.cv }}">{{ t.cv_pdf }}</a></li>{% endif %}
+    </ul>
+  </div>
+  <div>
+    <p class="sobretitulo"><a href="{{ lroot }}equipe.html">{{ t.voltar_equipe }}</a></p>
+    <h1>{{ p.nome }}</h1>
+    <p class="lead">{{ loc(p, 'cargo') }}{% if p.desde %} · {{ t.desde }} {{ p.desde }}{% endif %}{% if p.ate %} {{ t.ate }} {{ p.ate }}{% endif %}</p>
+    {% if p.projeto %}<p><strong>{{ t.projeto }}:</strong> {{ loc(p, 'projeto') }}{% if p.bolsa %} <span class="etiqueta etiqueta--leve">{{ p.bolsa }}</span>{% endif %}</p>{% endif %}
+    {{ loc(p, 'bio') | md | safe }}
+    {% set inter = loc(p, 'interesses') %}
+    {% if inter %}<p class="tags">{% for tg in inter %}<span class="etiqueta etiqueta--leve">{{ tg }}</span>{% endfor %}</p>{% endif %}
+    {% if p.formacao %}
+    <h2 class="tit-secao">{{ t.formacao }}</h2>
+    <ul class="linha-tempo">{% for f in p.formacao %}<li>{% if f.ano %}<span class="ano">{{ f.ano }}</span>{% endif %}<strong>{{ loc(f, 'titulo') }}</strong> – {{ f.local }}</li>{% endfor %}</ul>
+    {% endif %}
+  </div>
+</div></section>
+{% endblock %}

@@ -1,0 +1,76 @@
+{% from "_bandeiras.html" import bandeira %}
+<!DOCTYPE html>
+<html lang="{{ idioma.html }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if titulo %}{{ titulo }} · {% endif %}SPOT · {{ loc(lab, 'nome') }}</title>
+<meta name="description" content="{% block descricao %}{{ loc(lab, 'apresentacao') | striptags | truncate(160) }}{% endblock %}">
+<meta property="og:title" content="{% if titulo %}{{ titulo }} · {% endif %}SPOT – UNICAMP">
+<meta property="og:description" content="{{ self.descricao() }}">
+<meta property="og:image" content="{{ base_url }}/assets/img/favicon-512.png">
+<meta property="og:locale" content="{{ idioma.html | replace('-', '_') }}">
+{% for i in idiomas %}<link rel="alternate" hreflang="{{ i.html }}" href="{{ base_url }}/{{ i.prefixo }}{{ pagina }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ base_url }}/{{ pagina }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ root }}assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="{{ root }}assets/img/favicon-180.png">
+<link rel="alternate" type="application/rss+xml" title="SPOT – {{ t.nav_noticias }}" href="{{ lroot }}feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ root }}assets/css/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">{{ t.pular }}</a>
+<div class="faixa-idiomas">
+  <nav class="idiomas" aria-label="{{ t.idioma }}">
+    {% for i in idiomas %}
+    <a href="{{ root }}{{ i.prefixo }}{{ pagina }}" hreflang="{{ i.html }}" lang="{{ i.html }}" title="{{ i.nome }}"{% if i.codigo == lang %} aria-current="true"{% endif %}>{{ bandeira(i.codigo) }}<span>{{ i.codigo | upper }}</span></a>
+    {% endfor %}
+  </nav>
+</div>
+<header class="topo">
+  <div class="topo-in">
+    <a class="marca" href="{{ lroot }}index.html" aria-label="SPOT">
+      <img src="{{ root }}assets/img/spot-labtag.png" alt="SPOT – {{ loc(lab, 'nome') }}">
+    </a>
+    <button class="menu-bt" aria-expanded="false" aria-controls="nav" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')!=='true');document.getElementById('nav').classList.toggle('aberto')">{{ t.menu }}</button>
+    <nav id="nav" class="nav">
+      {% set itens = [('pesquisa', t.nav_pesquisa), ('equipe', t.nav_equipe), ('publicacoes', t.nav_publicacoes), ('ferramentas', t.nav_ferramentas), ('divulgacao', t.nav_divulgacao), ('noticias', t.nav_noticias), ('junte-se', t.nav_junte)] %}
+      {% for slug, nome in itens %}
+      <a href="{{ lroot }}{{ slug }}.html"{% if ativo == slug %} aria-current="page"{% endif %}>{{ nome }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+{% block conteudo %}{% endblock %}
+</main>
+
+<footer class="rodape">
+  <div class="rodape-in">
+    <div>
+      <img class="rodape-mosca" src="{{ root }}assets/img/spot-fly-branca.png" alt="" width="72" height="72">
+      <p><strong>SPOT</strong> · {{ loc(lab, 'nome') }}<br>{{ loc(lab, 'departamento') }}<br>{{ loc(lab, 'unidade') }} · {{ loc(lab, 'instituicao') }}</p>
+    </div>
+    <div>
+      <h2 class="rodape-tit">{{ t.contato }}</h2>
+      <p>{{ lab.endereco }}</p>
+      <p><a href="mailto:{{ lab.email }}">{{ lab.email }}</a>{% if lab.telefone %}<br>{{ lab.telefone }}{% endif %}</p>
+    </div>
+    <div>
+      <h2 class="rodape-tit">{{ t.siga }}</h2>
+      <ul class="redes">
+        {% if lab.redes.instagram %}<li><a href="{{ lab.redes.instagram }}">Instagram</a></li>{% endif %}
+        {% if lab.redes.linkedin %}<li><a href="{{ lab.redes.linkedin }}">LinkedIn</a></li>{% endif %}
+        {% if lab.redes.github %}<li><a href="{{ lab.redes.github }}">GitHub</a></li>{% endif %}
+        {% for f in lab.perfis or [] %}<li><a href="{{ f.url }}">{{ loc(f, 'nome') }}</a></li>{% endfor %}
+        <li><a href="{{ lroot }}feed.xml">RSS</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="rodape-fim">© {{ ano }} SPOT · UNICAMP</p>
+</footer>
+</body>
+</html>

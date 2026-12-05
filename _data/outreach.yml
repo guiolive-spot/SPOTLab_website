@@ -1,0 +1,137 @@
+# Divulgação científica, extensão, ensino e comunidade. Traduções em campos _en / _es.
+# tipo: evento | texto | aula | midia | comunidade
+# Fonte inicial: Currículo Lattes do coordenador (nov/2026).
+lista:
+  - titulo: Experiência Thomas Morgan
+    titulo_en: The Thomas Morgan Experience
+    titulo_es: Experiencia Thomas Morgan
+    tipo: evento
+    data: ""
+    resumo: >
+      Atividade de divulgação do próprio SPOT, desde 2023: o público observa ao vivo o primeiro mutante
+      de *Drosophila* – a mosca de olhos brancos de Thomas Morgan – e descobre por que esse pequeno inseto
+      é tão importante para a história da ciência e para a pesquisa que fazemos hoje. Já esteve na
+      Unicamp de Portas Abertas (UPA) e no Museu Unicamp Portas Abertas (2024 e 2025) e no Viva Ciência 2025.
+    resumo_en: >
+      SPOT's own outreach activity since 2023: visitors observe the first *Drosophila* mutant – Thomas
+      Morgan's white-eyed fly – and find out why this tiny insect matters so much for the history of
+      science and for the research we do today. It has been part of UNICAMP Open Doors (UPA) and Museum
+      Open Doors (2024 and 2025) and of Viva Ciência 2025.
+    resumo_es: >
+      Actividad de divulgación del propio SPOT desde 2023: el público observa en vivo el primer mutante de
+      *Drosophila* – la mosca de ojos blancos de Thomas Morgan – y descubre por qué este pequeño insecto es
+      tan importante para la historia de la ciencia y para la investigación que hacemos hoy. Ya estuvo en
+      Unicamp de Puertas Abiertas (UPA) y en Museo Unicamp Puertas Abiertas (2024 y 2025) y en Viva Ciência 2025.
+    link: ""
+    imagem: ""
+
+  - titulo: "Da mosca-da-fruta ao genoma humano: 100 anos da Teoria do Gene"
+    titulo_en: "From the fruit fly to the human genome: 100 years of the Theory of the Gene"
+    titulo_es: "De la mosca de la fruta al genoma humano: 100 años de la Teoría del Gen"
+    tipo: evento
+    data: ""
+    resumo: >
+      Celebração do centenário de *The Theory of the Gene*, de Thomas Hunt Morgan, no Museu Exploratório
+      de Ciências, com cinema e divulgação científica – destaque no Jornal da UNICAMP e no blog The Node (2026).
+    resumo_en: >
+      A celebration of the centenary of Thomas Hunt Morgan's *The Theory of the Gene* at the Exploratory
+      Science Museum, with cinema and public outreach – featured in Jornal da UNICAMP and on The Node (2026).
+    resumo_es: >
+      Celebración del centenario de *The Theory of the Gene*, de Thomas Hunt Morgan, en el Museo Exploratorio
+      de Ciencias, con cine y divulgación científica – destacada en el Jornal da UNICAMP y en The Node (2026).
+    link: ""
+    imagem: ""
+
+  - titulo: Cartas Exploratórias de Ciências
+    titulo_en: Exploratory Science Letters
+    titulo_es: Cartas Exploratorias de Ciencias
+    tipo: comunidade
+    data: ""
+    resumo: >
+      Projeto de extensão, desde 2025, em que cientistas da UNICAMP trocam cartas manuscritas com
+      estudantes da rede pública de Campinas, aproximando a ciência do cotidiano escolar. Recebeu o 3º lugar
+      em apresentação oral (eixo Extensão) no XVII CAEB e foi destaque na imprensa local.
+    resumo_en: >
+      An outreach project, since 2025, in which UNICAMP scientists exchange handwritten letters with
+      public-school students in Campinas, bringing science into everyday school life. It won 3rd place for
+      oral presentation (Outreach track) at the XVII CAEB and was featured in the local press.
+    resumo_es: >
+      Proyecto de extensión, desde 2025, en el que científicos de la UNICAMP intercambian cartas manuscritas
+      con estudiantes de escuelas públicas de Campinas, acercando la ciencia a la vida escolar. Obtuvo el
+      3.er lugar en presentación oral (eje Extensión) en el XVII CAEB y fue destacado en la prensa local.
+    link: ""
+    imagem: ""
+
+  - titulo: FlyPower – rede de pesquisa biomédica com Drosophila
+    titulo_en: FlyPower – a biomedical Drosophila research network
+    titulo_es: FlyPower – red de investigación biomédica con Drosophila
+    tipo: comunidade
+    data: ""
+    resumo: >
+      O laboratório organiza os encontros presenciais da rede FlyPower, que reúne grupos brasileiros que usam
+      *Drosophila melanogaster* em pesquisa biomédica (II encontro em 2025, III em 2026). Os destaques de 2026
+      foram publicados no blog The Node: “From Bench to Bedside”.
+    resumo_en: >
+      The lab organizes the in-person meetings of the FlyPower network, which brings together Brazilian groups
+      using *Drosophila melanogaster* in biomedical research (2nd meeting in 2025, 3rd in 2026). Highlights of
+      the 2026 meeting were published on The Node: “From Bench to Bedside”.
+    resumo_es: >
+      El laboratorio organiza los encuentros presenciales de la red FlyPower, que reúne a grupos brasileños que
+      usan *Drosophila melanogaster* en investigación biomédica (II encuentro en 2025, III en 2026). Lo más
+      destacado de 2026 se publicó en el blog The Node: “From Bench to Bedside”.
+    link: ""
+    imagem: ""
+
+  - titulo: "How Drosophila can help health science labs do more with less in Brazil"
+    tipo: texto
+    data: ""
+    resumo: >
+      Texto de 2025 no blog Genes to Genomes, da Genetics Society of America, coassinado com Marcos T. Oliveira,
+      Nathane R. Rodrigues e Ricardo G. P. Ramos, sobre como a *Drosophila* pode ampliar a pesquisa em ciências
+      da saúde no Brasil.
+    resumo_en: >
+      A 2025 piece on the Genetics Society of America's Genes to Genomes blog, co-written with Marcos T. Oliveira,
+      Nathane R. Rodrigues and Ricardo G. P. Ramos, on how *Drosophila* can expand health science research in Brazil.
+    resumo_es: >
+      Texto de 2025 en el blog Genes to Genomes de la Genetics Society of America, escrito junto con Marcos T.
+      Oliveira, Nathane R. Rodrigues y Ricardo G. P. Ramos, sobre cómo *Drosophila* puede ampliar la investigación
+      en ciencias de la salud en Brasil.
+    link: https://genestogenomes.org/?p=88470
+    imagem: ""
+
+  - titulo: Cursos de análise de imagens e ferramentas de laboratório
+    titulo_en: Courses on image analysis and lab tools
+    titulo_es: Cursos de análisis de imágenes y herramientas de laboratorio
+    tipo: aula
+    data: ""
+    resumo: >
+      Desde 2011, cursos práticos de análise quantitativa de imagens com ImageJ/Fiji, microscopia confocal e
+      time-lapse, além do curso prático de Benchling (biologia molecular e caderno eletrônico de laboratório,
+      2024) e de “Biologia Quantitativa das Imagens” (2025).
+    resumo_en: >
+      Since 2011, hands-on courses on quantitative image analysis with ImageJ/Fiji and on confocal and
+      time-lapse microscopy, plus a hands-on Benchling course (molecular biology and electronic lab notebook,
+      2024) and “Quantitative Biology of Images” (2025).
+    resumo_es: >
+      Desde 2011, cursos prácticos de análisis cuantitativo de imágenes con ImageJ/Fiji y de microscopía confocal
+      y time-lapse, además del curso práctico de Benchling (biología molecular y cuaderno electrónico de
+      laboratorio, 2024) y de “Biología Cuantitativa de las Imágenes” (2025).
+    link: ""
+    imagem: ""
+
+  - titulo: Museu Exploratório de Ciências da UNICAMP
+    titulo_en: UNICAMP Exploratory Science Museum
+    titulo_es: Museo Exploratorio de Ciencias de la UNICAMP
+    tipo: comunidade
+    data: ""
+    resumo: >
+      Desde 2025, o coordenador do SPOT é coordenador adjunto do Museu Exploratório de Ciências e responsável
+      pelo setor Educativo/Difusão Científica, acompanhando a formação dos mediadores.
+    resumo_en: >
+      Since 2025, SPOT's PI has been deputy coordinator of the Exploratory Science Museum, in charge of its
+      education and science outreach team and of training its museum educators.
+    resumo_es: >
+      Desde 2025, el coordinador de SPOT es coordinador adjunto del Museo Exploratorio de Ciencias y responsable
+      del área Educativa/Difusión Científica, acompañando la formación de los mediadores.
+    link: ""
+    imagem: ""

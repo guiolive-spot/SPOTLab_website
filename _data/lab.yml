@@ -1,0 +1,54 @@
+# Informações gerais do laboratório. Campos marcados com TODO precisam ser confirmados.
+# Campos com _en / _es são as traduções (inglês / espanhol); sem eles, o site usa o português.
+sigla: SPOT
+nome: Sinalização Parácrina na Organização Tecidual
+nome_en: Paracrine Signaling in Tissue Organization
+nome_es: Señalización Paracrina en la Organización Tisular
+instituicao: Universidade Estadual de Campinas (UNICAMP)
+instituicao_en: University of Campinas (UNICAMP)
+instituicao_es: Universidad Estatal de Campinas (UNICAMP)
+unidade: Instituto de Biologia (IB)
+unidade_en: Institute of Biology (IB)
+unidade_es: Instituto de Biología (IB)
+departamento: Departamento de Biologia Estrutural e Funcional
+departamento_en: Department of Structural and Functional Biology
+departamento_es: Departamento de Biología Estructural y Funcional
+url: https://guiolive-spot.github.io/SPOTLab_website # quando o DNS do IB estiver pronto: https://www.spot.ib.unicamp.br (e criar o arquivo CNAME)
+endereco: "Instituto de Biologia, UNICAMP – Rua Monteiro Lobato, Cidade Universitária, Campinas – SP, 13083-862, Brasil"
+email: "guiolive@unicamp.br"
+telefone: "+55 19 3521-6248"
+mapa: ""   # link do Google Maps (opcional)
+
+redes:
+  instagram: https://www.instagram.com/spot.unicamp/
+  linkedin: https://www.linkedin.com/company/unicamp-spot/
+  github: https://github.com/guiolive-spot
+
+# Perfis acadêmicos do coordenador — fontes oficiais da lista de publicações
+perfis:
+  - nome: ORCID
+    url: https://orcid.org/0000-0002-5881-0896
+  - nome: Google Scholar
+    url: https://scholar.google.com/citations?user=Y5gDcMEAAAAJ&hl=pt-BR
+  - nome: Currículo Lattes
+    nome_en: Lattes CV
+    nome_es: Currículum Lattes
+    url: http://lattes.cnpq.br/6498113203302307
+
+apresentacao: >
+  O SPOT estuda como sinais parácrinos – proteínas secretadas que atuam em células vizinhas –
+  são transportados e interpretados para organizar tecidos durante o desenvolvimento e na doença.
+  Usamos a mosca-da-fruta *Drosophila melanogaster* como modelo, combinando genética, microscopia
+  ao vivo e análise de imagens.
+apresentacao_en: >
+  SPOT studies how paracrine signals – secreted proteins that act on neighboring cells – are
+  transported and interpreted to organize tissues during development and disease. We use the fruit
+  fly *Drosophila melanogaster* as a model, combining genetics, live microscopy and image analysis.
+apresentacao_es: >
+  SPOT estudia cómo las señales paracrinas – proteínas secretadas que actúan sobre células vecinas –
+  se transportan e interpretan para organizar los tejidos durante el desarrollo y la enfermedad.
+  Usamos la mosca de la fruta *Drosophila melanogaster* como modelo, combinando genética, microscopía
+  en vivo y análisis de imágenes.
+
+# Destaques numéricos da página inicial (opcional; deixe vazio para ocultar)
+numeros: []

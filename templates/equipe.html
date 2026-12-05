@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block conteudo %}
+<header class="cab-pagina"><div class="secao-in"><h1>{{ t.nav_equipe }}</h1><p class="lead">{{ t.equipe_lead }}</p></div></header>
+<section class="secao"><div class="secao-in">
+{% for g in membros.grupos %}
+  {% set pessoas = membros.pessoas | selectattr("grupo", "equalto", g.id) | list %}
+  {% if pessoas %}
+  <h2 class="tit-secao">{{ loc(g, 'titulo') }}</h2>
+  <div class="grade grade--pessoas{% if g.id == 'ex' %} grade--ex{% endif %}">
+    {% for p in pessoas %}
+    <a class="pessoa" href="equipe/{{ p.slug }}.html">
+      {% if p.foto %}<img src="{{ root }}{{ p.foto }}" alt="{{ t.foto_de }} {{ p.nome }}" loading="lazy">
+      {% else %}<span class="avatar" aria-hidden="true">{{ m.iniciais(p.nome) }}</span>{% endif %}
+      <span class="pessoa-nome">{{ p.nome }}</span>
+      <span class="pessoa-cargo">{{ loc(p, 'cargo') }}{% if p.ate %} ({% if p.desde and p.desde != p.ate %}{{ p.desde }}–{% endif %}{{ p.ate }}){% endif %}</span>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+{% endfor %}
+</div></section>
+{% endblock %}

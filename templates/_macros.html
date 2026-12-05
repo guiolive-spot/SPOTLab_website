@@ -1,0 +1,45 @@
+{% macro cartao_noticia(n, root, lroot, t, loc, fdata) %}
+<article class="card noticia">
+  <a href="{{ lroot }}noticias/{{ n.slug }}.html" class="card-link">
+    {% if n.imagem %}<img class="card-img" src="{% if not n.imagem.startswith('http') %}{{ root }}{% endif %}{{ n.imagem }}" alt="" loading="lazy">
+    {% else %}<div class="card-img card-img--vazio" aria-hidden="true"><span></span></div>{% endif %}
+    <div class="card-corpo">
+      <p class="meta">{% if n.categoria %}<span class="etiqueta">{{ t.categorias[n.categoria] }}</span>{% endif %}<time datetime="{{ n.data }}">{{ fdata(n.data) }}</time></p>
+      <h3>{{ loc(n, 'titulo') }}</h3>
+      <p>{{ loc(n, 'resumo') }}</p>
+    </div>
+  </a>
+</article>
+{% endmacro %}
+
+{% macro pub(p, t) %}
+<li class="pub">
+  <span class="pub-autores">{{ p.autores_html | safe }}</span>{% if p.ano %} ({{ p.ano }}).{% elif not (p.autores or "").endswith(".") %}.{% endif %}
+  <span class="pub-titulo">{{ p.titulo_html | safe }}</span>.
+  {% if p.revista %}<em>{{ p.revista }}</em>{% if p.volume %} {{ p.volume }}{% endif %}.{% endif %}
+  <span class="pub-links">
+    {% if p.tipo %}<span class="etiqueta etiqueta--leve">{{ t.tipos_pub[p.tipo] }}</span>{% endif %}
+    {% if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}
+    {% if p.pdf %}<a href="{{ p.pdf }}">PDF</a>{% endif %}
+    {% if p.codigo %}<a href="{{ p.codigo }}">{{ t.codigo }}</a>{% endif %}
+  </span>
+</li>
+{% endmacro %}
+
+{% macro ferramenta(f, t, loc) %}
+<article class="card ferramenta">
+  <div class="card-corpo">
+    <h3>{{ f.nome }}</h3>
+    <p>{{ loc(f, 'resumo') }}</p>
+    {% if f.publico %}<p class="meta">{{ t.para }}: {{ loc(f, 'publico') }}</p>{% endif %}
+    <p class="tags">{% for tg in loc(f, 'tags') or [] %}<span class="etiqueta etiqueta--leve">{{ tg }}</span>{% endfor %}</p>
+    <p class="botoes">
+      {% if f.app %}<a class="bt" href="{{ f.app }}">{{ t.abrir }}</a>{% endif %}
+      {% if f.codigo %}<a class="bt bt--contorno" href="{{ f.codigo }}">{{ t.codigo }}</a>{% endif %}
+      {% if f.doi %}<a class="bt bt--contorno" href="https://doi.org/{{ f.doi }}">{{ t.citar }}</a>{% endif %}
+    </p>
+  </div>
+</article>
+{% endmacro %}
+
+{% macro iniciais(nome) %}{% set partes = nome.split() %}{{ partes[0][0] }}{{ partes[-1][0] }}{% endmacro %}

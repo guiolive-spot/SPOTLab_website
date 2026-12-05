@@ -1,0 +1,84 @@
+# Linhas de pesquisa. Ordem = ordem no site. Traduções em campos _en / _es.
+linhas:
+  - titulo: Citonemas e sinalização por contato
+    titulo_en: Cytonemes and contact-mediated signaling
+    titulo_es: Citonemas y señalización por contacto
+    resumo: >
+      Citonemas são filopódios especializados que conectam células produtoras e receptoras de sinal.
+      Investigamos como essas extensões se formam, como se orientam e como entregam morfógenos
+      no disco imaginal de *Drosophila*, usando imagem ao vivo ex vivo e análise quantitativa.
+    resumo_en: >
+      Cytonemes are specialized filopodia that connect signal-producing and signal-receiving cells.
+      We investigate how these extensions form, how they find their targets and how they deliver
+      morphogens in the *Drosophila* imaginal disc, using ex vivo live imaging and quantitative analysis.
+    resumo_es: >
+      Los citonemas son filopodios especializados que conectan células productoras y receptoras de señal.
+      Investigamos cómo se forman estas extensiones, cómo se orientan y cómo entregan morfógenos en el
+      disco imaginal de *Drosophila*, usando imagen en vivo ex vivo y análisis cuantitativo.
+    palavras: [citonemas, filopódios, imagem ao vivo]
+    palavras_en: [cytonemes, filopodia, live imaging]
+    palavras_es: [citonemas, filopodios, imagen en vivo]
+    imagem: ""
+  - titulo: Heparan sulfato e morfógenos
+    titulo_en: Heparan sulfate and morphogens
+    titulo_es: Heparán sulfato y morfógenos
+    resumo: >
+      Morfógenos como Hedgehog, Decapentaplegic (Dpp), Wingless e FGF – equivalentes a Sonic Hedgehog,
+      BMP, WNT e FGF em humanos – dependem do heparan sulfato. Nossa linha central investiga o papel
+      intracelular dos proteoglicanos de heparan sulfato: como eles atuam já dentro da célula produtora
+      para exportar o sinal, quais resíduos dos morfógenos se ligam ao heparan sulfato (bioquímica de
+      proteínas purificadas) e onde, na via biossintética, essa interação acontece.
+    resumo_en: >
+      Morphogens such as Hedgehog, Decapentaplegic (Dpp), Wingless and FGF – counterparts of human Sonic
+      Hedgehog, BMP, WNT and FGF – depend on heparan sulfate. Our core research line investigates the
+      intracellular role of heparan sulfate proteoglycans: how they act inside the producing cell to export
+      the signal, which morphogen residues bind heparan sulfate (biochemistry of purified proteins) and
+      where in the biosynthetic pathway this interaction takes place.
+    resumo_es: >
+      Morfógenos como Hedgehog, Decapentaplegic (Dpp), Wingless y FGF – equivalentes a Sonic Hedgehog,
+      BMP, WNT y FGF en humanos – dependen del heparán sulfato. Nuestra línea central investiga el papel
+      intracelular de los proteoglicanos de heparán sulfato: cómo actúan dentro de la célula productora
+      para exportar la señal, qué residuos de los morfógenos se unen al heparán sulfato (bioquímica de
+      proteínas purificadas) y en qué punto de la vía biosintética ocurre esta interacción.
+    palavras: [heparan sulfato, proteoglicanos, Hh, Dpp, Wg, FGF, exportação de sinais]
+    palavras_en: [heparan sulfate, proteoglycans, Hh, Dpp, Wg, FGF, signal export]
+    palavras_es: [heparán sulfato, proteoglicanos, Hh, Dpp, Wg, FGF, exportación de señales]
+    imagem: ""
+  - titulo: Organização tecidual e doença
+    titulo_en: Tissue organization and disease
+    titulo_es: Organización tisular y enfermedad
+    resumo: >
+      Usamos a mosca como modelo biomédico para entender como falhas na comunicação parácrina
+      desorganizam tecidos. Um projeto em andamento investiga o papel do heparan sulfato e dos citonemas
+      na tumorigênese em *Drosophila*, conectando a nossa pesquisa básica a mecanismos do câncer.
+    resumo_en: >
+      We use the fly as a biomedical model to understand how failures in paracrine communication
+      disrupt tissues. An ongoing project investigates the role of heparan sulfate and cytonemes in
+      tumorigenesis in *Drosophila*, linking our basic research to cancer mechanisms.
+    resumo_es: >
+      Usamos la mosca como modelo biomédico para entender cómo las fallas en la comunicación paracrina
+      desorganizan los tejidos. Un proyecto en curso investiga el papel del heparán sulfato y de los
+      citonemas en la tumorigénesis en *Drosophila*, conectando nuestra investigación básica con
+      mecanismos del cáncer.
+    palavras: [tumorigênese, citonemas, modelo biomédico]
+    palavras_en: [tumorigenesis, cytonemes, biomedical model]
+    palavras_es: [tumorigénesis, citonemas, modelo biomédico]
+    imagem: ""
+
+tecnicas: [Genética de Drosophila, RNAi, CRISPR/Cas9, "Microscopia confocal, spinning disk e time-lapse", Split-GFP, Purificação de proteínas e afinidade por heparina, Análise quantitativa de imagens (ImageJ/Fiji)]
+tecnicas_en: [Drosophila genetics, RNAi, CRISPR/Cas9, "Confocal, spinning-disk and time-lapse microscopy", Split-GFP, Protein purification and heparin affinity, Quantitative image analysis (ImageJ/Fiji)]
+tecnicas_es: [Genética de Drosophila, RNAi, CRISPR/Cas9, "Microscopía confocal, spinning disk y time-lapse", Split-GFP, Purificación de proteínas y afinidad por heparina, Análisis cuantitativo de imágenes (ImageJ/Fiji)]
+
+financiamento:
+  - agencia: FAPESP
+    titulo: Bolsa de mestrado
+    titulo_en: MSc fellowship
+    titulo_es: Beca de maestría
+  - agencia: CNPq
+    titulo: Bolsas de iniciação científica
+    titulo_en: Undergraduate research fellowships
+    titulo_es: Becas de iniciación científica
+  # - agencia: FAPESP
+  #   processo: "20XX/XXXXX-X"
+  #   titulo: ""
+  #   link: ""

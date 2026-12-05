@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block conteudo %}
+<header class="cab-pagina"><div class="secao-in"><h1>{{ t.nav_publicacoes }}</h1><p class="lead">{{ t.pubs_lead }}</p>
+  <p class="fontes">{{ t.pubs_fontes }}
+  {% for f in lab.perfis %}<a class="bt bt--contorno bt--peq" href="{{ f.url }}">{{ loc(f, 'nome') }}</a>{% endfor %}</p>
+  {% if pubs_fontes %}<p class="meta">{{ t.pubs_importada }} {{ pubs_fontes | join(", ") }}.</p>{% endif %}
+</div></header>
+<section class="secao"><div class="secao-in">
+{% for ano, itens in pubs_por_ano %}
+  <h2 class="tit-ano">{{ ano }}</h2>
+  <ul class="pubs">{% for p in itens %}{{ m.pub(p, t) }}{% endfor %}</ul>
+{% endfor %}
+{% set sem_ano = pubs_sem_ano %}
+{% if sem_ano %}
+  <h2 class="tit-ano">{{ t.software_dados }}</h2>
+  <ul class="pubs">{% for p in sem_ano %}{{ m.pub(p, t) }}{% endfor %}</ul>
+{% endif %}
+</div></section>
+{% endblock %}

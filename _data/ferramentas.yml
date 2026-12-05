@@ -1,0 +1,73 @@
+# Ferramentas e recursos abertos desenvolvidos pelo laboratório. Traduções em campos _en / _es.
+lista:
+  - nome: Cytoneme Dynamics
+    resumo: >
+      Plugin para Fiji (Cytoneme Analyzer) e aplicativo web para traçar citonemas em filmes de
+      imagem ao vivo e obter comprimento, dinâmica, tortuosidade, direção e intensidade — com gráficos
+      e estatística direto no navegador, sem enviar dados para servidores.
+    resumo_en: >
+      A Fiji plugin (Cytoneme Analyzer) and a web app to trace cytonemes in live-imaging movies and
+      measure length, dynamics, tortuosity, direction and intensity — with plots and statistics right
+      in the browser, without uploading any data.
+    resumo_es: >
+      Plugin para Fiji (Cytoneme Analyzer) y aplicación web para trazar citonemas en películas de imagen
+      en vivo y obtener longitud, dinámica, tortuosidad, dirección e intensidad — con gráficos y
+      estadística en el navegador, sin enviar datos a servidores.
+    publico: Pesquisadores que fazem imagem ao vivo de filopódios/citonemas
+    publico_en: Researchers doing live imaging of filopodia/cytonemes
+    publico_es: Investigadores que hacen imagen en vivo de filopodios/citonemas
+    app: https://guiolive-spot.github.io/Cytoneme_dynamics/
+    codigo: https://github.com/guiolive-spot/Cytoneme_dynamics
+    doi: 10.1016/j.xpro.2022.101138
+    tags: [Fiji, análise de imagem, web app]
+    tags_en: [Fiji, image analysis, web app]
+    tags_es: [Fiji, análisis de imagen, web app]
+    imagem: ""
+
+  - nome: FlyStock
+    resumo: >
+      Aplicativo web gratuito e de código aberto para gerenciar estoques de Drosophila: localização,
+      responsáveis, datas de repique, berçário e linhagem das cópias. Funciona no navegador e no celular,
+      e cada laboratório roda a sua própria cópia, com os dados na sua conta Google.
+    resumo_en: >
+      A free, open-source web app to manage Drosophila stocks: location, who is responsible, flipping
+      dates, nursery and copy lineage. It works in the browser and on phones, and each lab runs its own
+      copy, with the data in its own Google account.
+    resumo_es: >
+      Aplicación web gratuita y de código abierto para gestionar stocks de Drosophila: ubicación,
+      responsables, fechas de recambio, guardería y linaje de las copias. Funciona en el navegador y en
+      el celular, y cada laboratorio usa su propia copia, con los datos en su cuenta de Google.
+    publico: Laboratórios que mantêm coleções de moscas
+    publico_en: Labs that keep fly collections
+    publico_es: Laboratorios que mantienen colecciones de moscas
+    app: https://guiolive-spot.github.io/flystock-app/setup.html
+    codigo: https://github.com/guiolive-spot/flystock-app
+    doi: 10.5281/zenodo.24605635
+    tags: [Drosophila, gestão de laboratório, PWA]
+    tags_en: [Drosophila, lab management, PWA]
+    tags_es: [Drosophila, gestión de laboratorio, PWA]
+    imagem: ""
+
+  - nome: LIC construct & primer design tool
+    resumo: >
+      Ferramenta no navegador para desenhar primers e construções de clonagem independente de ligação
+      (LIC) para a coleção de vetores do CQMED/UNICAMP: primers com Tm e GC%, proteína traduzida,
+      massa, pI, planilhas de pedido de oligos e visualização 3D da estrutura.
+    resumo_en: >
+      A browser tool to design primers and ligation-independent cloning (LIC) constructs for the
+      CQMED/UNICAMP vector collection: primers with Tm and GC%, translated protein, mass, pI, oligo
+      order sheets and 3D structure viewing.
+    resumo_es: >
+      Herramienta en el navegador para diseñar primers y construcciones de clonación independiente de
+      ligación (LIC) para la colección de vectores del CQMED/UNICAMP: primers con Tm y GC%, proteína
+      traducida, masa, pI, planillas de pedido de oligos y visualización 3D de la estructura.
+    publico: Quem clona e expressa proteínas com vetores LIC
+    publico_en: Anyone cloning and expressing proteins with LIC vectors
+    publico_es: Quien clona y expresa proteínas con vectores LIC
+    app: https://guiolive-spot.github.io/lic-construct-primer-design-tool/
+    codigo: https://github.com/guiolive-spot/lic-construct-primer-design-tool
+    doi: 10.5281/zenodo.24837903
+    tags: [biologia molecular, clonagem, web app]
+    tags_en: [molecular biology, cloning, web app]
+    tags_es: [biología molecular, clonación, web app]
+    imagem: ""

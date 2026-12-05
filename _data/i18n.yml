@@ -1,0 +1,185 @@
+# Textos fixos da interface nos três idiomas.
+# Conteúdo (pesquisa, equipe, ferramentas...) é traduzido nos próprios arquivos de dados com
+# campos terminados em _en e _es (ex.: resumo, resumo_en, resumo_es). Sem tradução, usa o português.
+idiomas:
+  - {codigo: pt, nome: Português, html: pt-BR, prefixo: ""}
+  - {codigo: en, nome: English, html: en, prefixo: "en/"}
+  - {codigo: es, nome: Español, html: es, prefixo: "es/"}
+
+textos:
+  pt:
+    nav_pesquisa: Pesquisa
+    nav_equipe: Equipe
+    nav_publicacoes: Publicações
+    nav_ferramentas: Ferramentas
+    nav_divulgacao: Divulgação
+    nav_noticias: Notícias
+    nav_junte: Junte-se
+    menu: Menu
+    pular: Pular para o conteúdo
+    idioma: Idioma
+    inicio_bt_pesquisa: Nossa pesquisa
+    inicio_bt_junte: Junte-se ao lab
+    todas_noticias: Todas as notícias →
+    pubs_destaque: Publicações em destaque
+    todas: Todas →
+    ferramentas_abertas: Ferramentas abertas
+    ver_todas: Ver todas →
+    acompanhe: Acompanhe o SPOT
+    acompanhe_txt: Bastidores, novos artigos, eventos e divulgação científica.
+    contato: Contato
+    siga: Siga
+    pesquisa_abordagens: Abordagens
+    pesquisa_financiamento: Financiamento
+    equipe_lead: Quem faz o SPOT acontecer.
+    voltar_equipe: ← Equipe
+    desde: no SPOT desde
+    ate: até
+    projeto: Projeto
+    formacao: Formação
+    foto_de: Foto de
+    cv_pdf: CV (PDF)
+    email: E-mail
+    pubs_lead: Artigos, protocolos e software. Membros do laboratório em negrito.
+    pubs_fontes: Lista completa e sempre atualizada em
+    pubs_importada: "Também importada automaticamente de:"
+    software_dados: Software e dados
+    ferr_lead: Software livre feito no SPOT. Tudo roda no navegador e pode ser citado.
+    para: Para
+    abrir: Abrir
+    codigo: Código
+    citar: Citar
+    div_lead: "Ciência fora da bancada: eventos, textos, aulas e comunidade."
+    saiba_mais: Saiba mais →
+    noticias_lead: O que está acontecendo no laboratório.
+    voltar_noticias: ← Notícias
+    tambem_no: Também no
+    e_no: e no
+    sem_traducao: Esta notícia está disponível apenas em português.
+    escrever: Escrever para o laboratório
+    nao_encontrada: Página não encontrada
+    nao_encontrada_txt: Essa mosca voou.
+    voltar_inicio: Voltar ao início
+    meses: [janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro, dezembro]
+    data_fmt: "{d} de {m} de {a}"
+    categorias: {laboratorio: Laboratório, artigo: Publicação, ferramenta: Ferramenta, evento: Evento, divulgacao: Divulgação, equipe: Equipe, premio: Prêmio, defesa: Defesa, financiamento: Financiamento}
+    tipos_pub: {artigo: Artigo, revisao: Revisão, protocolo: Protocolo, software: Software, capitulo: Capítulo, preprint: Preprint, patente: Patente}
+    tipos_out: {evento: Evento, texto: Texto, aula: Aula, midia: Mídia, comunidade: Comunidade}
+
+  en:
+    nav_pesquisa: Research
+    nav_equipe: People
+    nav_publicacoes: Publications
+    nav_ferramentas: Tools
+    nav_divulgacao: Outreach
+    nav_noticias: News
+    nav_junte: Join us
+    menu: Menu
+    pular: Skip to content
+    idioma: Language
+    inicio_bt_pesquisa: Our research
+    inicio_bt_junte: Join the lab
+    todas_noticias: All news →
+    pubs_destaque: Featured publications
+    todas: All →
+    ferramentas_abertas: Open tools
+    ver_todas: See all →
+    acompanhe: Follow SPOT
+    acompanhe_txt: Behind the scenes, new papers, events and science outreach.
+    contato: Contact
+    siga: Follow
+    pesquisa_abordagens: Approaches
+    pesquisa_financiamento: Funding
+    equipe_lead: The people behind SPOT.
+    voltar_equipe: ← People
+    desde: at SPOT since
+    ate: until
+    projeto: Project
+    formacao: Education
+    foto_de: Photo of
+    cv_pdf: CV (PDF)
+    email: Email
+    pubs_lead: Papers, protocols and software. Lab members in bold.
+    pubs_fontes: Full, up-to-date list at
+    pubs_importada: "Also imported automatically from:"
+    software_dados: Software and data
+    ferr_lead: Free software made at SPOT. Everything runs in the browser and can be cited.
+    para: For
+    abrir: Open
+    codigo: Code
+    citar: Cite
+    div_lead: "Science beyond the bench: events, writing, teaching and community."
+    saiba_mais: Learn more →
+    noticias_lead: What's happening in the lab.
+    voltar_noticias: ← News
+    tambem_no: Also on
+    e_no: and
+    sem_traducao: This news item is only available in Portuguese.
+    escrever: Write to the lab
+    nao_encontrada: Page not found
+    nao_encontrada_txt: This fly has flown away.
+    voltar_inicio: Back to home
+    meses: [January, February, March, April, May, June, July, August, September, October, November, December]
+    data_fmt: "{m} {d}, {a}"
+    categorias: {laboratorio: Lab, artigo: Publication, ferramenta: Tool, evento: Event, divulgacao: Outreach, equipe: People, premio: Award, defesa: Defense, financiamento: Funding}
+    tipos_pub: {artigo: Article, revisao: Review, protocolo: Protocol, software: Software, capitulo: Chapter, preprint: Preprint, patente: Patent}
+    tipos_out: {evento: Event, texto: Writing, aula: Teaching, midia: Media, comunidade: Community}
+
+  es:
+    nav_pesquisa: Investigación
+    nav_equipe: Equipo
+    nav_publicacoes: Publicaciones
+    nav_ferramentas: Herramientas
+    nav_divulgacao: Divulgación
+    nav_noticias: Noticias
+    nav_junte: Únete
+    menu: Menú
+    pular: Saltar al contenido
+    idioma: Idioma
+    inicio_bt_pesquisa: Nuestra investigación
+    inicio_bt_junte: Únete al laboratorio
+    todas_noticias: Todas las noticias →
+    pubs_destaque: Publicaciones destacadas
+    todas: Todas →
+    ferramentas_abertas: Herramientas abiertas
+    ver_todas: Ver todas →
+    acompanhe: Sigue a SPOT
+    acompanhe_txt: Detrás de escena, nuevos artículos, eventos y divulgación científica.
+    contato: Contacto
+    siga: Síguenos
+    pesquisa_abordagens: Enfoques
+    pesquisa_financiamento: Financiamiento
+    equipe_lead: Las personas que hacen SPOT.
+    voltar_equipe: ← Equipo
+    desde: en SPOT desde
+    ate: hasta
+    projeto: Proyecto
+    formacao: Formación
+    foto_de: Foto de
+    cv_pdf: CV (PDF)
+    email: Correo
+    pubs_lead: Artículos, protocolos y software. Miembros del laboratorio en negrita.
+    pubs_fontes: Lista completa y actualizada en
+    pubs_importada: "También importada automáticamente de:"
+    software_dados: Software y datos
+    ferr_lead: Software libre hecho en SPOT. Todo funciona en el navegador y se puede citar.
+    para: Para
+    abrir: Abrir
+    codigo: Código
+    citar: Citar
+    div_lead: "Ciencia fuera del laboratorio: eventos, textos, clases y comunidad."
+    saiba_mais: Más información →
+    noticias_lead: Lo que pasa en el laboratorio.
+    voltar_noticias: ← Noticias
+    tambem_no: También en
+    e_no: y en
+    sem_traducao: Esta noticia solo está disponible en portugués.
+    escrever: Escribir al laboratorio
+    nao_encontrada: Página no encontrada
+    nao_encontrada_txt: Esta mosca se fue volando.
+    voltar_inicio: Volver al inicio
+    meses: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
+    data_fmt: "{d} de {m} de {a}"
+    categorias: {laboratorio: Laboratorio, artigo: Publicación, ferramenta: Herramienta, evento: Evento, divulgacao: Divulgación, equipe: Equipo, premio: Premio, defesa: Defensa, financiamento: Financiamiento}
+    tipos_pub: {artigo: Artículo, revisao: Revisión, protocolo: Protocolo, software: Software, capitulo: Capítulo, preprint: Preprint, patente: Patente}
+    tipos_out: {evento: Evento, texto: Texto, aula: Clase, midia: Medios, comunidade: Comunidad}

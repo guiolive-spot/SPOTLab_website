@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block descricao %}{{ loc(pg, 'resumo') }}{% endblock %}
+{% block conteudo %}
+<header class="cab-pagina"><div class="secao-in"><h1>{{ loc(pg, 'titulo') }}</h1>{% if pg.resumo %}<p class="lead">{{ loc(pg, 'resumo') }}</p>{% endif %}</div></header>
+<section class="secao"><div class="secao-in texto">
+  {{ loc(pg, 'html') | safe }}
+  {% if ativo == 'junte-se' %}<p class="botoes"><a class="bt" href="mailto:{{ lab.email }}?subject=SPOT">{{ t.escrever }}</a></p>{% endif %}
+</div></section>
+{% endblock %}
