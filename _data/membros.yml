@@ -71,6 +71,7 @@ pessoas:
   # ------------------------------------------------------------------ mestrado
   - slug: geovana-carneiro
     grupo: mestrado
+    foto: assets/media/equipe/geovana-carneiro.jpg
     nome: Geovana Almeida Carneiro
     cargo: Mestranda – PPG Biologia Molecular e Morfofuncional (UNICAMP)
     cargo_en: MSc student – Molecular and Morphofunctional Biology Graduate Program (UNICAMP)
@@ -97,6 +98,7 @@ pessoas:
   # ------------------------------------------------------------------ iniciação científica
   - slug: flavia-marcone
     grupo: ic
+    foto: assets/media/equipe/flavia-marcone.jpg
     nome: Flávia Paniza Marcone
     cargo: Iniciação científica – Ciências Biológicas
     cargo_en: Undergraduate researcher – Biological Sciences
@@ -108,6 +110,7 @@ pessoas:
     links: {}
   - slug: otavio-campolina
     grupo: ic
+    foto: assets/media/equipe/otavio-campolina.jpg
     nome: Otávio França Campolina
     cargo: Iniciação científica – Ciências Biológicas
     cargo_en: Undergraduate researcher – Biological Sciences
@@ -120,6 +123,7 @@ pessoas:
     links: {}
   - slug: joao-carrasco
     grupo: ic
+    foto: assets/media/equipe/joao-carrasco.jpg
     nome: João Rocha Puntel Carrasco
     cargo: Iniciação científica – Ciências Biológicas
     cargo_en: Undergraduate researcher – Biological Sciences
@@ -132,6 +136,7 @@ pessoas:
     links: {}
   - slug: rafael-reis
     grupo: ic
+    foto: assets/media/equipe/rafael-reis.jpg
     nome: Rafael Agostini dos Reis
     cargo: Iniciação científica – Ciências Biológicas
     cargo_en: Undergraduate researcher – Biological Sciences
