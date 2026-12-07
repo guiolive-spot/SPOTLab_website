@@ -3,6 +3,6 @@
 {% block conteudo %}
 <header class="cab-pagina"><div class="secao-in"><h1>{{ t.nav_ferramentas }}</h1><p class="lead">{{ t.ferr_lead }}</p></div></header>
 <section class="secao"><div class="secao-in"><div class="grade grade--2">
-{% for f in ferramentas.lista %}{{ m.ferramenta(f, t, loc) }}{% endfor %}
+{% for f in ferramentas.lista %}{{ m.ferramenta(f, t, loc, root) }}{% endfor %}
 </div></div></section>
 {% endblock %}

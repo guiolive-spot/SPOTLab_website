@@ -229,6 +229,11 @@ def build():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
+    jogo = ROOT / "flylab" / "dist"
+    if jogo.exists():
+        shutil.copytree(jogo, OUT / "flylab")
+    else:
+        print("Aviso: flylab/dist não existe (rode 'npm run build' em flylab/); a aba FlyLab Game ficará sem o jogo.")
     if (ROOT / "CNAME").exists():
         shutil.copy(ROOT / "CNAME", OUT / "CNAME")
     (OUT / ".nojekyll").write_text("")

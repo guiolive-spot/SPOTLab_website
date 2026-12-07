@@ -3,7 +3,13 @@
 {% block conteudo %}
 <header class="cab-pagina"><div class="secao-in"><h1>{{ loc(pg, 'titulo') }}</h1>{% if pg.resumo %}<p class="lead">{{ loc(pg, 'resumo') }}</p>{% endif %}</div></header>
 <section class="secao"><div class="secao-in texto">
+  {% if ativo == 'flylab' %}
+  <p class="botoes" style="margin-top:0"><a class="bt" href="{{ root }}flylab/index.html?lang={{ lang }}">{{ t.jogar }}</a></p>
+  <a href="{{ root }}flylab/index.html?lang={{ lang }}"><img class="destaque" src="{{ root }}assets/media/flylab-lupa.jpg" alt="FlyLab Game"></a>
+  {% endif %}
   {{ loc(pg, 'html') | safe }}
+  {% if ativo == 'flylab' %}<p class="aviso">{{ t.flylab_salvo }}</p>
+  <p class="botoes"><a class="bt" href="{{ root }}flylab/index.html?lang={{ lang }}">{{ t.jogar }}</a></p>{% endif %}
   {% if ativo == 'junte-se' %}<p class="botoes"><a class="bt" href="mailto:{{ lab.email }}?subject=SPOT">{{ t.escrever }}</a></p>{% endif %}
 </div></section>
 {% endblock %}

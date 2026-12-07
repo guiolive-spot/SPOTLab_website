@@ -71,3 +71,26 @@ lista:
     tags_en: [molecular biology, cloning, web app]
     tags_es: [biología molecular, clonación, web app]
     imagem: ""
+
+  - nome: FlyLab Game
+    resumo: >
+      Jogo-simulador de genética de Drosophila: monte cruzamentos, acompanhe o ciclo de vida, retire os pais
+      a tempo, colete virgens, classifique as moscas na lupa e teste hipóteses com χ². Missões do básico
+      (Mendel, Morgan, letais) ao avançado (epistasia, recombinação e mapas genéticos).
+    resumo_en: >
+      A Drosophila genetics game-simulator: set up crosses, follow the life cycle, remove parents in time,
+      collect virgins, sort flies under the microscope and test hypotheses with χ². Missions from basic
+      (Mendel, Morgan, lethals) to advanced (epistasis, recombination and genetic maps).
+    resumo_es: >
+      Juego-simulador de genética de Drosophila: monta cruzamientos, sigue el ciclo de vida, retira los padres
+      a tiempo, recoge vírgenes, clasifica las moscas en la lupa y prueba hipótesis con χ². Misiones de básico
+      (Mendel, Morgan, letales) a avanzado (epistasia, recombinación y mapas genéticos).
+    publico: Ensino médio, museus e graduação em Genética
+    publico_en: High school, museums and undergraduate genetics
+    publico_es: Secundaria, museos y grado en Genética
+    app: flylab.html
+    codigo: https://github.com/guiolive-spot/SPOTLab_website/tree/main/flylab
+    tags: [jogo, ensino de genética, PT/EN/ES]
+    tags_en: [game, genetics teaching, PT/EN/ES]
+    tags_es: [juego, enseñanza de genética, PT/EN/ES]
+    imagem: ""

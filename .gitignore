@@ -2,3 +2,5 @@ _site/
 __pycache__/
 .DS_Store
 .novas_publicacoes.md
+flylab/node_modules/
+flylab/dist/

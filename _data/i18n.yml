@@ -15,6 +15,9 @@ textos:
     nav_divulgacao: Divulgação
     nav_noticias: Notícias
     nav_junte: Junte-se
+    nav_flylab: FlyLab Game
+    jogar: ▶ Jogar agora
+    flylab_salvo: "O progresso fica salvo no navegador de cada computador; dá para exportar, importar e recomeçar do zero."
     menu: Menu
     pular: Pular para o conteúdo
     idioma: Idioma
@@ -74,6 +77,9 @@ textos:
     nav_divulgacao: Outreach
     nav_noticias: News
     nav_junte: Join us
+    nav_flylab: FlyLab Game
+    jogar: ▶ Play now
+    flylab_salvo: "Progress is saved in each computer's browser; you can export, import and start over."
     menu: Menu
     pular: Skip to content
     idioma: Language
@@ -133,6 +139,9 @@ textos:
     nav_divulgacao: Divulgación
     nav_noticias: Noticias
     nav_junte: Únete
+    nav_flylab: FlyLab Game
+    jogar: ▶ Jugar ahora
+    flylab_salvo: "El progreso se guarda en el navegador de cada computadora; se puede exportar, importar y empezar de cero."
     menu: Menú
     pular: Saltar al contenido
     idioma: Idioma

@@ -52,7 +52,7 @@
   <div class="secao-in">
     <div class="tit-linha"><h2 class="tit-secao">{{ t.ferramentas_abertas }}</h2><a href="ferramentas.html" class="ver-tudo">{{ t.ver_todas }}</a></div>
     <div class="grade grade--3">
-      {% for f in ferramentas.lista[:3] %}{{ m.ferramenta(f, t, loc) }}{% endfor %}
+      {% for f in ferramentas.lista[:3] %}{{ m.ferramenta(f, t, loc, root) }}{% endfor %}
     </div>
   </div>
 </section>

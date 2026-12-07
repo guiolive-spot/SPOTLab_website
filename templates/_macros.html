@@ -26,7 +26,7 @@
 </li>
 {% endmacro %}
 
-{% macro ferramenta(f, t, loc) %}
+{% macro ferramenta(f, t, loc, root='') %}
 <article class="card ferramenta">
   <div class="card-corpo">
     <h3>{{ f.nome }}</h3>
@@ -34,7 +34,7 @@
     {% if f.publico %}<p class="meta">{{ t.para }}: {{ loc(f, 'publico') }}</p>{% endif %}
     <p class="tags">{% for tg in loc(f, 'tags') or [] %}<span class="etiqueta etiqueta--leve">{{ tg }}</span>{% endfor %}</p>
     <p class="botoes">
-      {% if f.app %}<a class="bt" href="{{ f.app }}">{{ t.abrir }}</a>{% endif %}
+      {% if f.app %}<a class="bt" href="{% if not f.app.startswith('http') %}{{ root }}{% endif %}{{ f.app }}">{{ t.abrir }}</a>{% endif %}
       {% if f.codigo %}<a class="bt bt--contorno" href="{{ f.codigo }}">{{ t.codigo }}</a>{% endif %}
       {% if f.doi %}<a class="bt bt--contorno" href="https://doi.org/{{ f.doi }}">{{ t.citar }}</a>{% endif %}
     </p>
