@@ -17,6 +17,7 @@ ao salvar uma alteração na branch `main`, o GitHub gera e publica o site sozin
 | Publicações importadas (ORCID/Lattes/Scholar) — gerado, não editar | `_data/publicacoes_importadas.yml` |
 | Ferramentas / software | `_data/ferramentas.yml` |
 | Divulgação, eventos, outreach | `_data/outreach.yml` |
+| Materiais sobre Drosophila (vídeos, canais, modelos, sites) | `_data/materiais.yml` |
 | Notícias | `content/noticias/AAAA-MM-DD-titulo-curto.md` |
 | Páginas de texto (ex.: Junte-se) | `content/paginas/*.md` |
 | Fotos e imagens | `assets/media/equipe/`, `assets/media/noticias/` |

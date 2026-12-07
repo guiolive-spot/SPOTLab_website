@@ -165,7 +165,7 @@ def collect():
         "pubs_sem_ano": [p for p in lista if not str(p.get("ano") or "").isdigit()],
         "pubs_fontes": [n for k, n in (("orcid", "ORCID"), ("lattes", "Lattes"), ("scholar", "Google Scholar"))
                         if any(k in str(p.get("fonte", "")) for p in lista)],
-        "ferramentas": load("ferramentas"), "outreach": load("outreach"),
+        "ferramentas": load("ferramentas"), "outreach": load("outreach"), "materiais": load("materiais"),
         "noticias": noticias, "paginas": paginas, "i18n": load("i18n"),
     }
 
@@ -195,6 +195,12 @@ def validate(d):
             erros.append("publicacoes: item sem título")
         if pub.get("tipo") and pub["tipo"] not in t_pt["tipos_pub"]:
             erros.append(f"publicacoes: tipo inválido {pub['tipo']}")
+    tipos_mat = {x["id"] for x in d["materiais"].get("tipos", [])}
+    for m in d["materiais"].get("lista", []) or []:
+        if not m.get("titulo") or not m.get("link"):
+            erros.append(f"materiais: item sem titulo/link: {m.get('titulo') or m.get('link')}")
+        if m.get("tipo") not in tipos_mat:
+            erros.append(f"materiais: tipo '{m.get('tipo')}' não existe ({', '.join(sorted(tipos_mat))}) em {m.get('titulo')}")
     for n in d["noticias"]:
         for k in ("titulo", "data", "resumo"):
             if not n.get(k):
@@ -284,6 +290,7 @@ def build():
         render("publicacoes.html", "publicacoes.html", ativo="publicacoes", titulo=t["nav_publicacoes"])
         render("ferramentas.html", "ferramentas.html", ativo="ferramentas", titulo=t["nav_ferramentas"])
         render("divulgacao.html", "divulgacao.html", ativo="divulgacao", titulo=t["nav_divulgacao"])
+        render("materiais.html", "materiais.html", ativo="materiais", titulo=t["nav_materiais"])
         render("noticias.html", "noticias.html", ativo="noticias", titulo=t["nav_noticias"])
         for n in d["noticias"]:
             render("noticia.html", f"noticias/{n['slug']}.html", ativo="noticias", titulo=loc(n, "titulo"), n=n)

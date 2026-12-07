@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<header class="cab-pagina"><div class="secao-in"><h1>{{ t.nav_materiais }}</h1><p class="lead">{{ t.mat_lead }}</p></div></header>
+<section class="secao"><div class="secao-in">
+  {% set itens = materiais.lista or [] %}
+  <p class="tags filtros" role="group" aria-label="{{ t.nav_materiais }}">
+    <button class="etiqueta filtro ativo" data-f="*">{{ t.mat_todos }} ({{ itens | length }})</button>
+    {% for tp in materiais.tipos %}{% set n = itens | selectattr("tipo", "equalto", tp.id) | list | length %}{% if n %}
+    <button class="etiqueta etiqueta--leve filtro" data-f="{{ tp.id }}">{{ loc(tp, 'titulo') }} ({{ n }})</button>
+    {% endif %}{% endfor %}
+  </p>
+  <div class="grade grade--3" style="margin-top:1.5rem">
+    {% for m in itens %}
+    <article class="card material" data-tipo="{{ m.tipo }}">
+      {% if m.youtube %}
+      <a href="{{ m.link }}" class="card-video" aria-label="{{ t.mat_assistir }}"><img class="card-img" src="https://i.ytimg.com/vi/{{ m.youtube }}/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></a>
+      {% elif m.imagem %}<img class="card-img" src="{{ root }}{{ m.imagem }}" alt="" loading="lazy">{% endif %}
+      <div class="card-corpo">
+        {% set tp = (materiais.tipos | selectattr("id", "equalto", m.tipo) | first) %}
+        <p class="meta"><span class="etiqueta">{{ loc(tp, 'titulo') }}</span>{% if m.idioma %}<span class="etiqueta etiqueta--leve">{{ m.idioma | upper }}</span>{% endif %}</p>
+        <h3>{{ loc(m, 'titulo') }}</h3>
+        {% if m.autor %}<p class="meta">{{ m.autor }}</p>{% endif %}
+        <p>{{ loc(m, 'resumo') }}</p>
+        {% if m.publico %}<p class="meta">{{ t.mat_publico }}: {{ loc(m, 'publico') }}</p>{% endif %}
+        <p class="botoes"><a class="bt" href="{{ m.link }}">{{ t.mat_assistir if m.youtube else t.mat_acessar }}</a></p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="aviso" style="margin-top:2rem">{{ t.mat_sugerir }} <a href="mailto:{{ lab.email }}?subject=Material%20Drosophila">{{ lab.email }}</a></p>
+</div></section>
+<script>
+document.querySelectorAll('.filtro').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var f = b.getAttribute('data-f');
+    document.querySelectorAll('.filtro').forEach(function (x) { x.classList.toggle('ativo', x === b); x.classList.toggle('etiqueta--leve', x !== b); });
+    document.querySelectorAll('.material').forEach(function (c) { c.hidden = f !== '*' && c.getAttribute('data-tipo') !== f; });
+  });
+});
+</script>
+{% endblock %}

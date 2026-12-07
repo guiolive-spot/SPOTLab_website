@@ -16,6 +16,14 @@ textos:
     nav_noticias: Notícias
     nav_junte: Junte-se
     nav_flylab: FlyLab Game
+    nav_materiais: Materiais
+    mat_lead: "Vídeos, canais, modelos e sites que recomendamos para quem se interessa por Drosophila melanogaster — de curiosos a pesquisadores."
+    mat_todos: Todos
+    mat_acessar: Acessar →
+    mat_assistir: Assistir no YouTube →
+    mat_publico: Para
+    mat_idioma: Idioma
+    mat_sugerir: "Conhece um material bom sobre Drosophila? Envie para o laboratório:"
     jogar: ▶ Jogar agora
     flylab_salvo: "O progresso fica salvo no navegador de cada computador; dá para exportar, importar e recomeçar do zero."
     menu: Menu
@@ -78,6 +86,14 @@ textos:
     nav_noticias: News
     nav_junte: Join us
     nav_flylab: FlyLab Game
+    nav_materiais: Resources
+    mat_lead: "Videos, channels, models and websites we recommend for anyone interested in Drosophila melanogaster — from the curious to researchers."
+    mat_todos: All
+    mat_acessar: Open →
+    mat_assistir: Watch on YouTube →
+    mat_publico: For
+    mat_idioma: Language
+    mat_sugerir: "Know a good Drosophila resource? Send it to the lab:"
     jogar: ▶ Play now
     flylab_salvo: "Progress is saved in each computer's browser; you can export, import and start over."
     menu: Menu
@@ -140,6 +156,14 @@ textos:
     nav_noticias: Noticias
     nav_junte: Únete
     nav_flylab: FlyLab Game
+    nav_materiais: Materiales
+    mat_lead: "Videos, canales, modelos y sitios que recomendamos para quienes se interesan por Drosophila melanogaster — de curiosos a investigadores."
+    mat_todos: Todos
+    mat_acessar: Acceder →
+    mat_assistir: Ver en YouTube →
+    mat_publico: Para
+    mat_idioma: Idioma
+    mat_sugerir: "¿Conoces un buen material sobre Drosophila? Envíalo al laboratorio:"
     jogar: ▶ Jugar ahora
     flylab_salvo: "El progreso se guarda en el navegador de cada computadora; se puede exportar, importar y empezar de cero."
     menu: Menú

@@ -1,0 +1,70 @@
+# Materiais sobre Drosophila melanogaster recomendados pelo SPOT.
+# Para acrescentar um material, copie um bloco "- titulo:" e preencha. Campos:
+#   titulo (obrigatório; titulo_en / titulo_es opcionais), tipo (um dos ids em "tipos"), link (obrigatório),
+#   autor, idioma (pt | en | es | ...), resumo (+ resumo_en / resumo_es), publico, youtube (id do vídeo, mostra a miniatura),
+#   imagem (opcional, em assets/media/materiais/), adicionado (AAAA-MM-DD)
+tipos:
+  - {id: video, titulo: Vídeos, titulo_en: Videos, titulo_es: Videos}
+  - {id: canal, titulo: Canais, titulo_en: Channels, titulo_es: Canales}
+  - {id: atividade, titulo: Atividades e modelos, titulo_en: Activities and models, titulo_es: Actividades y modelos}
+  - {id: site, titulo: Sites e bancos de dados, titulo_en: Websites and databases, titulo_es: Sitios y bases de datos}
+  - {id: texto, titulo: Textos e livros, titulo_en: Reading, titulo_es: Textos y libros}
+  - {id: curso, titulo: Cursos e protocolos, titulo_en: Courses and protocols, titulo_es: Cursos y protocolos}
+
+lista:
+  - titulo: Como fazer um balão de mosca-da-fruta
+    titulo_en: How to make a fruit fly balloon
+    titulo_es: Cómo hacer un globo de mosca de la fruta
+    tipo: video
+    link: https://www.youtube.com/watch?v=N5zDD0eUgnY
+    youtube: N5zDD0eUgnY
+    autor: Drosofilia
+    idioma: pt
+    resumo: Passo a passo para montar uma Drosophila de balões — ótima para feiras de ciência, museus e eventos de divulgação.
+    resumo_en: Step-by-step guide to building a Drosophila out of balloons — great for science fairs, museums and outreach events.
+    resumo_es: Paso a paso para armar una Drosophila con globos — ideal para ferias de ciencias, museos y eventos de divulgación.
+    publico: Divulgação, escolas, museus
+    publico_en: Outreach, schools, museums
+    publico_es: Divulgación, escuelas, museos
+    adicionado: 2026-12-07
+
+  - titulo: Drosofilia
+    tipo: canal
+    link: https://www.youtube.com/@drosofilia2915
+    autor: Drosofilia
+    idioma: pt
+    resumo: Canal de divulgação científica sobre a mosca-da-fruta, para pesquisadores, quem está começando a trabalhar com drosófilas e curiosos.
+    resumo_en: Science outreach channel about the fruit fly, for researchers, people starting to work with Drosophila and the curious.
+    resumo_es: Canal de divulgación científica sobre la mosca de la fruta, para investigadores, quienes empiezan a trabajar con drosófilas y curiosos.
+    adicionado: 2026-12-07
+
+  - titulo: dr.osophila Comunicar
+    tipo: canal
+    link: https://www.youtube.com/@dr.osophilaComunicar
+    autor: dr.osophila Comunicar
+    idioma: pt
+    resumo: Canal no YouTube com vídeos sobre Drosophila e comunicação científica.
+    resumo_en: YouTube channel with videos about Drosophila and science communication.
+    resumo_es: Canal de YouTube con videos sobre Drosophila y comunicación científica.
+    adicionado: 2026-12-07
+
+  - titulo: Mosca-da-fruta impressa em 3D (University of Birmingham)
+    titulo_en: 3D-printed fruit fly (University of Birmingham)
+    titulo_es: Mosca de la fruta impresa en 3D (University of Birmingham)
+    tipo: atividade
+    link: https://more.bham.ac.uk/hidalgo/3-d-printed-fruit-fly/
+    autor: Alicia Hidalgo lab · University of Birmingham
+    idioma: en
+    resumo: >
+      Modelo anatômico gigante de Drosophila — do tamanho de um coelho pequeno. Dá para baixar os arquivos .STL
+      para imprimir a mosca e seus órgãos, ver o modelo 3D interativo e encomendar cartões, pôsteres ou uma mosca pintada.
+    resumo_en: >
+      A giant anatomical model of Drosophila — the size of a small rabbit. You can download .STL files to print the fly
+      and its organs, explore the interactive 3D model and order cards, posters or a painted fly.
+    resumo_es: >
+      Modelo anatómico gigante de Drosophila — del tamaño de un conejo pequeño. Se pueden descargar los archivos .STL
+      para imprimir la mosca y sus órganos, ver el modelo 3D interactivo y encargar tarjetas, pósteres o una mosca pintada.
+    publico: Museus, escolas, eventos de divulgação
+    publico_en: Museums, schools, outreach events
+    publico_es: Museos, escuelas, eventos de divulgación
+    adicionado: 2026-12-07
