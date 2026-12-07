@@ -180,6 +180,7 @@ lista:
     titulo: "Enzymatic profiling in prostate and breast cancer cells: phosphate hydrolysis and alcohol oxidation"
     revista: "Tetrahedron"
     volume: "72, 7235-7240"
+    doi: 10.1016/j.tet.2015.11.061
   # ---------------------------------------------------------------- 2015
   - ano: 2015
     tipo: artigo
