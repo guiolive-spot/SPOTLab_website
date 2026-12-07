@@ -68,3 +68,27 @@ lista:
     publico_en: Museums, schools, outreach events
     publico_es: Museos, escuelas, eventos de divulgación
     adicionado: 2026-12-07
+
+  - titulo: "Por que a mosca? (droso4schools)"
+    titulo_en: "Why fly? (droso4schools)"
+    titulo_es: "¿Por qué la mosca? (droso4schools)"
+    tipo: texto
+    link: https://droso4schools.wordpress.com/why-fly/
+    autor: droso4schools · Manchester Fly Facility
+    idioma: en
+    resumo: >
+      Texto clássico que explica por que a Drosophila é um organismo-modelo tão poderoso: baixo custo e rapidez,
+      mais de um século de conhecimento e ferramentas acumulados, e a grande semelhança de genes e processos com os humanos.
+      Traz exemplos do que as moscas já nos ensinaram e referências para aprofundar.
+    resumo_en: >
+      A classic piece on why Drosophila is such a powerful model organism: low cost and speed, more than a century of
+      accumulated knowledge and tools, and the striking similarity of its genes and processes to ours. Includes examples
+      of what flies have taught us and further reading.
+    resumo_es: >
+      Texto clásico que explica por qué Drosophila es un organismo modelo tan poderoso: bajo costo y rapidez,
+      más de un siglo de conocimiento y herramientas acumulados, y la gran similitud de sus genes y procesos con los humanos.
+      Incluye ejemplos de lo que las moscas nos han enseñado y referencias para profundizar.
+    publico: Estudantes, professores, curiosos
+    publico_en: Students, teachers, the curious
+    publico_es: Estudiantes, profesores, curiosos
+    adicionado: 2026-12-07
