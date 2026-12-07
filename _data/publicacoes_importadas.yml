@@ -1,0 +1,258 @@
+# GERADO AUTOMATICAMENTE por scripts/atualizar_publicacoes.py — não edite à mão.
+# Para corrigir um item, copie-o para _data/publicacoes.yml (que tem prioridade);
+# para escondê-lo, ponha o DOI ou o título em 'ocultar:' de _data/publicacoes.yml.
+lista:
+- ano: 2026
+  tipo: artigo
+  autores: do Amaral‐Prado, H.M., Moreira, G.A., Santos, C., Bosso, F.H., Ciamponi, F.E., Barbosa, G.O., Bengtson, M.H. &
+    Massirer, K.B.
+  titulo: "Exploring the\n                    BICC1\n                    Interactome in\n                    HEK293T\n   \
+    \                 Cells: Insights Into\n                    RNA\n                    ‐Mediated Protein Networks and Biomolecular\
+    \ Condensates"
+  revista: FASEB BioAdvances
+  doi: 10.1096/fba.2026-00035
+  fonte: orcid
+  volume: 8, e70135
+- ano: 2026
+  tipo: artigo
+  autores: Barbosa, G.O., Solis-Calero, C. & Kornberg, T.B.
+  titulo: "Heparan sulfate is essential for\n                    Drosophila\n                    FGF export"
+  revista: Development
+  doi: 10.1242/dev.205698
+  fonte: orcid
+  volume: 153, dev205698
+- ano: 2025
+  tipo: artigo
+  autores: Santos, N.J., Mosele, F.C., Barquilha, C.N., Barbosa, I.C., Lima, F.D.O., Barbosa, G.O., Carvalho, H.F., Delella,
+    F.K. & Felisbino, S.L.
+  titulo: 'SLIT/ROBO Pathway and Prostate Cancer: Gene and Protein Expression and Their Prognostic Values'
+  revista: International Journal of Molecular Sciences
+  doi: 10.3390/ijms26115265
+  fonte: orcid
+  volume: 26, 5265
+- ano: 2023
+  tipo: preprint
+  autores: Barbosa, G.
+  titulo: Addgene paper recovery v1
+  revista: Springer Science and Business Media LLC
+  doi: 10.17504/protocols.io.14egn2n8qg5d/v1
+  fonte: orcid
+- ano: 2022
+  tipo: artigo
+  autores: Ulian-Benitez, S., Hjelmstad, A.S., Barbosa, G.O. & Haghighi, P.
+  titulo: Eosin whole-brain mount staining to analyze neurodegeneration in a fly model of Alzheimer’s disease
+  revista: STAR Protocols
+  doi: 10.1016/j.xpro.2022.101377
+  fonte: orcid
+  volume: 3, 101377
+- ano: 2022
+  tipo: artigo
+  autores: Barbosa, G.O. & Kornberg, T.B.
+  titulo: Protocol for ex vivo time lapse imaging of Drosophila melanogaster cytonemes
+  revista: STAR Protocols
+  doi: 10.1016/j.xpro.2022.101138
+  fonte: orcid
+  volume: 3, 101138
+- ano: 2021
+  tipo: artigo
+  autores: Barbosa, G.O., Biancardi, M.F. & Carvalho, H.F.
+  titulo: Heparan sulfate fine‐tunes stromal‐epithelial communication in the prostate gland
+  revista: Developmental Dynamics
+  doi: 10.1002/dvdy.281
+  fonte: orcid
+  volume: 250, 618-628
+- ano: 2021
+  tipo: preprint
+  autores: Maktura, G.C., Dias, T.L., Zambalde, É.P., Brenha, B., Amorim, M.R., Santos, L.N., Buscaratti, L., de Angeli Elston,
+    J.G., Mara, C., Mancini, M.C.S., Pavan, I.C.B., Toledo-Teixeira, D.A., Bispo-dos-Santos, K., Parise, P.L., Muraro, S.P.,
+    de Souza, G.F., Morelli, A.P., da Silva, L.G.S., de Castro, Í.M.S., Barbosa, G.O., Ludwig, R.G., Knittel, T.L., Saccon,
+    T.D., Mori, M.A., Granja, F., Carvalho, H.F., da Silva, L.L.P., Nakaya, H.I., Proenca-Modena, J.L., Simabuco, F.M. & Marques-Souza,
+    H.
+  titulo: Increased mTOR signaling, impaired autophagic flux and cell-to-cell viral transmission are hallmarks of SARS-CoV-2
+    infection
+  revista: openRxiv
+  doi: 10.1101/2021.10.13.464225
+  fonte: orcid
+- ano: 2021
+  tipo: artigo
+  autores: Hatori, R., Wood, B.M., Oliveira Barbosa, G. & Kornberg, T.B.
+  titulo: Regulated delivery controls Drosophila Hedgehog, Wingless, and Decapentaplegic signaling
+  revista: eLife
+  doi: 10.7554/elife.71744
+  fonte: orcid
+  volume: 10, e71744
+- ano: 2021
+  tipo: artigo
+  autores: Santos, N.J., Barquilha, C.N., Barbosa, I.C., Macedo, R.T., Lima, F.O., Justulin, L.A., Barbosa, G.O., Carvalho,
+    H.F. & Felisbino, S.L.
+  titulo: Syndecan Family Gene and Protein Expression and Their Prognostic Values for Prostate Cancer
+  revista: International Journal of Molecular Sciences
+  doi: 10.3390/ijms22168669
+  fonte: orcid
+  volume: 22, 8669
+- ano: 2021
+  tipo: artigo
+  autores: Zhang, Z., Luo, S., Barbosa, G.O., Bai, M., Kornberg, T.B. & Ma, D.K.
+  titulo: The conserved transmembrane protein TMEM-39 coordinates with COPII to promote collagen secretion and regulate ER
+    stress response
+  revista: PLOS Genetics
+  doi: 10.1371/journal.pgen.1009317
+  fonte: orcid
+  volume: 17, e1009317
+- ano: 2020
+  tipo: artigo
+  autores: Zhang, Z., Bai, M., Barbosa, G.O., Chen, A., Wei, Y., Luo, S., Wang, X., Wang, B., Tsukui, T., Li, H., Sheppard,
+    D., Kornberg, T.B. & Ma, D.K.
+  titulo: Broadly conserved roles of TMEM131 family proteins in intracellular collagen assembly and secretory cargo trafficking
+  revista: Science Advances
+  doi: 10.1126/sciadv.aay7667
+  fonte: orcid
+  volume: 6, eaay7667
+- ano: 2019
+  tipo: artigo
+  autores: Barbosa, G.O., Silva, J.A.F., Siqueira‐Berti, A., Nishan, U., Rosa‐Ribeiro, R., Oliveira, S.B.P., Baratti, M.O.,
+    Ferrucci, D., Santana, J.C.O., Damas‐Souza, D.M., Bruni‐Cardoso, A., Augusto, T.M., Corrêa‐da‐Silva, F., Moraes‐Vieira,
+    P.M., Stach‐Machado, D.R., Felisbino, S.L., Menezes, G.B., Cesar, C.L. & Carvalho, H.F.
+  titulo: "EXPRESSION OF CONCERN: Castration‐induced prostate epithelial cell apoptosis results from targeted oxidative stress\
+    \ attack of M1\n                    142\n                    ‐macrophages"
+  revista: Journal of Cellular Physiology
+  doi: 10.1002/jcp.28544
+  fonte: orcid
+  volume: 234, 19048-19058
+- ano: 2019
+  tipo: artigo
+  autores: Barbosa, G.O., Bruni‐Cardoso, A., da Silva Pinhal, M.A., Augusto, T.M. & Carvalho, H.F.
+  titulo: Heparanase‐1 activity and the early postnatal prostate development
+  revista: Developmental Dynamics
+  doi: 10.1002/dvdy.12
+  fonte: orcid
+  volume: 248, 211-220
+- ano: 2019
+  tipo: artigo
+  autores: Barbosa, G.O., Augusto, T.M., Bruni‐Cardoso, A. & Carvalho, H.F.
+  titulo: The role of SDF1 in prostate epithelial morphogenesis
+  revista: Journal of Cellular Physiology
+  doi: 10.1002/jcp.27447
+  fonte: orcid
+  volume: 234, 6886-6897
+- ano: 2019
+  tipo: artigo
+  autores: Nishan, U., da Rosa-Ribeiro, R., Damas-Souza, D.M., Barbosa, G.O. & Carvalho, H.F.
+  titulo: Transcriptional regulators and regulatory pathways involved in prostate gland adaptation to a hypoandrogen environment
+  revista: Genetics and Molecular Biology
+  doi: 10.1590/1678-4685-gmb-2018-0362
+  fonte: orcid
+  volume: 42, e20180362
+- ano: 2018
+  tipo: artigo
+  autores: Natal, R.A., Vassallo, J., Paiva, G.R., Pelegati, V.B., Barbosa, G.O., Mendonça, G.R., Bondarik, C., Derchain,
+    S.F., Carvalho, H.F., Lima, C.S., Cesar, C.L. & Sarian, L.O.
+  titulo: Collagen analysis by second-harmonic generation microscopy predicts outcome of luminal breast cancer
+  revista: Tumor Biology
+  doi: 10.1177/1010428318770953
+  fonte: orcid
+  volume: 40, 101042831877095
+- ano: 2018
+  tipo: artigo
+  autores: Silva, J.A.F., Bruni‐Cardoso, A., Augusto, T.M., Damas‐Souza, D.M., Barbosa, G.O., Felisbino, S.L., Stach‐Machado,
+    D.R. & Carvalho, H.F.
+  titulo: Macrophage roles in the clearance of apoptotic cells and control of inflammation in the prostate gland after castration
+  revista: The Prostate
+  doi: 10.1002/pros.23449
+  fonte: orcid
+  volume: 78, 95-103
+- ano: 2017
+  tipo: artigo
+  autores: Barbosa, G.O., Cervigne, N.K., Carvalho, H.F. & Augusto, T.M.
+  titulo: Heparanase 1 involvement in prostate physiopathology
+  revista: Cell Biology International
+  doi: 10.1002/cbin.10748
+  fonte: orcid
+  volume: 41, 1194-1202
+- ano: 2016
+  tipo: artigo
+  autores: Gonçalves, C.C.S., da Costa, B.Z., Lima, M.L.S.O., Fiorito, G.F., Ruiz, A.L.T.G., de Oliveira, S.B.P., Barbosa,
+    G.O., de Carvalho, H.F. & Marsaioli, A.J.
+  titulo: 'Enzymatic profiling in prostate and breast cancer cells: phosphate hydrolysis and alcohol oxidation'
+  revista: Tetrahedron
+  doi: 10.1016/j.tet.2015.11.061
+  fonte: orcid
+  volume: 72, 7235-7240
+- ano: 2016
+  tipo: artigo
+  autores: Freria, C.M., Bernardes, D., Almeida, G.L., Simões, G.F., Barbosa, G.O. & Oliveira, A.L.R.
+  titulo: Impairment of toll-like receptors 2 and 4 leads to compensatory mechanisms after sciatic nerve axotomy
+  revista: Journal of Neuroinflammation
+  doi: 10.1186/s12974-016-0579-6
+  fonte: orcid
+  volume: 13, 118
+- ano: 2016
+  tipo: artigo
+  autores: Adur, J., Barbosa, G.O., Pelegati, V.B., Baratti, M.O., Cesar, C.L., Casco, V.H. & Carvalho, H.F.
+  titulo: Multimodal and non‐linear optical microscopy applications in reproductive biology
+  revista: Microscopy Research and Technique
+  doi: 10.1002/jemt.22684
+  fonte: orcid
+  volume: 79, 567-582
+- ano: 2016
+  tipo: artigo
+  autores: Nascimento, L.F.R., Souza, G.F.P., Morari, J., Barbosa, G.O., Solon, C., Moura, R.F., Victório, S.C., Ignácio-Souza,
+    L.M., Razolli, D.S., Carvalho, H.F. & Velloso, L.A.
+  titulo: n-3 Fatty Acids Induce Neurogenesis of Predominantly POMC-Expressing Cells in the Hypothalamus
+  revista: Diabetes
+  doi: 10.2337/db15-0008
+  fonte: orcid
+  volume: 65, 673-686
+- ano: 2016
+  tipo: artigo
+  autores: Camargo, R.A., Barbosa, G.O., Possignolo, I.P., Peres, L.E.P., Lam, E., Lima, J.E., Figueira, A. & Marques-Souza,
+    H.
+  titulo: "RNA interference as a gene silencing tool to control\n                    \n                      Tuta absoluta\n\
+    \                    \n                    in tomato (Solanum lycopersicum)"
+  revista: PeerJ
+  doi: 10.7717/peerj.2673
+  fonte: orcid
+  volume: 4, e2673
+- ano: 2015
+  tipo: artigo
+  autores: Godoy, J.A.P., Carneiro, G.D., Sielski, M.S., Barbosa, G.O., Werneck, C.C. & Vicente, C.P.
+  titulo: 'Combined dermatan sulfate and endothelial progenitor cell treatment: action on the initial inflammatory response
+    after arterial injury in C57BL/6 mice'
+  revista: Cytotherapy
+  doi: 10.1016/j.jcyt.2015.07.002
+  fonte: orcid
+  volume: 17, 1447-1464
+- ano: 2015
+  tipo: artigo
+  autores: Nishan, U., Damas-Souza, D.M., Barbosa, G.O., Muhammad, N., Rahim, A. & Carvalho, H.F.
+  titulo: New transcription factors involved with postnatal ventral prostate gland development in male Wistar rats during
+    the first week
+  revista: Life Sciences
+  doi: 10.1016/j.lfs.2015.10.036
+  fonte: orcid
+  volume: 143, 168-173
+- ano: 2014
+  tipo: artigo
+  autores: Rosa-Ribeiro, R., Barbosa, G.O., Kühne, F. & Carvalho, H.F.
+  titulo: Desquamation is a novel phenomenon for collective prostate epithelial cell deletion after castration
+  revista: Histochemistry and Cell Biology
+  doi: 10.1007/s00418-013-1152-3
+  fonte: orcid
+  volume: 141, 213-220
+- ano: 2014
+  tipo: artigo
+  autores: Ramos-Filho, A.C.S., Shah, A., Augusto, T.M., Barbosa, G.O., Leiria, L.O., de Carvalho, H.F., Antunes, E. & Grant,
+    A.D.
+  titulo: Menthol Inhibits Detrusor Contractility Independently of TRPM8 Activation
+  revista: PLoS ONE
+  doi: 10.1371/journal.pone.0111616
+  fonte: orcid
+  volume: 9, e111616
+- ano: 2014
+  tipo: artigo
+  autores: Rosa-Ribeiro, R., Nishan, U., Vidal, R.O., Barbosa, G.O., Reis, L.O., Cesar, C.L. & Carvalho, H.F.
+  titulo: Transcription Factors Involved in Prostate Gland Adaptation to Androgen Deprivation
+  revista: PLoS ONE
+  doi: 10.1371/journal.pone.0097080
+  fonte: orcid
+  volume: 9, e97080
