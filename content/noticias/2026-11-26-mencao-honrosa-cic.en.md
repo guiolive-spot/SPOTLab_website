@@ -1,5 +1,6 @@
 ---
 titulo: Otávio Campolina receives an Honorable Mention at Unicamp's 34th Undergraduate Research Congress
+imagem_alt: "Otávio França Campolina next to the poster of his award-winning work at Unicamp's 34th Undergraduate Research Congress"
 resumo: “Cellular characterization of Drosophila melanogaster Decapentaplegic/BMP export in vivo”, by undergraduate researcher Otávio França Campolina, was among the 20 highlighted works at the XXXIV CIC Unicamp.
 ---
 

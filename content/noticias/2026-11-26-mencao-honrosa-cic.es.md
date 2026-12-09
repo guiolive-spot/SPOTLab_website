@@ -1,5 +1,6 @@
 ---
 titulo: Otávio Campolina recibe una Mención Honorífica en el XXXIV Congreso de Iniciación Científica de Unicamp
+imagem_alt: "Otávio França Campolina junto al póster del trabajo premiado en el XXXIV Congreso de Iniciación Científica de Unicamp"
 resumo: El trabajo “Caracterización celular de la exportación de Decapentaplegic/BMP de Drosophila melanogaster in vivo”, del estudiante de iniciación científica Otávio França Campolina, estuvo entre los 20 destacados del XXXIV CIC Unicamp.
 ---
 

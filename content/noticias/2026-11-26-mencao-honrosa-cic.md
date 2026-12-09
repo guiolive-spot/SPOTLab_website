@@ -3,6 +3,8 @@ titulo: Otávio Campolina recebe Menção Honrosa no XXXIV Congresso de Iniciaç
 data: 2026-11-26
 categoria: premio
 resumo: O trabalho “Caracterização celular da exportação de Decapentaplegic/BMP de Drosophila melanogaster in vivo”, do aluno de IC Otávio França Campolina, ficou entre os 20 destaques do XXXIV CIC Unicamp.
+imagem: assets/media/noticias/2026-11-26-mencao-honrosa-cic.jpg
+imagem_alt: "Otávio França Campolina ao lado do pôster do trabalho premiado no XXXIV Congresso de Iniciação Científica da Unicamp"
 instagram: ""
 linkedin: ""
 ---
