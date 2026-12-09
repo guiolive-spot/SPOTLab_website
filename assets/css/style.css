@@ -175,3 +175,4 @@ h3 { font-size: 1.15rem; margin: .2em 0 .4em; }
 .card-video { position: relative; display: block; }
 .card-video .play { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%; background: var(--vermelho); color: #fff; border: 2.5px solid var(--preto); display: grid; place-items: center; font-size: 1.5rem; padding-left: 4px; height: 64px; }
 .material[hidden] { display: none; }
+.links-fonte { list-style: none; padding: 0; margin: .6rem 0 0; display: grid; gap: .35rem; }

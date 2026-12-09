@@ -40,6 +40,15 @@ lista:
       Celebración del centenario de *The Theory of the Gene*, de Thomas Hunt Morgan, en el Museo Exploratorio
       de Ciencias, con cine y divulgación científica – destacada en el Jornal da UNICAMP y en The Node (2026).
     link: ""
+    links:
+      - rotulo: "Jornal da Unicamp: reportagem (23/09/2026)"
+        rotulo_en: "Jornal da Unicamp: news story (23 Sep 2026, in Portuguese)"
+        rotulo_es: "Jornal da Unicamp: reportaje (23/09/2026, en portugués)"
+        url: https://jornal.unicamp.br/noticias/2026/09/23/da-mosca-da-fruta-ao-genoma-humano-100-anos-da-teoria-do-gene-sao-celebrados-no-museu-exploratorio/
+      - rotulo: "The Node: relato do evento (23/10/2026, em inglês)"
+        rotulo_en: "The Node: event report (23 Oct 2026)"
+        rotulo_es: "The Node: relato del evento (23/10/2026, en inglés)"
+        url: https://thenode.biologists.com/celebrating-the-centenary-of-the-theory-of-the-gene-through-cinema-and-public-outreach/outreach/
     imagem: ""
 
   - titulo: Cartas Exploratórias de Ciências
@@ -80,6 +89,11 @@ lista:
       usan *Drosophila melanogaster* en investigación biomédica (II encuentro en 2025, III en 2026). Lo más
       destacado de 2026 se publicó en el blog The Node: “From Bench to Bedside”.
     link: ""
+    links:
+      - rotulo: "The Node: “From Bench to Bedside” (03/08/2026, em inglês)"
+        rotulo_en: "The Node: “From Bench to Bedside” (3 Aug 2026)"
+        rotulo_es: "The Node: “From Bench to Bedside” (03/08/2026, en inglés)"
+        url: https://thenode.biologists.com/from-bench-to-bedside-highlights-from-the-2026-flypower-meeting-in-sao-paulo/meeting-reports/
     imagem: ""
 
   - titulo: "How Drosophila can help health science labs do more with less in Brazil"

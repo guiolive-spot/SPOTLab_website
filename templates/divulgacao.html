@@ -10,6 +10,7 @@
     <h3>{{ loc(o, 'titulo') }}</h3>
     <p>{{ loc(o, 'resumo') }}</p>
     {% if o.link %}<p><a class="ver-tudo" href="{{ o.link }}">{{ t.saiba_mais }}</a></p>{% endif %}
+    {% if o.links %}<ul class="links-fonte">{% for l in o.links %}<li><a class="ver-tudo" href="{{ l.url }}" target="_blank" rel="noopener">{{ loc(l, 'rotulo') }} ↗</a></li>{% endfor %}</ul>{% endif %}
   </div>
 </article>
 {% endfor %}
