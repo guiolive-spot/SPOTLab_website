@@ -19,6 +19,7 @@ from pathlib import Path
 import markdown
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
@@ -166,7 +167,7 @@ def collect():
         "pubs_fontes": [n for k, n in (("orcid", "ORCID"), ("lattes", "Lattes"), ("scholar", "Google Scholar"))
                         if any(k in str(p.get("fonte", "")) for p in lista)],
         "ferramentas": load("ferramentas"), "outreach": load("outreach"), "materiais": load("materiais"),
-        "noticias": noticias, "paginas": paginas, "i18n": load("i18n"),
+        "noticias": noticias, "paginas": paginas, "i18n": load("i18n"), "comida": load("comida"),
     }
 
 
@@ -230,6 +231,7 @@ def build():
     env.filters["md"] = md
     env.filters["mdi"] = md_inline
     env.filters["iniciais_spot"] = iniciais_spot
+    env.filters["dec"] = lambda txt, lang: Markup(re.sub(r"(\d),(\d)", r"\1.\2", str(txt))) if lang == "en" else txt
 
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -289,6 +291,7 @@ def build():
             render("pessoa.html", f"equipe/{p['slug']}.html", ativo="equipe", titulo=p["nome"], p=p)
         render("publicacoes.html", "publicacoes.html", ativo="publicacoes", titulo=t["nav_publicacoes"])
         render("ferramentas.html", "ferramentas.html", ativo="ferramentas", titulo=t["nav_ferramentas"])
+        render("comida.html", "comida.html", ativo="comida", titulo=t["nav_comida"])
         render("divulgacao.html", "divulgacao.html", ativo="divulgacao", titulo=t["nav_divulgacao"])
         render("materiais.html", "materiais.html", ativo="materiais", titulo=t["nav_materiais"])
         render("noticias.html", "noticias.html", ativo="noticias", titulo=t["nav_noticias"])

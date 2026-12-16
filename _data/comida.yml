@@ -1,0 +1,579 @@
+# Ferramenta 'Comida de mosca' (aba comida.html): receita, textos e referências nos três idiomas.
+# Quantidades-base para um lote de 3,5 L de comida pronta.
+linhas:
+- id: agua
+  u: mL
+  rev: 3100
+  atu: 3000
+  mud: 3000 → 3100
+  nome:
+    pt: Água
+    en: Water
+    es: Agua
+  ref:
+    pt: Ajustada para o volume final ficar ~3,5 L com menos ágar e fubá.
+    en: Adjusted so the final volume stays ~3.5 L with less agar and cornmeal.
+    es: Ajustada para que el volumen final quede en ~3,5 L con menos agar y harina de maíz.
+- id: agar
+  u: g
+  rev: 25
+  atu: 35
+  mud: 35 → 25
+  nome:
+    pt: Ágar culinário
+    en: Food-grade agar
+    es: Agar alimentario
+  ref:
+    pt: BDSC [1,2] e STAR [3] usam 5,8–6,5 g/L. Ficou ~7 g/L porque o ágar culinário gelifica menos.
+    en: BDSC [1,2] and STAR [3] use 5.8–6.5 g/L. Set at ~7 g/L because food-grade agar gels more weakly.
+    es: BDSC [1,2] y STAR [3] usan 5,8–6,5 g/L. Quedó en ~7 g/L porque el agar alimentario gelifica menos.
+- id: fuba
+  u: g
+  rev: 235
+  atu: 280
+  mud: 280 → 235
+  nome:
+    pt: Fubá
+    en: Cornmeal
+    es: Harina de maíz
+  ref:
+    pt: 'BDSC fubá [1]: 73 g/L de água ≈ 67 g/L de comida.'
+    en: 'BDSC cornmeal food [1]: 73 g/L water ≈ 67 g/L food.'
+    es: 'BDSC harina de maíz [1]: 73 g/L de agua ≈ 67 g/L de comida.'
+- id: ferm
+  u: g
+  rev: 48.5
+  atu: 48.48
+  mud: ''
+  nome:
+    pt: Fermento
+    en: Yeast
+    es: Levadura
+  ref:
+    pt: Mantido. Já está entre BDSC melaço [2] e BDSC fubá [1].
+    en: Unchanged. Already between BDSC molasses [2] and BDSC cornmeal [1].
+    es: Sin cambios. Ya está entre BDSC melaza [2] y BDSC harina de maíz [1].
+- id: soja
+  u: g
+  rev: 28
+  atu: 28
+  mud: ''
+  nome:
+    pt: Extrato de soja
+    en: Soy extract
+    es: Extracto de soja
+  ref:
+    pt: Mantido. Próximo do BDSC fubá [1], 10 g/L.
+    en: Unchanged. Close to BDSC cornmeal [1], 10 g/L.
+    es: Sin cambios. Cerca de BDSC harina de maíz [1], 10 g/L.
+- id: melaco
+  u: mL
+  rev: 210
+  atu: 175
+  mud: 175 → 210
+  nome:
+    pt: Melaço
+    en: Molasses
+    es: Melaza
+  ref:
+    pt: 'STAR Protocols [3]: 60 mL/L de comida.'
+    en: 'STAR Protocols [3]: 60 mL/L food.'
+    es: 'STAR Protocols [3]: 60 mL/L de comida.'
+- id: nip
+  u: mL
+  rev: 42
+  atu: 28
+  mud: 28 → 42
+  nome:
+    pt: Nipagin 10%
+    en: Nipagin 10%
+    es: Nipagin 10%
+  ref:
+    pt: BDSC melaço [2] 0,14%, STAR [3] 0,13%. Alvo de 0,12%.
+    en: BDSC molasses [2] 0.14%, STAR [3] 0.13%. Target 0.12%.
+    es: BDSC melaza [2] 0,14%, STAR [3] 0,13%. Objetivo 0,12%.
+- id: acid
+  u: mL
+  rev: 17.5
+  atu: 17.5
+  mud: ''
+  nome:
+    pt: Mistura de ácidos
+    en: Acid mix
+    es: Mezcla de ácidos
+  ref:
+    pt: Mantida. Propiônico ~2 mL/L, como no STAR [3]. Mistura tipo Lewis [5].
+    en: Unchanged. Propionic ~2 mL/L, as in STAR [3]. Lewis-type mix [5].
+    es: Sin cambios. Propiónico ~2 mL/L, como en STAR [3]. Mezcla tipo Lewis [5].
+acucar:
+  rev:
+    dex: 186
+    sac: 93
+  atu:
+    dex: 180
+    sac: 90
+  dex:
+    pt: Dextrose (glicose)
+    en: Dextrose (glucose)
+    es: Dextrosa (glucosa)
+  sac:
+    pt: Sacarose (açúcar comum)
+    en: Sucrose (table sugar)
+    es: Sacarosa (azúcar común)
+  dexref:
+    pt: 60 g por litro de água, como no CSH Protocols [7,8]. Dextrose segundo Brent & Oster [9].
+    en: 60 g per litre of water, as in CSH Protocols [7,8]. Dextrose following Brent & Oster [9].
+    es: 60 g por litro de agua, como en CSH Protocols [7,8]. Dextrosa según Brent & Oster [9].
+  sacref:
+    pt: 30 g por litro de água, como em Lewis e no CSH Protocols [7,8].
+    en: 30 g per litre of water, as in Lewis and CSH Protocols [7,8].
+    es: 30 g por litro de agua, como en Lewis y CSH Protocols [7,8].
+  mud:
+    pt: no lugar do melaço
+    en: replaces molasses
+    es: en lugar de la melaza
+textos:
+  pt:
+    titulo: Comida de mosca
+    resumo: Calculadora da receita de comida de Drosophila do SPOT, com o preparo em panela de pressão e as receitas de referência.
+    bt_info: Ingredientes e preparo
+    bt_acid: Mistura de ácidos
+    bt_nip: Nipagin 10%
+    calc_tit: Quanto de comida vai fazer?
+    calc_txt: Digite o volume final de meio. As quantidades são escaladas a partir do lote de 3,5 L.
+    vol: Volume final de comida
+    receita: Receita
+    rev: Revisada
+    atu: Atual do lab
+    teste: A versão revisada ainda está em teste. Confira a firmeza do gel e se aparece fungo em 2–3 semanas antes de trocar a receita de vez.
+    fonte_acucar: Fonte de açúcar
+    melaco: Melaço
+    acucares: Açúcares
+    nota_acu: 'Quantidades das receitas com açúcar de referência: 60 g de dextrose e 30 g de sacarose por litro de água (CSH Protocols, adaptado de Lewis [7,8]). É quase o dobro do açúcar que vinha no melaço.'
+    perde_tit: O que se perde sem o melaço
+    perde:
+    - Minerais como potássio, cálcio, magnésio e ferro, que o açúcar refinado não tem. O fermento e a soja repõem boa parte.
+    - A mistura natural de sacarose, glicose e frutose, com um pouco de vitaminas do complexo B.
+    - A cor escura e o cheiro, que atraem as moscas para a comida.
+    - 'Umidade: a fórmula com dextrose tende a ficar mais seca que a com melaço [10]. Se secar, aumente um pouco a água.'
+    ganha_tit: O que se ganha
+    ganha:
+    - Composição definida, que não varia de marca para marca. Por isso labs de comportamento preferem a fórmula com dextrose [10].
+    - Menos problema com a camada gosmenta de <em>Leuconostoc</em> [9].
+    - Comida clara, em que fica mais fácil ver ovos e larvas.
+    th:
+    - Ingrediente
+    - Quantidade
+    - Por litro de comida
+    - De onde vem o valor
+    em_uso: Receita em uso no lab.
+    fator: Fator de escala
+    mp_final: Metilparabeno final
+    prep_tit: Preparo na panela de pressão com agitador
+    passos:
+    - - Pesar e separar
+      - Pese os sólidos e meça o melaço (ou os açúcares). Separe o volume total de água.
+    - - Tudo na água fria
+      - Coloque ~metade da água em temperatura ambiente na panela, ligue o agitador e adicione ágar, fubá, soja, fermento e melaço. Hidratar a frio evita grumos.
+    - - Aquecer
+      - Ligue a panela com o agitador girando. Quando ferver ou encorpar, adicione o restante da água.
+    - - Pressão
+      - Feche e programe 30 min em alta pressão. Desligue e deixe a pressão sair sozinha (15–20 min, o pino abaixa).
+    - - Esfriar mexendo
+      - Abra, reposicione o agitador e mantenha a agitação para não formar nata, até ficar abaixo de 60 °C.
+    - - Conservantes
+      - Pingue o Nipagin devagar, perto da hélice, para não precipitar. Depois adicione a mistura de ácidos. Não volte a aquecer acima de 60 °C.
+    - - Dispensar
+      - Encha 1/3 da altura do vial. Cubra com Perfex por pelo menos 2 h.
+    - - Guardar
+      - Sem vapor nos vials, envolva em filme plástico e guarde na geladeira, com a data na caixa.
+    ref_tit: Receitas de referência
+    ref_lead: Valores por litro de água de cada receita (o STAR Protocols é por litro de comida pronta). Mostra de onde veio cada ajuste da receita revisada.
+    ref_th:
+    - Receita
+    - Ágar (g)
+    - Fubá (g)
+    - Fermento (g)
+    - Soja (g)
+    - Açúcar
+    - Metilparabeno
+    - Ácido (mL)
+    g:
+      atual: SPOT atual
+      revisada: SPOT revisada
+      revac: SPOT revisada, com açúcares
+      bdsc_f: BDSC fubá (atual)
+      bdsc_m: BDSC melaço (antiga)
+      csh14: CSH Protocols 2014, adaptada de Lewis
+      umass: UMass, fórmula "Yellow"
+      melaco: melaço
+      xarope: xarope de milho
+      dex: dextrose
+      sac: sacarose
+      mist: mistura
+      prop: propiônico
+      fosf: fosfórico
+      vol: por volume
+      ver: ver receita
+      lewis: mistura tipo Lewis
+      publ: como publicado
+    info_tit: Para que serve cada ingrediente
+    info_intro: A comida de <em>Drosophila</em> precisa dar estrutura, nutrir as larvas e segurar fungos e bactérias.
+    ing:
+    - - Ágar
+      - Forma o gel que deixa a comida firme no tubo. O ágar culinário costuma gelificar menos que o ágar para Drosophila.
+    - - Fubá
+      - Principal fonte de amido e energia. Também dá corpo à comida.
+    - - Fermento
+      - Fonte de proteína, vitaminas do complexo B e esteróis. É o que mais pesa no crescimento das larvas e na fertilidade.
+    - - Extrato de soja
+      - Complementa proteína e lipídios.
+    - - Melaço ou açúcares
+      - Açúcares de fácil absorção. O melaço também traz minerais e atrai as moscas.
+    - - Nipagin (metilparabeno)
+      - Antifúngico principal.
+    - - Mistura de ácidos
+      - O propiônico também combate fungos e o fosfórico baixa o pH, o que deixa o propiônico mais ativo. O ideal é a comida ficar por volta de pH 4,5.
+    - - Água
+      - Hidrata tudo. Comida seca é a causa mais comum de comida ruim.
+    resumo_tit: Preparo, em resumo
+    resumo_passos:
+    - Todos os sólidos e o melaço vão na água em temperatura ambiente, já com o agitador ligado.
+    - Aqueça até ferver e complete a água. Cozinhe 30 min em alta pressão, o que também esteriliza.
+    - Deixe a pressão sair sozinha e mantenha a agitação enquanto esfria.
+    - Abaixo de 60 °C, adicione o Nipagin devagar e depois os ácidos.
+    - Dispense, deixe esfriar coberto, embale e guarde na geladeira.
+    ir_calc: Ir para a calculadora
+    fechar: Fechar
+    acid_tit: Mistura de ácidos (100 mL)
+    acid_alerta: <b>Na capela, com luvas e óculos.</b> Sempre a água primeiro e depois os ácidos.
+    acid_passos:
+    - Coloque <b>54,1 mL</b> de água destilada.
+    - Adicione <b>41,8 mL</b> de ácido propiônico.
+    - Adicione <b>4,1 mL</b> de ácido fosfórico.
+    - Misture e transfira para um frasco de vidro com tampa de rosca resistente a ácido. Rotule com a composição e a data.
+    guarda_tit: Guarda
+    guarda: A mistura é estável por bastante tempo em temperatura ambiente, se ficar bem fechada. Guarde no armário de ácidos, longe de bases. Não guarde no balão volumétrico, que serve para medir e não veda bem contra o vapor do propiônico.
+    na_comida: Na comida
+    acid_uso: 'Use <b>5 mL por litro</b> de comida. Para o volume da calculadora:'
+    acid_extra: Isso dá ~2,1 mL de ácido propiônico (~0,028 M) e ~0,2 mL de fosfórico por litro.
+    para: para
+    de_comida: de comida
+    nip_tit: Nipagin 10% (100 mL)
+    nip_alerta: 'O etanol é inflamável: prepare longe de chama e de placa quente.'
+    nip_passos:
+    - Pese <b>10 g</b> de metilparabeno (Nipagin, Tegosept).
+    - Coloque num balão volumétrico ou numa proveta de 100 mL e adicione uns 70 mL de etanol 95%.
+    - Agite até dissolver completamente.
+    - Complete com etanol 95% até <b>100 mL</b> e homogeneíze. Isso dá 10% (p/v) de verdade.
+    - Guarde em frasco de vidro bem fechado, rotulado com a data, em temperatura ambiente.
+    nip_nota: 'Por que completar o volume em vez de juntar 10 g com 100 mL de etanol: o pó dissolvido ocupa volume, e o total vai a ~107 mL. A solução fica com ~9,3% e não 10%. O etanol 95% segue o BDSC [2] e o CSH Protocols [8].'
+    nip_uso: 'Receita revisada: <b>12 mL por litro</b> (0,12% final). Para o volume da calculadora:'
+    nip_extra: Adicione abaixo de 60 °C, pingando devagar perto da hélice. Se for despejado de uma vez, o Nipagin precipita em pontinhos brancos.
+    refs:
+    - '[1] Bloomington Drosophila Stock Center, <a href="https://bdsc.indiana.edu/information/recipes/bloomfood.html">BDSC Cornmeal Food</a>. Lote de 39 L de água; propiônico 0,059 M final; adiciona propiônico após esfriar a ~70 °C.'
+    - '[2] Bloomington Drosophila Stock Center, <a href="https://bdsc.indiana.edu/information/recipes/molassesfood.html">Cornmeal, molasses and yeast medium</a>. Base do Nutri-Fly Molasses; usa Nipagin 10% em etanol 95%.'
+    - '[3] Tabela 1 de <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8091131/">STAR Protocols 2(2):100473 (2021)</a>, doi:10.1016/j.xpro.2021.100473.'
+    - '[4] Wirtz &amp; Semey, Drosophila Information Service 58:176–180, conforme o <a href="https://www.einsteinmed.edu/labs/bakerlab/labmanual/2.html">manual do Baker Lab (Einstein)</a>.'
+    - '[5] Mistura de ácidos tipo Lewis (Lewis 1960, Drosophila Information Service): o fosfórico permite usar menos propiônico. Ver <a href="https://bdsc.indiana.edu/information/recipes/otherfood.html">Other food recipes, BDSC</a>.'
+    - '[6] Wheeler et al. 2024, <a href="https://www.protocols.io/view/preparing-food-for-drosophila-melanogaster-and-its-dk2d4ya6.html">protocols.io</a>: conservantes adicionados abaixo de 63 °C.'
+    - '[7] <a href="https://cshprotocols.cshlp.org/content/2024/11/pdb.rec108534.short">Drosophila cornmeal–yeast food, CSH Protocols (2024)</a>. 4 L de água com 240 g de dextrose e 120 g de sacarose. Usa a mesma mistura de ácidos do SPOT (41,8% propiônico, 4,15% fosfórico).'
+    - '[8] <a href="https://cshprotocols.cshlp.org/content/2014/9/pdb.rec081414.short">Fly food, CSH Protocols (2014)</a>, adaptada de Lewis (1960). 17 L de água com 517 g de sacarose e 1.033 g de dextrose; cozida a 15 psi.'
+    - '[9] Brent &amp; Oster (1974): trocaram sacarose por dextrose para reduzir a camada de <em>Leuconostoc</em>. Descrita em <a href="https://bdsc.indiana.edu/information/recipes/otherfood.html">Other food recipes, BDSC</a>.'
+    - '[10] <a href="https://www.umassmed.edu/research/cores/drosophila-resource-facility/media-recipes/">UMass Chan Drosophila Resource Facility</a>: a fórmula "Yellow" usa dextrose em vez de melaço e é a preferida para estudos de comportamento.'
+  en:
+    titulo: Fly food
+    resumo: Calculator for the SPOT Drosophila food recipe, with the pressure-cooker method and the reference recipes.
+    bt_info: Ingredients and method
+    bt_acid: Acid mix
+    bt_nip: Nipagin 10%
+    calc_tit: How much food are you making?
+    calc_txt: Enter the final volume of food. Amounts are scaled from the 3.5 L batch.
+    vol: Final volume of food
+    receita: Recipe
+    rev: Revised
+    atu: Current lab recipe
+    teste: The revised version is still being tested. Check gel firmness and whether mould appears within 2–3 weeks before switching for good.
+    fonte_acucar: Sugar source
+    melaco: Molasses
+    acucares: Sugars
+    nota_acu: 'Amounts from the sugar-based reference recipes: 60 g dextrose and 30 g sucrose per litre of water (CSH Protocols, adapted from Lewis [7,8]). This is almost twice the sugar that came from the molasses.'
+    perde_tit: What you lose without molasses
+    perde:
+    - Minerals such as potassium, calcium, magnesium and iron, which refined sugar lacks. Yeast and soy replace much of this.
+    - The natural mix of sucrose, glucose and fructose, with some B vitamins.
+    - The dark colour and smell, which attract flies to the food.
+    - 'Moisture: dextrose food tends to be drier than molasses food [10]. If it dries out, add a little more water.'
+    ganha_tit: What you gain
+    ganha:
+    - A defined composition that doesn't vary between brands. That's why behaviour labs prefer dextrose food [10].
+    - Fewer problems with the slimy <em>Leuconostoc</em> layer [9].
+    - Pale food, where eggs and larvae are easier to see.
+    th:
+    - Ingredient
+    - Amount
+    - Per litre of food
+    - Where the value comes from
+    em_uso: Recipe currently used in the lab.
+    fator: Scale factor
+    mp_final: Final methylparaben
+    prep_tit: Method with pressure cooker and stirrer
+    passos:
+    - - Weigh and set aside
+      - Weigh the solids and measure the molasses (or sugars). Set aside the total water.
+    - - Everything in cold water
+      - Put ~half the water at room temperature in the cooker, start the stirrer and add agar, cornmeal, soy, yeast and molasses. Hydrating cold prevents lumps.
+    - - Heat
+      - Turn on the cooker with the stirrer running. When it boils or thickens, add the rest of the water.
+    - - Pressure
+      - Close and set 30 min on high pressure. Switch off and let the pressure release naturally (15–20 min, the pin drops).
+    - - Cool while stirring
+      - Open, reposition the stirrer and keep stirring so no skin forms, until below 60 °C.
+    - - Preservatives
+      - Drip the Nipagin in slowly, near the impeller, so it doesn't precipitate. Then add the acid mix. Don't reheat above 60 °C.
+    - - Dispense
+      - Fill 1/3 of the vial height. Cover with a cloth for at least 2 h.
+    - - Store
+      - Once there's no vapour in the vials, wrap in plastic film and refrigerate, with the date on the box.
+    ref_tit: Reference recipes
+    ref_lead: Values per litre of water for each recipe (STAR Protocols is per litre of finished food). Shows where each change in the revised recipe comes from.
+    ref_th:
+    - Recipe
+    - Agar (g)
+    - Cornmeal (g)
+    - Yeast (g)
+    - Soy (g)
+    - Sugar
+    - Methylparaben
+    - Acid (mL)
+    g:
+      atual: SPOT current
+      revisada: SPOT revised
+      revac: SPOT revised, with sugars
+      bdsc_f: BDSC cornmeal (current)
+      bdsc_m: BDSC molasses (old)
+      csh14: CSH Protocols 2014, adapted from Lewis
+      umass: UMass "Yellow" formula
+      melaco: molasses
+      xarope: corn syrup
+      dex: dextrose
+      sac: sucrose
+      mist: acid mix
+      prop: propionic
+      fosf: phosphoric
+      vol: by volume
+      ver: see recipe
+      lewis: Lewis-type mix
+      publ: as published
+    info_tit: What each ingredient is for
+    info_intro: <em>Drosophila</em> food has to give structure, feed the larvae and hold back mould and bacteria.
+    ing:
+    - - Agar
+      - Forms the gel that keeps the food firm in the vial. Food-grade agar usually gels more weakly than Drosophila agar.
+    - - Cornmeal
+      - Main source of starch and energy. Also gives the food body.
+    - - Yeast
+      - Source of protein, B vitamins and sterols. The ingredient that matters most for larval growth and fertility.
+    - - Soy extract
+      - Adds protein and lipids.
+    - - Molasses or sugars
+      - Easily absorbed sugars. Molasses also brings minerals and attracts flies.
+    - - Nipagin (methylparaben)
+      - Main antifungal.
+    - - Acid mix
+      - Propionic acid also fights mould, and phosphoric acid lowers the pH, which makes propionic acid more active. Aim for food around pH 4.5.
+    - - Water
+      - Hydrates everything. Dry food is the most common cause of bad food.
+    resumo_tit: Method in brief
+    resumo_passos:
+    - All solids and the molasses go into room-temperature water with the stirrer already running.
+    - Heat to a boil and add the rest of the water. Cook 30 min on high pressure, which also sterilises.
+    - Let the pressure release naturally and keep stirring while it cools.
+    - Below 60 °C, add the Nipagin slowly, then the acids.
+    - Dispense, let it cool covered, wrap and refrigerate.
+    ir_calc: Go to the calculator
+    fechar: Close
+    acid_tit: Acid mix (100 mL)
+    acid_alerta: <b>In the fume hood, with gloves and goggles.</b> Always water first, then the acids.
+    acid_passos:
+    - Add <b>54.1 mL</b> of distilled water.
+    - Add <b>41.8 mL</b> of propionic acid.
+    - Add <b>4.1 mL</b> of phosphoric acid.
+    - Mix and transfer to a glass bottle with an acid-resistant screw cap. Label with the composition and date.
+    guarda_tit: Storage
+    guarda: The mix is stable for a long time at room temperature if tightly closed. Keep it in the acid cabinet, away from bases. Don't store it in the volumetric flask, which is for measuring and doesn't seal well against propionic acid vapour.
+    na_comida: In the food
+    acid_uso: 'Use <b>5 mL per litre</b> of food. For the calculator volume:'
+    acid_extra: This gives ~2.1 mL propionic acid (~0.028 M) and ~0.2 mL phosphoric acid per litre.
+    para: for
+    de_comida: of food
+    nip_tit: Nipagin 10% (100 mL)
+    nip_alerta: 'Ethanol is flammable: prepare away from flames and hot plates.'
+    nip_passos:
+    - Weigh <b>10 g</b> of methylparaben (Nipagin, Tegosept).
+    - Put it in a 100 mL volumetric flask or measuring cylinder and add about 70 mL of 95% ethanol.
+    - Shake until completely dissolved.
+    - Make up to <b>100 mL</b> with 95% ethanol and mix. This gives a true 10% (w/v).
+    - Store in a tightly closed glass bottle, labelled with the date, at room temperature.
+    nip_nota: 'Why make up to volume instead of adding 10 g to 100 mL of ethanol: the dissolved powder takes up volume, so the total reaches ~107 mL and the solution is ~9.3%, not 10%. The 95% ethanol follows BDSC [2] and CSH Protocols [8].'
+    nip_uso: 'Revised recipe: <b>12 mL per litre</b> (0.12% final). For the calculator volume:'
+    nip_extra: Add below 60 °C, dripping slowly near the impeller. Poured in all at once, Nipagin precipitates as small white specks.
+    refs:
+    - '[1] Bloomington Drosophila Stock Center, <a href="https://bdsc.indiana.edu/information/recipes/bloomfood.html">BDSC Cornmeal Food</a>. Batch with 39 L water; final propionic acid 0.059 M; propionic added after cooling to ~70 °C.'
+    - '[2] Bloomington Drosophila Stock Center, <a href="https://bdsc.indiana.edu/information/recipes/molassesfood.html">Cornmeal, molasses and yeast medium</a>. Basis of Nutri-Fly Molasses; uses 10% Nipagin in 95% ethanol.'
+    - '[3] Table 1 of <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8091131/">STAR Protocols 2(2):100473 (2021)</a>, doi:10.1016/j.xpro.2021.100473.'
+    - '[4] Wirtz &amp; Semey, Drosophila Information Service 58:176–180, as given in the <a href="https://www.einsteinmed.edu/labs/bakerlab/labmanual/2.html">Baker Lab manual (Einstein)</a>.'
+    - '[5] Lewis-type acid mix (Lewis 1960, Drosophila Information Service): phosphoric acid allows less propionic acid. See <a href="https://bdsc.indiana.edu/information/recipes/otherfood.html">Other food recipes, BDSC</a>.'
+    - '[6] Wheeler et al. 2024, <a href="https://www.protocols.io/view/preparing-food-for-drosophila-melanogaster-and-its-dk2d4ya6.html">protocols.io</a>: preservatives added below 63 °C.'
+    - '[7] <a href="https://cshprotocols.cshlp.org/content/2024/11/pdb.rec108534.short">Drosophila cornmeal–yeast food, CSH Protocols (2024)</a>. 4 L water with 240 g dextrose and 120 g sucrose. Uses the same acid mix as SPOT (41.8% propionic, 4.15% phosphoric).'
+    - '[8] <a href="https://cshprotocols.cshlp.org/content/2014/9/pdb.rec081414.short">Fly food, CSH Protocols (2014)</a>, adapted from Lewis (1960). 17 L water with 517 g sucrose and 1,033 g dextrose; cooked at 15 psi.'
+    - '[9] Brent &amp; Oster (1974): replaced sucrose with dextrose to reduce the <em>Leuconostoc</em> layer. Described in <a href="https://bdsc.indiana.edu/information/recipes/otherfood.html">Other food recipes, BDSC</a>.'
+    - '[10] <a href="https://www.umassmed.edu/research/cores/drosophila-resource-facility/media-recipes/">UMass Chan Drosophila Resource Facility</a>: the "Yellow" formula uses dextrose instead of molasses and is preferred for behaviour studies.'
+  es:
+    titulo: Comida de moscas
+    resumo: Calculadora de la receta de comida de Drosophila del SPOT, con la preparación en olla a presión y las recetas de referencia.
+    bt_info: Ingredientes y preparación
+    bt_acid: Mezcla de ácidos
+    bt_nip: Nipagin 10%
+    calc_tit: ¿Cuánta comida vas a preparar?
+    calc_txt: Escribe el volumen final de medio. Las cantidades se escalan a partir del lote de 3,5 L.
+    vol: Volumen final de comida
+    receita: Receta
+    rev: Revisada
+    atu: Actual del lab
+    teste: La versión revisada aún está en prueba. Verifica la firmeza del gel y si aparece hongo en 2–3 semanas antes de cambiar la receta definitivamente.
+    fonte_acucar: Fuente de azúcar
+    melaco: Melaza
+    acucares: Azúcares
+    nota_acu: 'Cantidades de las recetas de referencia con azúcar: 60 g de dextrosa y 30 g de sacarosa por litro de agua (CSH Protocols, adaptado de Lewis [7,8]). Es casi el doble del azúcar que aportaba la melaza.'
+    perde_tit: Lo que se pierde sin melaza
+    perde:
+    - Minerales como potasio, calcio, magnesio y hierro, que el azúcar refinado no tiene. La levadura y la soja reponen buena parte.
+    - La mezcla natural de sacarosa, glucosa y fructosa, con algo de vitaminas del complejo B.
+    - El color oscuro y el olor, que atraen a las moscas a la comida.
+    - 'Humedad: la fórmula con dextrosa tiende a quedar más seca que la de melaza [10]. Si se seca, aumenta un poco el agua.'
+    ganha_tit: Lo que se gana
+    ganha:
+    - Composición definida, que no varía entre marcas. Por eso los labs de comportamiento prefieren la fórmula con dextrosa [10].
+    - Menos problemas con la capa viscosa de <em>Leuconostoc</em> [9].
+    - Comida clara, donde es más fácil ver huevos y larvas.
+    th:
+    - Ingrediente
+    - Cantidad
+    - Por litro de comida
+    - De dónde viene el valor
+    em_uso: Receta en uso en el lab.
+    fator: Factor de escala
+    mp_final: Metilparabeno final
+    prep_tit: Preparación en olla a presión con agitador
+    passos:
+    - - Pesar y separar
+      - Pesa los sólidos y mide la melaza (o los azúcares). Separa el volumen total de agua.
+    - - Todo en agua fría
+      - Pon ~la mitad del agua a temperatura ambiente en la olla, enciende el agitador y añade agar, harina de maíz, soja, levadura y melaza. Hidratar en frío evita grumos.
+    - - Calentar
+      - Enciende la olla con el agitador girando. Cuando hierva o espese, añade el resto del agua.
+    - - Presión
+      - Cierra y programa 30 min a alta presión. Apaga y deja que la presión salga sola (15–20 min, el pasador baja).
+    - - Enfriar agitando
+      - Abre, recoloca el agitador y mantén la agitación para que no se forme nata, hasta bajar de 60 °C.
+    - - Conservantes
+      - Añade el Nipagin gota a gota, cerca de la hélice, para que no precipite. Después añade la mezcla de ácidos. No vuelvas a calentar por encima de 60 °C.
+    - - Dispensar
+      - Llena 1/3 de la altura del vial. Cubre con un paño al menos 2 h.
+    - - Guardar
+      - Sin vapor en los viales, envuelve en film plástico y guarda en la nevera, con la fecha en la caja.
+    ref_tit: Recetas de referencia
+    ref_lead: Valores por litro de agua de cada receta (STAR Protocols es por litro de comida lista). Muestra de dónde viene cada ajuste de la receta revisada.
+    ref_th:
+    - Receta
+    - Agar (g)
+    - Harina de maíz (g)
+    - Levadura (g)
+    - Soja (g)
+    - Azúcar
+    - Metilparabeno
+    - Ácido (mL)
+    g:
+      atual: SPOT actual
+      revisada: SPOT revisada
+      revac: SPOT revisada, con azúcares
+      bdsc_f: BDSC harina de maíz (actual)
+      bdsc_m: BDSC melaza (antigua)
+      csh14: CSH Protocols 2014, adaptada de Lewis
+      umass: UMass, fórmula "Yellow"
+      melaco: melaza
+      xarope: jarabe de maíz
+      dex: dextrosa
+      sac: sacarosa
+      mist: mezcla
+      prop: propiónico
+      fosf: fosfórico
+      vol: por volumen
+      ver: ver receta
+      lewis: mezcla tipo Lewis
+      publ: como se publicó
+    info_tit: Para qué sirve cada ingrediente
+    info_intro: La comida de <em>Drosophila</em> debe dar estructura, nutrir a las larvas y frenar hongos y bacterias.
+    ing:
+    - - Agar
+      - Forma el gel que mantiene la comida firme en el tubo. El agar alimentario suele gelificar menos que el agar para Drosophila.
+    - - Harina de maíz
+      - Principal fuente de almidón y energía. También da cuerpo a la comida.
+    - - Levadura
+      - Fuente de proteína, vitaminas del complejo B y esteroles. Es lo que más pesa en el crecimiento de las larvas y la fertilidad.
+    - - Extracto de soja
+      - Complementa proteína y lípidos.
+    - - Melaza o azúcares
+      - Azúcares de fácil absorción. La melaza también aporta minerales y atrae a las moscas.
+    - - Nipagin (metilparabeno)
+      - Antifúngico principal.
+    - - Mezcla de ácidos
+      - El propiónico también combate hongos y el fosfórico baja el pH, lo que hace más activo al propiónico. Lo ideal es que la comida quede alrededor de pH 4,5.
+    - - Agua
+      - Hidrata todo. La comida seca es la causa más común de comida mala.
+    resumo_tit: Preparación, en resumen
+    resumo_passos:
+    - Todos los sólidos y la melaza van al agua a temperatura ambiente, con el agitador ya encendido.
+    - Calienta hasta hervir y completa el agua. Cocina 30 min a alta presión, lo que también esteriliza.
+    - Deja que la presión salga sola y mantén la agitación mientras se enfría.
+    - Por debajo de 60 °C, añade el Nipagin despacio y después los ácidos.
+    - Dispensa, deja enfriar cubierto, envuelve y guarda en la nevera.
+    ir_calc: Ir a la calculadora
+    fechar: Cerrar
+    acid_tit: Mezcla de ácidos (100 mL)
+    acid_alerta: <b>En la campana, con guantes y gafas.</b> Siempre primero el agua y después los ácidos.
+    acid_passos:
+    - Pon <b>54,1 mL</b> de agua destilada.
+    - Añade <b>41,8 mL</b> de ácido propiónico.
+    - Añade <b>4,1 mL</b> de ácido fosfórico.
+    - Mezcla y pasa a un frasco de vidrio con tapa de rosca resistente a ácidos. Rotula con la composición y la fecha.
+    guarda_tit: Almacenamiento
+    guarda: La mezcla es estable mucho tiempo a temperatura ambiente si está bien cerrada. Guárdala en el armario de ácidos, lejos de bases. No la guardes en el matraz aforado, que sirve para medir y no sella bien contra el vapor del propiónico.
+    na_comida: En la comida
+    acid_uso: 'Usa <b>5 mL por litro</b> de comida. Para el volumen de la calculadora:'
+    acid_extra: Esto da ~2,1 mL de ácido propiónico (~0,028 M) y ~0,2 mL de fosfórico por litro.
+    para: para
+    de_comida: de comida
+    nip_tit: Nipagin 10% (100 mL)
+    nip_alerta: 'El etanol es inflamable: prepáralo lejos de llamas y placas calientes.'
+    nip_passos:
+    - Pesa <b>10 g</b> de metilparabeno (Nipagin, Tegosept).
+    - Ponlo en un matraz aforado o una probeta de 100 mL y añade unos 70 mL de etanol 95%.
+    - Agita hasta disolver por completo.
+    - Completa con etanol 95% hasta <b>100 mL</b> y homogeneiza. Así queda realmente al 10% (p/v).
+    - Guarda en frasco de vidrio bien cerrado, rotulado con la fecha, a temperatura ambiente.
+    nip_nota: 'Por qué completar el volumen en vez de juntar 10 g con 100 mL de etanol: el polvo disuelto ocupa volumen y el total llega a ~107 mL. La solución queda al ~9,3% y no al 10%. El etanol 95% sigue a BDSC [2] y CSH Protocols [8].'
+    nip_uso: 'Receta revisada: <b>12 mL por litro</b> (0,12% final). Para el volumen de la calculadora:'
+    nip_extra: Añádelo por debajo de 60 °C, gota a gota cerca de la hélice. Si se vierte de golpe, el Nipagin precipita en puntitos blancos.
+    refs:
+    - '[1] Bloomington Drosophila Stock Center, <a href="https://bdsc.indiana.edu/information/recipes/bloomfood.html">BDSC Cornmeal Food</a>. Lote de 39 L de agua; propiónico final 0,059 M; se añade tras enfriar a ~70 °C.'
+    - '[2] Bloomington Drosophila Stock Center, <a href="https://bdsc.indiana.edu/information/recipes/molassesfood.html">Cornmeal, molasses and yeast medium</a>. Base de Nutri-Fly Molasses; usa Nipagin 10% en etanol 95%.'
+    - '[3] Tabla 1 de <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8091131/">STAR Protocols 2(2):100473 (2021)</a>, doi:10.1016/j.xpro.2021.100473.'
+    - '[4] Wirtz &amp; Semey, Drosophila Information Service 58:176–180, según el <a href="https://www.einsteinmed.edu/labs/bakerlab/labmanual/2.html">manual del Baker Lab (Einstein)</a>.'
+    - '[5] Mezcla de ácidos tipo Lewis (Lewis 1960, Drosophila Information Service): el fosfórico permite usar menos propiónico. Ver <a href="https://bdsc.indiana.edu/information/recipes/otherfood.html">Other food recipes, BDSC</a>.'
+    - '[6] Wheeler et al. 2024, <a href="https://www.protocols.io/view/preparing-food-for-drosophila-melanogaster-and-its-dk2d4ya6.html">protocols.io</a>: conservantes añadidos por debajo de 63 °C.'
+    - '[7] <a href="https://cshprotocols.cshlp.org/content/2024/11/pdb.rec108534.short">Drosophila cornmeal–yeast food, CSH Protocols (2024)</a>. 4 L de agua con 240 g de dextrosa y 120 g de sacarosa. Usa la misma mezcla de ácidos que el SPOT (41,8% propiónico, 4,15% fosfórico).'
+    - '[8] <a href="https://cshprotocols.cshlp.org/content/2014/9/pdb.rec081414.short">Fly food, CSH Protocols (2014)</a>, adaptada de Lewis (1960). 17 L de agua con 517 g de sacarosa y 1.033 g de dextrosa; cocida a 15 psi.'
+    - '[9] Brent &amp; Oster (1974): cambiaron sacarosa por dextrosa para reducir la capa de <em>Leuconostoc</em>. Descrita en <a href="https://bdsc.indiana.edu/information/recipes/otherfood.html">Other food recipes, BDSC</a>.'
+    - '[10] <a href="https://www.umassmed.edu/research/cores/drosophila-resource-facility/media-recipes/">UMass Chan Drosophila Resource Facility</a>: la fórmula "Yellow" usa dextrosa en vez de melaza y es la preferida para estudios de comportamiento.'

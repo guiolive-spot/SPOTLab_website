@@ -16,6 +16,7 @@ textos:
     nav_noticias: Notícias
     nav_junte: Junte-se
     nav_flylab: FlyLab Game
+    nav_comida: Comida de mosca
     nav_materiais: Materiais
     mat_lead: "Vídeos, canais, modelos e sites que recomendamos para quem se interessa por Drosophila melanogaster — de curiosos a pesquisadores."
     mat_todos: Todos
@@ -86,6 +87,7 @@ textos:
     nav_noticias: News
     nav_junte: Join us
     nav_flylab: FlyLab Game
+    nav_comida: Fly food
     nav_materiais: Resources
     mat_lead: "Videos, channels, models and websites we recommend for anyone interested in Drosophila melanogaster — from the curious to researchers."
     mat_todos: All
@@ -156,6 +158,7 @@ textos:
     nav_noticias: Noticias
     nav_junte: Únete
     nav_flylab: FlyLab Game
+    nav_comida: Comida de moscas
     nav_materiais: Materiales
     mat_lead: "Videos, canales, modelos y sitios que recomendamos para quienes se interesan por Drosophila melanogaster — de curiosos a investigadores."
     mat_todos: Todos
