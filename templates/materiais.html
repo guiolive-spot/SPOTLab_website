@@ -1,6 +1,7 @@
 {% extends "base.html" %}
+{% import "_macros.html" as m %}
 {% block conteudo %}
-<header class="cab-pagina"><div class="secao-in"><h1>{{ t.nav_materiais }}</h1><p class="lead">{{ t.mat_lead }}</p></div></header>
+<header class="cab-pagina"><div class="secao-in"><h1>{{ t.nav_divulgacao }}</h1>{{ m.abas_divulgacao("materiais", t, lroot) }}<p class="lead">{{ t.mat_lead }}</p></div></header>
 <section class="secao"><div class="secao-in">
   {% set itens = materiais.lista or [] %}
   <p class="tags filtros" role="group" aria-label="{{ t.nav_materiais }}">

@@ -26,15 +26,15 @@
 </li>
 {% endmacro %}
 
-{% macro ferramenta(f, t, loc, root='') %}
+{% macro ferramenta(f, t, loc, root='', lroot='') %}
 <article class="card ferramenta">
   <div class="card-corpo">
-    <h3>{{ f.nome }}</h3>
+    <h3>{{ loc(f, 'nome') }}</h3>
     <p>{{ loc(f, 'resumo') }}</p>
     {% if f.publico %}<p class="meta">{{ t.para }}: {{ loc(f, 'publico') }}</p>{% endif %}
     <p class="tags">{% for tg in loc(f, 'tags') or [] %}<span class="etiqueta etiqueta--leve">{{ tg }}</span>{% endfor %}</p>
     <p class="botoes">
-      {% if f.app %}<a class="bt" href="{% if not f.app.startswith('http') %}{{ root }}{% endif %}{{ f.app }}">{{ t.abrir }}</a>{% endif %}
+      {% if f.pagina %}<a class="bt" href="{{ lroot }}{{ f.pagina }}.html">{{ t.abrir }}</a>{% elif f.app %}<a class="bt" href="{% if not f.app.startswith('http') %}{{ root }}{% endif %}{{ f.app }}">{{ t.abrir }}</a>{% endif %}
       {% if f.codigo %}<a class="bt bt--contorno" href="{{ f.codigo }}">{{ t.codigo }}</a>{% endif %}
       {% if f.doi %}<a class="bt bt--contorno" href="https://doi.org/{{ f.doi }}">{{ t.citar }}</a>{% endif %}
     </p>
@@ -43,3 +43,11 @@
 {% endmacro %}
 
 {% macro iniciais(nome) %}{% set partes = nome.split() %}{{ partes[0][0] }}{{ partes[-1][0] }}{% endmacro %}
+
+{% macro abas_divulgacao(ativo, t, lroot) %}
+<nav class="abas" aria-label="{{ t.nav_divulgacao }}">
+  {% for slug, nome in [('divulgacao', t.aba_acoes), ('noticias', t.nav_noticias), ('materiais', t.nav_materiais)] %}
+  <a href="{{ lroot }}{{ slug }}.html"{% if ativo == slug %} aria-current="page"{% endif %}>{{ nome }}</a>
+  {% endfor %}
+</nav>
+{% endmacro %}

@@ -94,3 +94,27 @@ lista:
     tags_en: [game, genetics teaching, PT/EN/ES]
     tags_es: [juego, enseñanza de genética, PT/EN/ES]
     imagem: ""
+
+  - nome: Comida de mosca
+    nome_en: Fly food
+    nome_es: Comida de moscas
+    resumo: >
+      Calculadora da receita de comida de Drosophila do SPOT: digite o volume e veja a quantidade de
+      cada ingrediente, com opção de melaço ou açúcares, preparo em panela de pressão, mistura de
+      ácidos, Nipagin e as receitas de referência.
+    resumo_en: >
+      Calculator for the SPOT Drosophila food recipe: enter the volume and get the amount of each
+      ingredient, with a molasses or sugar option, the pressure-cooker method, acid mix, Nipagin and
+      the reference recipes.
+    resumo_es: >
+      Calculadora de la receta de comida de Drosophila del SPOT: escribe el volumen y obtén la cantidad
+      de cada ingrediente, con opción de melaza o azúcares, preparación en olla a presión, mezcla de
+      ácidos, Nipagin y las recetas de referencia.
+    publico: Laboratórios que preparam a própria comida de moscas
+    publico_en: Labs that make their own fly food
+    publico_es: Laboratorios que preparan su propia comida de moscas
+    pagina: comida
+    tags: [Drosophila, comida de mosca, calculadora]
+    tags_en: [Drosophila, fly food, calculator]
+    tags_es: [Drosophila, comida de moscas, calculadora]
+    imagem: ""

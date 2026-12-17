@@ -36,9 +36,9 @@
     </a>
     <button class="menu-bt" aria-expanded="false" aria-controls="nav" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')!=='true');document.getElementById('nav').classList.toggle('aberto')">{{ t.menu }}</button>
     <nav id="nav" class="nav">
-      {% set itens = [('pesquisa', t.nav_pesquisa), ('equipe', t.nav_equipe), ('publicacoes', t.nav_publicacoes), ('ferramentas', t.nav_ferramentas), ('flylab', t.nav_flylab), ('comida', t.nav_comida), ('divulgacao', t.nav_divulgacao), ('materiais', t.nav_materiais), ('noticias', t.nav_noticias), ('junte-se', t.nav_junte)] %}
-      {% for slug, nome in itens %}
-      <a href="{{ lroot }}{{ slug }}.html"{% if ativo == slug %} aria-current="page"{% endif %}>{{ nome }}</a>
+      {% set itens = [('pesquisa', t.nav_pesquisa, []), ('equipe', t.nav_equipe, []), ('publicacoes', t.nav_publicacoes, []), ('ferramentas', t.nav_ferramentas, ['comida']), ('flylab', t.nav_flylab, []), ('divulgacao', t.nav_divulgacao, ['noticias', 'materiais']), ('junte-se', t.nav_junte, [])] %}
+      {% for slug, nome, filhos in itens %}
+      <a href="{{ lroot }}{{ slug }}.html"{% if ativo == slug or ativo in filhos %} aria-current="page"{% endif %}>{{ nome }}</a>
       {% endfor %}
     </nav>
   </div>

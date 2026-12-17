@@ -176,3 +176,9 @@ h3 { font-size: 1.15rem; margin: .2em 0 .4em; }
 .card-video .play { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%; background: var(--vermelho); color: #fff; border: 2.5px solid var(--preto); display: grid; place-items: center; font-size: 1.5rem; padding-left: 4px; height: 64px; }
 .material[hidden] { display: none; }
 .links-fonte { list-style: none; padding: 0; margin: .6rem 0 0; display: grid; gap: .35rem; }
+
+/* Abas da seção Divulgação (Ações e eventos · Notícias · Materiais) */
+.abas { display: flex; flex-wrap: wrap; gap: .4rem; margin: .2rem 0 1rem; }
+.abas a { color: var(--preto); text-decoration: none; font-weight: 700; font-size: .95rem; padding: .45rem .95rem; border: 2px solid var(--preto); border-radius: 999px; }
+.abas a:hover { background: var(--papel-2); color: var(--preto); }
+.abas a[aria-current="page"] { background: var(--preto); color: #fff; }
