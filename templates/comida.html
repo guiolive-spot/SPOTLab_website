@@ -28,8 +28,6 @@
 .cm-tab th{font-size:.85rem;color:var(--cinza);font-weight:600}
 .cm-tab td.q{font-size:1.45rem;font-weight:800;color:var(--preto);white-space:nowrap}
 .cm-tab td.q small{font-size:.85rem;color:var(--cinza)}
-.cm-tab .mud{display:inline-block;font-size:.8rem;font-weight:700;color:var(--vermelho)}
-.cm-tab td.ref{font-size:.88rem;color:var(--cinza)}
 .cm-tot{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:.8rem;font-size:.95rem}
 .cm-scroll{overflow-x:auto}
 @media(max-width:600px){.cm-tab.stack thead{display:none}.cm-tab.stack tr{display:grid;padding-block:.6rem;border-bottom:1px solid var(--linha)}.cm-tab.stack td{border:0;padding:.15rem 0 .15rem 7.5em;position:relative}.cm-tab.stack td::before{content:attr(data-l);position:absolute;left:0;width:7em;font-size:.8rem;color:var(--cinza)}}
@@ -84,7 +82,6 @@
       <b>{{ c.ganha_tit }}</b>
       <ul>{% for x in c.ganha %}<li>{{ x | safe }}</li>{% endfor %}</ul>
     </div>
-    <p class="cm-nota">{{ c.teste }}</p>
   </div>
   <div>
     <div class="cm-scroll"><table class="cm-tab stack">
@@ -158,28 +155,26 @@
 <script>
 {
 const LANG={{ idioma.html | tojson }},BASE=3500;
-const ROWS={{ comida.linhas | tojson }}, AC={{ comida.acucar | tojson }}, TX={{ {'em_uso': c.em_uso, 'fator': c.fator, 'mp': c.mp_final, 'para': c.para, 'de': c.de_comida} | tojson }};
-let rec="rev",acu=false;
+const ROWS={{ comida.linhas | tojson }}, AC={{ comida.acucar | tojson }}, TX={{ {'fator': c.fator, 'mp': c.mp_final, 'para': c.para, 'de': c.de_comida} | tojson }};
+let acu=false;
 const $=i=>document.getElementById(i);
 const f=(n,d=1)=>n.toLocaleString(LANG,{maximumFractionDigits:d});
 const L=o=>o[{{ lang | tojson }}];
+const TH=[...document.querySelectorAll('.cm-tab.stack th')].map(h=>h.textContent);
 $("pre").innerHTML=[500,1000,2000,3500,7000].map(v=>`<button type="button" data-v="${v}">${v>=1000?f(v/1000)+" L":v+" mL"}</button>`).join("");
 function rows(){
   const out=[];
   ROWS.forEach(r=>{
-    const q=r[rec];
-    if(r.id==="melaco"&&acu){
-      out.push([L(AC.dex),"g",AC[rec].dex,L(AC.mud),L(AC.dexref)]);
-      out.push([L(AC.sac),"g",AC[rec].sac,L(AC.mud),L(AC.sacref)]);
-    } else out.push([L(r.nome),r.u,q,rec==="rev"?r.mud:"",rec==="rev"?L(r.ref):TX.em_uso]);
+    if(r.id==="melaco"&&acu){out.push([L(AC.nome_dex),"g",AC.dex]);out.push([L(AC.nome_sac),"g",AC.sac])}
+    else out.push([L(r.nome),r.u,r.q]);
   });
   return out;
 }
 function draw(){
   const V=Math.max(0,parseFloat($("vol").value)||0),k=V/BASE;
-  $("tab").innerHTML=rows().map(([n,u,q,m,r])=>{const b=q*k;
-    return `<tr><td data-l="${document.querySelectorAll('.cm-tab th')[0].textContent}"><b>${n}</b>${m?`<br><span class="mud">${m}</span>`:""}</td><td class="q" data-l="${document.querySelectorAll('.cm-tab th')[1].textContent}">${f(b,b<10?2:1)} <small>${u}</small></td><td data-l="${document.querySelectorAll('.cm-tab th')[2].textContent}">${f(q/BASE*1000,1)} ${u}/L</td><td class="ref" data-l="${document.querySelectorAll('.cm-tab th')[3].textContent}">${r}</td></tr>`}).join("");
-  const nip=ROWS.find(r=>r.id==="nip")[rec],ac=ROWS.find(r=>r.id==="acid")[rec];
+  $("tab").innerHTML=rows().map(([n,u,q])=>{const b=q*k;
+    return `<tr><td data-l="${TH[0]}"><b>${n}</b></td><td class="q" data-l="${TH[1]}">${f(b,b<10?2:1)} <small>${u}</small></td><td data-l="${TH[2]}">${f(q/BASE*1000,1)} ${u}/L</td></tr>`}).join("");
+  const nip=ROWS.find(r=>r.id==="nip").q,ac=ROWS.find(r=>r.id==="acid").q;
   $("tot").innerHTML=`<span>${TX.fator} <b>×${f(k,3)}</b></span><span>${TX.mp} <b>${f(nip/BASE*10,2)}%</b></span>`;
   $("acidQt").textContent=`${f(ac*k,1)} mL ${TX.para} ${f(V,0)} mL ${TX.de}`;
   $("nipQt").textContent=`${f(nip*k,1)} mL ${TX.para} ${f(V,0)} mL ${TX.de}`;

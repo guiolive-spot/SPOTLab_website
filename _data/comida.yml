@@ -1,137 +1,73 @@
 # Ferramenta 'Comida de mosca' (aba comida.html): receita, textos e referências nos três idiomas.
-# Quantidades-base para um lote de 3,5 L de comida pronta.
+# Quantidades para um lote de 3,5 L de comida pronta.
 linhas:
 - id: agua
   u: mL
-  rev: 3100
-  atu: 3000
-  mud: 3000 → 3100
+  q: 3100
   nome:
     pt: Água
     en: Water
     es: Agua
-  ref:
-    pt: Ajustada para o volume final ficar ~3,5 L com menos ágar e fubá.
-    en: Adjusted so the final volume stays ~3.5 L with less agar and cornmeal.
-    es: Ajustada para que el volumen final quede en ~3,5 L con menos agar y harina de maíz.
 - id: agar
   u: g
-  rev: 25
-  atu: 35
-  mud: 35 → 25
+  q: 25
   nome:
     pt: Ágar culinário
     en: Food-grade agar
     es: Agar alimentario
-  ref:
-    pt: BDSC [1,2] e STAR [3] usam 5,8–6,5 g/L. Ficou ~7 g/L porque o ágar culinário gelifica menos.
-    en: BDSC [1,2] and STAR [3] use 5.8–6.5 g/L. Set at ~7 g/L because food-grade agar gels more weakly.
-    es: BDSC [1,2] y STAR [3] usan 5,8–6,5 g/L. Quedó en ~7 g/L porque el agar alimentario gelifica menos.
 - id: fuba
   u: g
-  rev: 235
-  atu: 280
-  mud: 280 → 235
+  q: 235
   nome:
     pt: Fubá
     en: Cornmeal
     es: Harina de maíz
-  ref:
-    pt: 'BDSC fubá [1]: 73 g/L de água ≈ 67 g/L de comida.'
-    en: 'BDSC cornmeal food [1]: 73 g/L water ≈ 67 g/L food.'
-    es: 'BDSC harina de maíz [1]: 73 g/L de agua ≈ 67 g/L de comida.'
 - id: ferm
   u: g
-  rev: 48.5
-  atu: 48.48
-  mud: ''
+  q: 48.5
   nome:
     pt: Fermento
     en: Yeast
     es: Levadura
-  ref:
-    pt: Mantido. Já está entre BDSC melaço [2] e BDSC fubá [1].
-    en: Unchanged. Already between BDSC molasses [2] and BDSC cornmeal [1].
-    es: Sin cambios. Ya está entre BDSC melaza [2] y BDSC harina de maíz [1].
 - id: soja
   u: g
-  rev: 28
-  atu: 28
-  mud: ''
+  q: 28
   nome:
     pt: Extrato de soja
     en: Soy extract
     es: Extracto de soja
-  ref:
-    pt: Mantido. Próximo do BDSC fubá [1], 10 g/L.
-    en: Unchanged. Close to BDSC cornmeal [1], 10 g/L.
-    es: Sin cambios. Cerca de BDSC harina de maíz [1], 10 g/L.
 - id: melaco
   u: mL
-  rev: 210
-  atu: 175
-  mud: 175 → 210
+  q: 210
   nome:
     pt: Melaço
     en: Molasses
     es: Melaza
-  ref:
-    pt: 'STAR Protocols [3]: 60 mL/L de comida.'
-    en: 'STAR Protocols [3]: 60 mL/L food.'
-    es: 'STAR Protocols [3]: 60 mL/L de comida.'
 - id: nip
   u: mL
-  rev: 42
-  atu: 28
-  mud: 28 → 42
+  q: 42
   nome:
     pt: Nipagin 10%
     en: Nipagin 10%
     es: Nipagin 10%
-  ref:
-    pt: BDSC melaço [2] 0,14%, STAR [3] 0,13%. Alvo de 0,12%.
-    en: BDSC molasses [2] 0.14%, STAR [3] 0.13%. Target 0.12%.
-    es: BDSC melaza [2] 0,14%, STAR [3] 0,13%. Objetivo 0,12%.
 - id: acid
   u: mL
-  rev: 17.5
-  atu: 17.5
-  mud: ''
+  q: 17.5
   nome:
     pt: Mistura de ácidos
     en: Acid mix
     es: Mezcla de ácidos
-  ref:
-    pt: Mantida. Propiônico ~2 mL/L, como no STAR [3]. Mistura tipo Lewis [5].
-    en: Unchanged. Propionic ~2 mL/L, as in STAR [3]. Lewis-type mix [5].
-    es: Sin cambios. Propiónico ~2 mL/L, como en STAR [3]. Mezcla tipo Lewis [5].
 acucar:
-  rev:
-    dex: 186
-    sac: 93
-  atu:
-    dex: 180
-    sac: 90
-  dex:
+  dex: 186
+  sac: 93
+  nome_dex:
     pt: Dextrose (glicose)
     en: Dextrose (glucose)
     es: Dextrosa (glucosa)
-  sac:
+  nome_sac:
     pt: Sacarose (açúcar comum)
     en: Sucrose (table sugar)
     es: Sacarosa (azúcar común)
-  dexref:
-    pt: 60 g por litro de água, como no CSH Protocols [7,8]. Dextrose segundo Brent & Oster [9].
-    en: 60 g per litre of water, as in CSH Protocols [7,8]. Dextrose following Brent & Oster [9].
-    es: 60 g por litro de agua, como en CSH Protocols [7,8]. Dextrosa según Brent & Oster [9].
-  sacref:
-    pt: 30 g por litro de água, como em Lewis e no CSH Protocols [7,8].
-    en: 30 g per litre of water, as in Lewis and CSH Protocols [7,8].
-    es: 30 g por litro de agua, como en Lewis y CSH Protocols [7,8].
-  mud:
-    pt: no lugar do melaço
-    en: replaces molasses
-    es: en lugar de la melaza
 textos:
   pt:
     titulo: Comida de mosca
@@ -142,10 +78,6 @@ textos:
     calc_tit: Quanto de comida vai fazer?
     calc_txt: Digite o volume final de meio. As quantidades são escaladas a partir do lote de 3,5 L.
     vol: Volume final de comida
-    receita: Receita
-    rev: Revisada
-    atu: Atual do lab
-    teste: A versão revisada ainda está em teste. Confira a firmeza do gel e se aparece fungo em 2–3 semanas antes de trocar a receita de vez.
     fonte_acucar: Fonte de açúcar
     melaco: Melaço
     acucares: Açúcares
@@ -165,8 +97,6 @@ textos:
     - Ingrediente
     - Quantidade
     - Por litro de comida
-    - De onde vem o valor
-    em_uso: Receita em uso no lab.
     fator: Fator de escala
     mp_final: Metilparabeno final
     prep_tit: Preparo na panela de pressão com agitador
@@ -268,7 +198,7 @@ textos:
     - Complete com etanol 95% até <b>100 mL</b> e homogeneíze. Isso dá 10% (p/v) de verdade.
     - Guarde em frasco de vidro bem fechado, rotulado com a data, em temperatura ambiente.
     nip_nota: 'Por que completar o volume em vez de juntar 10 g com 100 mL de etanol: o pó dissolvido ocupa volume, e o total vai a ~107 mL. A solução fica com ~9,3% e não 10%. O etanol 95% segue o BDSC [2] e o CSH Protocols [8].'
-    nip_uso: 'Receita revisada: <b>12 mL por litro</b> (0,12% final). Para o volume da calculadora:'
+    nip_uso: 'Use <b>12 mL por litro</b> de comida (0,12% final). Para o volume da calculadora:'
     nip_extra: Adicione abaixo de 60 °C, pingando devagar perto da hélice. Se for despejado de uma vez, o Nipagin precipita em pontinhos brancos.
     refs:
     - '[1] Bloomington Drosophila Stock Center, <a href="https://bdsc.indiana.edu/information/recipes/bloomfood.html">BDSC Cornmeal Food</a>. Lote de 39 L de água; propiônico 0,059 M final; adiciona propiônico após esfriar a ~70 °C.'
@@ -290,10 +220,6 @@ textos:
     calc_tit: How much food are you making?
     calc_txt: Enter the final volume of food. Amounts are scaled from the 3.5 L batch.
     vol: Final volume of food
-    receita: Recipe
-    rev: Revised
-    atu: Current lab recipe
-    teste: The revised version is still being tested. Check gel firmness and whether mould appears within 2–3 weeks before switching for good.
     fonte_acucar: Sugar source
     melaco: Molasses
     acucares: Sugars
@@ -313,8 +239,6 @@ textos:
     - Ingredient
     - Amount
     - Per litre of food
-    - Where the value comes from
-    em_uso: Recipe currently used in the lab.
     fator: Scale factor
     mp_final: Final methylparaben
     prep_tit: Method with pressure cooker and stirrer
@@ -416,7 +340,7 @@ textos:
     - Make up to <b>100 mL</b> with 95% ethanol and mix. This gives a true 10% (w/v).
     - Store in a tightly closed glass bottle, labelled with the date, at room temperature.
     nip_nota: 'Why make up to volume instead of adding 10 g to 100 mL of ethanol: the dissolved powder takes up volume, so the total reaches ~107 mL and the solution is ~9.3%, not 10%. The 95% ethanol follows BDSC [2] and CSH Protocols [8].'
-    nip_uso: 'Revised recipe: <b>12 mL per litre</b> (0.12% final). For the calculator volume:'
+    nip_uso: 'Use <b>12 mL per litre</b> of food (0.12% final). For the calculator volume:'
     nip_extra: Add below 60 °C, dripping slowly near the impeller. Poured in all at once, Nipagin precipitates as small white specks.
     refs:
     - '[1] Bloomington Drosophila Stock Center, <a href="https://bdsc.indiana.edu/information/recipes/bloomfood.html">BDSC Cornmeal Food</a>. Batch with 39 L water; final propionic acid 0.059 M; propionic added after cooling to ~70 °C.'
@@ -438,10 +362,6 @@ textos:
     calc_tit: ¿Cuánta comida vas a preparar?
     calc_txt: Escribe el volumen final de medio. Las cantidades se escalan a partir del lote de 3,5 L.
     vol: Volumen final de comida
-    receita: Receta
-    rev: Revisada
-    atu: Actual del lab
-    teste: La versión revisada aún está en prueba. Verifica la firmeza del gel y si aparece hongo en 2–3 semanas antes de cambiar la receta definitivamente.
     fonte_acucar: Fuente de azúcar
     melaco: Melaza
     acucares: Azúcares
@@ -461,8 +381,6 @@ textos:
     - Ingrediente
     - Cantidad
     - Por litro de comida
-    - De dónde viene el valor
-    em_uso: Receta en uso en el lab.
     fator: Factor de escala
     mp_final: Metilparabeno final
     prep_tit: Preparación en olla a presión con agitador
@@ -564,7 +482,7 @@ textos:
     - Completa con etanol 95% hasta <b>100 mL</b> y homogeneiza. Así queda realmente al 10% (p/v).
     - Guarda en frasco de vidrio bien cerrado, rotulado con la fecha, a temperatura ambiente.
     nip_nota: 'Por qué completar el volumen en vez de juntar 10 g con 100 mL de etanol: el polvo disuelto ocupa volumen y el total llega a ~107 mL. La solución queda al ~9,3% y no al 10%. El etanol 95% sigue a BDSC [2] y CSH Protocols [8].'
-    nip_uso: 'Receta revisada: <b>12 mL por litro</b> (0,12% final). Para el volumen de la calculadora:'
+    nip_uso: 'Usa <b>12 mL por litro</b> de comida (0,12% final). Para el volumen de la calculadora:'
     nip_extra: Añádelo por debajo de 60 °C, gota a gota cerca de la hélice. Si se vierte de golpe, el Nipagin precipita en puntitos blancos.
     refs:
     - '[1] Bloomington Drosophila Stock Center, <a href="https://bdsc.indiana.edu/information/recipes/bloomfood.html">BDSC Cornmeal Food</a>. Lote de 39 L de agua; propiónico final 0,059 M; se añade tras enfriar a ~70 °C.'
