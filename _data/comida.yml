@@ -118,7 +118,7 @@ textos:
     - - Guardar
       - Sem vapor nos vials, envolva em filme plástico e guarde na geladeira, com a data na caixa.
     ref_tit: Receitas de referência
-    ref_lead: Valores por litro de água de cada receita (o STAR Protocols é por litro de comida pronta). Mostra de onde veio cada ajuste da receita revisada.
+    ref_lead: Valores por litro de água de cada receita (o STAR Protocols é por litro de comida pronta). Mostra de onde vêm as quantidades da receita do SPOT.
     ref_th:
     - Receita
     - Ágar (g)
@@ -129,9 +129,8 @@ textos:
     - Metilparabeno
     - Ácido (mL)
     g:
-      atual: SPOT atual
-      revisada: SPOT revisada
-      revac: SPOT revisada, com açúcares
+      revisada: SPOT, com melaço
+      revac: SPOT, com açúcares
       bdsc_f: BDSC fubá (atual)
       bdsc_m: BDSC melaço (antiga)
       csh14: CSH Protocols 2014, adaptada de Lewis
@@ -260,7 +259,7 @@ textos:
     - - Store
       - Once there's no vapour in the vials, wrap in plastic film and refrigerate, with the date on the box.
     ref_tit: Reference recipes
-    ref_lead: Values per litre of water for each recipe (STAR Protocols is per litre of finished food). Shows where each change in the revised recipe comes from.
+    ref_lead: Values per litre of water for each recipe (STAR Protocols is per litre of finished food). Shows where the SPOT recipe amounts come from.
     ref_th:
     - Recipe
     - Agar (g)
@@ -271,9 +270,8 @@ textos:
     - Methylparaben
     - Acid (mL)
     g:
-      atual: SPOT current
-      revisada: SPOT revised
-      revac: SPOT revised, with sugars
+      revisada: SPOT, with molasses
+      revac: SPOT, with sugars
       bdsc_f: BDSC cornmeal (current)
       bdsc_m: BDSC molasses (old)
       csh14: CSH Protocols 2014, adapted from Lewis
@@ -402,7 +400,7 @@ textos:
     - - Guardar
       - Sin vapor en los viales, envuelve en film plástico y guarda en la nevera, con la fecha en la caja.
     ref_tit: Recetas de referencia
-    ref_lead: Valores por litro de agua de cada receta (STAR Protocols es por litro de comida lista). Muestra de dónde viene cada ajuste de la receta revisada.
+    ref_lead: Valores por litro de agua de cada receta (STAR Protocols es por litro de comida lista). Muestra de dónde vienen las cantidades de la receta del SPOT.
     ref_th:
     - Receta
     - Agar (g)
@@ -413,9 +411,8 @@ textos:
     - Metilparabeno
     - Ácido (mL)
     g:
-      atual: SPOT actual
-      revisada: SPOT revisada
-      revac: SPOT revisada, con azúcares
+      revisada: SPOT, con melaza
+      revac: SPOT, con azúcares
       bdsc_f: BDSC harina de maíz (actual)
       bdsc_m: BDSC melaza (antigua)
       csh14: CSH Protocols 2014, adaptada de Lewis
