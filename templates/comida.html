@@ -52,6 +52,13 @@
 .cm-ing span{font-size:.88rem;color:var(--cinza)}
 .cm-dl .rod{display:flex;justify-content:flex-end;margin-top:1rem;position:sticky;bottom:-1.4rem;background:#fff;padding:.6rem 0}
 .cm-qt{font-weight:800;color:var(--vermelho)}
+.cm-reg-bt{margin-top:1.2rem;font:inherit;font-weight:800;font-size:1.05rem;cursor:pointer;min-height:48px;padding:0 1.4rem;border-radius:999px;border:2px solid var(--vermelho);background:var(--vermelho);color:#fff}
+.cm-extrato{font:14px/1.45 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;background:var(--papel-2);border:1.5px dashed var(--preto);border-radius:12px;padding:1rem;white-space:pre;overflow-x:auto;margin:.8rem 0}
+.cm-reg-acoes{display:flex;gap:.5rem;flex-wrap:wrap}
+.cm-reg-acoes button{font:inherit;font-weight:700;cursor:pointer;min-height:44px;border-radius:999px;padding:0 1.1rem;border:2px solid var(--preto);background:#fff;color:var(--preto)}
+.cm-reg-acoes button.pri{background:var(--preto);color:#fff}
+.cm-reg-msg{font-size:.9rem;color:var(--vermelho);min-height:1.2em;margin:.4rem 0 0}
+#regResp{font:inherit;width:100%;max-width:360px;padding:.5rem .7rem;border:2px solid var(--preto);border-radius:10px;font-size:16px}
 </style>
 
 <header class="cab-pagina"><div class="secao-in cm-topo">
@@ -89,6 +96,7 @@
       <tbody id="tab"></tbody>
     </table></div>
     <div class="cm-tot" id="tot"></div>
+    <button type="button" class="cm-reg-bt" id="btReg">{{ c.reg_bt }}</button>
   </div>
 </div></section>
 
@@ -119,6 +127,21 @@
   </table></div>
   <ul class="cm-lista">{% for r in c.refs %}<li>{{ r | safe }}</li>{% endfor %}</ul>
 </div></section>
+
+<dialog class="cm-dlg" id="dReg" aria-labelledby="tReg"><div class="cm-dl">
+  <h3 id="tReg">{{ c.reg_tit }}</h3>
+  <p class="cm-nota">{{ c.reg_txt_lead }}</p>
+  <label for="regResp" class="cm-rot">{{ c.reg_resp }}</label>
+  <input id="regResp" type="text" autocomplete="name">
+  <pre class="cm-extrato" id="regTxt"></pre>
+  <div class="cm-reg-acoes">
+    <button type="button" class="pri" id="regCopy">{{ c.reg_copiar }}</button>
+    <button type="button" id="regTxtBt">{{ c.reg_baixar_txt }}</button>
+    <button type="button" id="regPdf">{{ c.reg_baixar_pdf }}</button>
+  </div>
+  <p class="cm-reg-msg" id="regMsg" role="status"></p>
+  <div class="rod"><button type="button" data-fecha>{{ c.fechar }}</button></div>
+</div></dialog>
 
 <dialog class="cm-dlg" id="dInfo" aria-labelledby="tInfo"><div class="cm-dl">
   <h3 id="tInfo">{{ c.info_tit }}</h3>
@@ -154,7 +177,7 @@
 <script>
 {
 const LANG={{ idioma.html | tojson }},BASE=3500;
-const ROWS={{ comida.linhas | tojson }}, AC={{ comida.acucar | tojson }}, TX={{ {'fator': c.fator, 'mp': c.mp_final, 'para': c.para, 'de': c.de_comida} | tojson }};
+const ROWS={{ comida.linhas | tojson }}, AC={{ comida.acucar | tojson }}, TX={{ {'r_cab': c.r_cab, 'r_data': c.r_data, 'r_hora': c.r_hora, 'r_resp': c.r_resp, 'r_vol': c.r_vol, 'r_acucar': c.r_acucar, 'r_ingr': c.r_ingr, 'r_mp': c.r_mp, 'r_arq': c.r_arq, 'melaco': c.melaco, 'acucares': c.acucares, 'copiar': c.reg_copiar, 'copiado': c.reg_copiado, 'erro': c.reg_erro, 'fator': c.fator, 'mp': c.mp_final, 'para': c.para, 'de': c.de_comida} | tojson }};
 let acu=false;
 const $=i=>document.getElementById(i);
 const f=(n,d=1)=>n.toLocaleString(LANG,{maximumFractionDigits:d});
@@ -185,6 +208,54 @@ $("sMel").onclick=()=>setAcu(false);$("sAcu").onclick=()=>setAcu(true);
 const abre=id=>{const d=$(id);try{d.showModal()}catch(e){d.setAttribute("open","")}};
 $("btInfo").onclick=()=>abre("dInfo");$("btAcid").onclick=()=>abre("dAcid");$("btNip").onclick=()=>abre("dNip");
 document.querySelectorAll("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target===d||e.target.closest("[data-fecha]"))d.close()}));
+/* Registro de comida (extrato) */
+let regQuando=new Date();
+const W=42,pad2=n=>String(n).padStart(2,"0");
+const lin=(a,b)=>{a=String(a);b=String(b);const n=Math.max(1,W-a.length-b.length-2);return a+" "+".".repeat(n)+" "+b};
+function extrato(){
+  const V=Math.max(0,parseFloat($("vol").value)||0),k=V/BASE,q=regQuando,resp=$("regResp").value.trim();
+  const sep="-".repeat(W),dup="=".repeat(W),cab=TX.r_cab,c0=Math.max(0,Math.floor((W-cab.length)/2));
+  const L=[dup," ".repeat(c0)+cab,dup,
+    lin(TX.r_data,q.toLocaleDateString(LANG,{day:"2-digit",month:"2-digit",year:"numeric"})),
+    lin(TX.r_hora,q.toLocaleTimeString(LANG,{hour:"2-digit",minute:"2-digit"})),
+    lin(TX.r_resp,resp||"—"),sep,
+    lin(TX.r_vol,f(V,0)+" mL"),
+    lin(TX.r_acucar,acu?TX.acucares:TX.melaco),sep,TX.r_ingr];
+  rows().forEach(([n,u,qq])=>{const b=qq*k;L.push(lin(n,f(b,b<10?2:1)+" "+u))});
+  const nip=ROWS.find(r=>r.id==="nip").q;
+  L.push(sep,lin(TX.r_mp,f(nip/BASE*10,2)+"%"),dup,"spot.ib.unicamp.br");
+  return L.join("\n");
+}
+function nomeArq(ext){const q=regQuando;return `${TX.r_arq}-${q.getFullYear()}-${pad2(q.getMonth()+1)}-${pad2(q.getDate())}-${pad2(q.getHours())}${pad2(q.getMinutes())}.${ext}`}
+function msg(t){$("regMsg").textContent=t||""}
+function atualizaReg(){$("regTxt").textContent=extrato()}
+async function salvar(nome,dados){
+  try{
+    const dl=window.claude&&window.claude.use?await window.claude.use("downloads"):null;
+    if(dl){await dl.save({filename:nome,data:dados});return}
+  }catch(e){if(e&&e.code==="declined")return;msg(TX.erro);return}
+  const blob=dados instanceof Blob?dados:new Blob([dados],{type:"text/plain;charset=utf-8"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=nome;document.body.appendChild(a);a.click();
+  setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);
+}
+let jspdfP=null;
+function carregaJsPDF(){
+  if(window.jspdf)return Promise.resolve(window.jspdf);
+  return jspdfP||(jspdfP=new Promise((ok,ko)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js";s.onload=()=>ok(window.jspdf);s.onerror=ko;document.head.appendChild(s)}));
+}
+$("btReg").onclick=()=>{regQuando=new Date();msg("");atualizaReg();abre("dReg")};
+$("regResp").addEventListener("input",atualizaReg);
+$("regCopy").onclick=async()=>{try{await navigator.clipboard.writeText(extrato());msg(TX.copiado)}catch(e){const r=document.createRange();r.selectNodeContents($("regTxt"));const sl=getSelection();sl.removeAllRanges();sl.addRange(r)}};
+$("regTxtBt").onclick=()=>{msg("");salvar(nomeArq("txt"),extrato())};
+$("regPdf").onclick=async()=>{
+  msg("");
+  try{
+    const {jsPDF}=await carregaJsPDF(),doc=new jsPDF({unit:"mm",format:"a5"});
+    doc.setFont("courier","normal");doc.setFontSize(10);
+    extrato().split("\n").forEach((l,i)=>doc.text(l,10,14+i*5));
+    await salvar(nomeArq("pdf"),doc.output("blob"));
+  }catch(e){msg(TX.erro)}
+};
 draw();abre("dInfo");
 }
 </script>

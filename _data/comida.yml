@@ -210,6 +210,24 @@ textos:
     - '[8] <a href="https://cshprotocols.cshlp.org/content/2014/9/pdb.rec081414.short">Fly food, CSH Protocols (2014)</a>, adaptada de Lewis (1960). 17 L de água com 517 g de sacarose e 1.033 g de dextrose; cozida a 15 psi.'
     - '[9] Brent &amp; Oster (1974): trocaram sacarose por dextrose para reduzir a camada de <em>Leuconostoc</em>. Descrita em <a href="https://bdsc.indiana.edu/information/recipes/otherfood.html">Other food recipes, BDSC</a>.'
     - '[10] <a href="https://www.umassmed.edu/research/cores/drosophila-resource-facility/media-recipes/">UMass Chan Drosophila Resource Facility</a>: a fórmula "Yellow" usa dextrose em vez de melaço e é a preferida para estudos de comportamento.'
+    reg_bt: Gerar registro de comida
+    reg_tit: Registro de comida
+    reg_txt_lead: Texto pronto para copiar e colar num caderno, planilha ou mensagem. Data e hora são as do momento em que você abriu o registro.
+    reg_resp: Responsável (opcional)
+    reg_copiar: Copiar
+    reg_copiado: Copiado!
+    reg_baixar_txt: Baixar .txt
+    reg_baixar_pdf: Baixar PDF
+    reg_erro: Não foi possível salvar o arquivo.
+    r_cab: SPOT · REGISTRO DE COMIDA
+    r_data: Data
+    r_hora: Hora
+    r_resp: Responsável
+    r_vol: Volume final
+    r_acucar: Açúcar
+    r_ingr: INGREDIENTES
+    r_mp: Metilparabeno final
+    r_arq: registro-comida
   en:
     titulo: Fly food
     resumo: Calculator for the SPOT Drosophila food recipe, with the pressure-cooker method and the reference recipes.
@@ -351,6 +369,24 @@ textos:
     - '[8] <a href="https://cshprotocols.cshlp.org/content/2014/9/pdb.rec081414.short">Fly food, CSH Protocols (2014)</a>, adapted from Lewis (1960). 17 L water with 517 g sucrose and 1,033 g dextrose; cooked at 15 psi.'
     - '[9] Brent &amp; Oster (1974): replaced sucrose with dextrose to reduce the <em>Leuconostoc</em> layer. Described in <a href="https://bdsc.indiana.edu/information/recipes/otherfood.html">Other food recipes, BDSC</a>.'
     - '[10] <a href="https://www.umassmed.edu/research/cores/drosophila-resource-facility/media-recipes/">UMass Chan Drosophila Resource Facility</a>: the "Yellow" formula uses dextrose instead of molasses and is preferred for behaviour studies.'
+    reg_bt: Generate food record
+    reg_tit: Food record
+    reg_txt_lead: Text ready to copy and paste into a notebook, spreadsheet or message. Date and time are when you opened the record.
+    reg_resp: Prepared by (optional)
+    reg_copiar: Copy
+    reg_copiado: Copied!
+    reg_baixar_txt: Download .txt
+    reg_baixar_pdf: Download PDF
+    reg_erro: The file could not be saved.
+    r_cab: SPOT · FOOD RECORD
+    r_data: Date
+    r_hora: Time
+    r_resp: Prepared by
+    r_vol: Final volume
+    r_acucar: Sugar
+    r_ingr: INGREDIENTS
+    r_mp: Final methylparaben
+    r_arq: food-record
   es:
     titulo: Comida de moscas
     resumo: Calculadora de la receta de comida de Drosophila del SPOT, con la preparación en olla a presión y las recetas de referencia.
@@ -492,3 +528,21 @@ textos:
     - '[8] <a href="https://cshprotocols.cshlp.org/content/2014/9/pdb.rec081414.short">Fly food, CSH Protocols (2014)</a>, adaptada de Lewis (1960). 17 L de agua con 517 g de sacarosa y 1.033 g de dextrosa; cocida a 15 psi.'
     - '[9] Brent &amp; Oster (1974): cambiaron sacarosa por dextrosa para reducir la capa de <em>Leuconostoc</em>. Descrita en <a href="https://bdsc.indiana.edu/information/recipes/otherfood.html">Other food recipes, BDSC</a>.'
     - '[10] <a href="https://www.umassmed.edu/research/cores/drosophila-resource-facility/media-recipes/">UMass Chan Drosophila Resource Facility</a>: la fórmula "Yellow" usa dextrosa en vez de melaza y es la preferida para estudios de comportamiento.'
+    reg_bt: Generar registro de comida
+    reg_tit: Registro de comida
+    reg_txt_lead: Texto listo para copiar y pegar en un cuaderno, planilla o mensaje. La fecha y la hora son las del momento en que abriste el registro.
+    reg_resp: Responsable (opcional)
+    reg_copiar: Copiar
+    reg_copiado: ¡Copiado!
+    reg_baixar_txt: Descargar .txt
+    reg_baixar_pdf: Descargar PDF
+    reg_erro: No se pudo guardar el archivo.
+    r_cab: SPOT · REGISTRO DE COMIDA
+    r_data: Fecha
+    r_hora: Hora
+    r_resp: Responsable
+    r_vol: Volumen final
+    r_acucar: Azúcar
+    r_ingr: INGREDIENTES
+    r_mp: Metilparabeno final
+    r_arq: registro-comida
