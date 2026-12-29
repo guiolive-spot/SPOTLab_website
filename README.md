@@ -22,7 +22,7 @@ ao salvar uma alteração na branch `main`, o GitHub gera e publica o site sozin
 | Notícias | `content/noticias/AAAA-MM-DD-titulo-curto.md` |
 | Páginas de texto (ex.: Junte-se) | `content/paginas/*.md` |
 | Fotos e imagens | `assets/media/equipe/`, `assets/media/noticias/` |
-| Cores e estilo | `assets/css/style.css` |
+| Cores e estilo (claro e escuro) | `assets/css/style.css` |
 
 ### Traduções
 - **Dados (`_data/*.yml`)**: cada campo de texto pode ter versões `_en` e `_es`

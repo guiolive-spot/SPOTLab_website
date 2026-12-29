@@ -4,6 +4,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="darkreader-lock">
+<script>try{if(localStorage.getItem('spot-tema')==='escuro')document.documentElement.dataset.tema='escuro'}catch(e){}</script>
 <title>{% if titulo %}{{ titulo }} · {% endif %}SPOT · {{ loc(lab, 'nome') }}</title>
 <meta name="description" content="{% block descricao %}{{ loc(lab, 'apresentacao') | striptags | truncate(160) }}{% endblock %}">
 <meta property="og:title" content="{% if titulo %}{{ titulo }} · {% endif %}SPOT – UNICAMP">
@@ -23,16 +26,37 @@
 <body>
 <a class="pular" href="#conteudo">{{ t.pular }}</a>
 <div class="faixa-idiomas">
-  <nav class="idiomas" aria-label="{{ t.idioma }}">
-    {% for i in idiomas %}
-    <a href="{{ root }}{{ i.prefixo }}{{ pagina }}" hreflang="{{ i.html }}" lang="{{ i.html }}" title="{{ i.nome }}"{% if i.codigo == lang %} aria-current="true"{% endif %}>{{ bandeira(i.codigo) }}<span>{{ i.codigo | upper }}</span></a>
-    {% endfor %}
-  </nav>
+  <div class="faixa-in">
+    <nav class="idiomas" aria-label="{{ t.idioma }}">
+      {% for i in idiomas %}
+      <a href="{{ root }}{{ i.prefixo }}{{ pagina }}" hreflang="{{ i.html }}" lang="{{ i.html }}" title="{{ i.nome }}"{% if i.codigo == lang %} aria-current="true"{% endif %}>{{ bandeira(i.codigo) }}<span>{{ i.codigo | upper }}</span></a>
+      {% endfor %}
+    </nav>
+    <button class="tema-bt" id="tema-bt" type="button" hidden data-claro="{{ t.tema_claro }}" data-escuro="{{ t.tema_escuro }}">
+      <svg class="so-claro" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11z"/></svg>
+      <svg class="so-escuro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <span></span>
+    </button>
+  </div>
+  <script>
+  (function () {
+    var raiz = document.documentElement, bt = document.getElementById('tema-bt');
+    function rotulo() { bt.lastElementChild.textContent = raiz.dataset.tema === 'escuro' ? bt.dataset.claro : bt.dataset.escuro; }
+    bt.addEventListener('click', function () {
+      var escuro = raiz.dataset.tema !== 'escuro';
+      if (escuro) raiz.dataset.tema = 'escuro'; else delete raiz.dataset.tema;
+      try { localStorage.setItem('spot-tema', escuro ? 'escuro' : 'claro'); } catch (e) {}
+      rotulo();
+    });
+    rotulo(); bt.hidden = false;
+  })();
+  </script>
 </div>
 <header class="topo">
   <div class="topo-in">
     <a class="marca" href="{{ lroot }}index.html" aria-label="SPOT">
-      <img src="{{ root }}assets/img/spot-labtag.png" alt="SPOT – {{ loc(lab, 'nome') }}">
+      <img class="so-claro" src="{{ root }}assets/img/spot-labtag.png" alt="SPOT – {{ loc(lab, 'nome') }}">
+      <img class="so-escuro" loading="lazy" src="{{ root }}assets/img/spot-labtag-branca.png" alt="SPOT – {{ loc(lab, 'nome') }}">
     </a>
     <button class="menu-bt" aria-expanded="false" aria-controls="nav" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')!=='true');document.getElementById('nav').classList.toggle('aberto')">{{ t.menu }}</button>
     <nav id="nav" class="nav">

@@ -31,6 +31,8 @@ textos:
     menu: Menu
     pular: Pular para o conteúdo
     idioma: Idioma
+    tema_claro: Modo claro
+    tema_escuro: Modo escuro
     inicio_bt_pesquisa: Nossa pesquisa
     inicio_bt_junte: Junte-se ao lab
     todas_noticias: Todas as notícias →
@@ -103,6 +105,8 @@ textos:
     menu: Menu
     pular: Skip to content
     idioma: Language
+    tema_claro: Light mode
+    tema_escuro: Dark mode
     inicio_bt_pesquisa: Our research
     inicio_bt_junte: Join the lab
     todas_noticias: All news →
@@ -175,6 +179,8 @@ textos:
     menu: Menú
     pular: Saltar al contenido
     idioma: Idioma
+    tema_claro: Modo claro
+    tema_escuro: Modo oscuro
     inicio_bt_pesquisa: Nuestra investigación
     inicio_bt_junte: Únete al laboratorio
     todas_noticias: Todas las noticias →
